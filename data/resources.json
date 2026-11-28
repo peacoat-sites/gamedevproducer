@@ -1,0 +1,142 @@
+{
+ "title": "Reference sites worth bookmarking",
+ "intro": "Industry resources that go deeper on this topic:",
+ "items": [
+  {
+   "name": "GDC Vault",
+   "url": "https://gdcvault.com/",
+   "note": "Talks and postmortems from the Game Developers Conference, many free.",
+   "match": [
+    "production",
+    "producer",
+    "postmortem",
+    "management",
+    "team",
+    "studio",
+    "lesson"
+   ],
+   "default": true
+  },
+  {
+   "name": "International Game Developers Association",
+   "url": "https://igda.org/",
+   "note": "Nonprofit community with special-interest groups, including production.",
+   "match": [
+    "career",
+    "industry",
+    "developer",
+    "community",
+    "role",
+    "skills",
+    "job"
+   ],
+   "default": true
+  },
+  {
+   "name": "Producers and directors (U.S. Bureau of Labor Statistics)",
+   "url": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm",
+   "note": "Federal pay and job outlook data for producers.",
+   "match": [
+    "salary",
+    "pay",
+    "career",
+    "job",
+    "role",
+    "hiring",
+    "become"
+   ]
+  },
+  {
+   "name": "Steamworks documentation",
+   "url": "https://partner.steamgames.com/doc/home",
+   "note": "Valve's official docs for store pages, wishlists, launches and pricing.",
+   "match": [
+    "steam",
+    "launch",
+    "wishlist",
+    "store",
+    "release",
+    "publishing",
+    "pricing",
+    "revenue"
+   ]
+  },
+  {
+   "name": "The Scrum Guide",
+   "url": "https://scrumguides.org/",
+   "note": "The free official definition of Scrum from its creators.",
+   "match": [
+    "scrum",
+    "agile",
+    "sprint",
+    "framework",
+    "standup",
+    "backlog"
+   ]
+  },
+  {
+   "name": "Atlassian Agile Coach",
+   "url": "https://www.atlassian.com/agile",
+   "note": "Practical guides to roadmaps, kanban, estimation and retrospectives.",
+   "match": [
+    "agile",
+    "roadmap",
+    "kanban",
+    "workflow",
+    "milestone",
+    "planning",
+    "estimat",
+    "retrospective",
+    "jira",
+    "process"
+   ]
+  },
+  {
+   "name": "Unreal Engine documentation",
+   "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine",
+   "note": "Official engine docs, including project and team workflows.",
+   "match": [
+    "unreal",
+    "engine",
+    "blueprint"
+   ]
+  },
+  {
+   "name": "Unity documentation",
+   "url": "https://docs.unity.com/",
+   "note": "Official Unity engine and services documentation.",
+   "match": [
+    "unity",
+    "engine"
+   ]
+  },
+  {
+   "name": "ESRB ratings process",
+   "url": "https://www.esrb.org/ratings-guide/",
+   "note": "How game age ratings work before a console or retail launch.",
+   "match": [
+    "rating",
+    "console",
+    "publishing",
+    "launch",
+    "certification",
+    "release"
+   ]
+  },
+  {
+   "name": "Game Developer",
+   "url": "https://www.gamedeveloper.com/",
+   "note": "Industry news, business analysis and developer postmortems.",
+   "match": [
+    "industry",
+    "intel",
+    "trend",
+    "news",
+    "layoff",
+    "market",
+    "business"
+   ],
+   "default": true
+  }
+ ]
+}
