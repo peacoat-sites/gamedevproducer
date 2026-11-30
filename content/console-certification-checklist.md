@@ -1,5 +1,5 @@
 ---
-title: "Console Certification Checklist: Get Your Game Ready for PlayStation, Xbox and Nintendo Cert"
+title: "Console Certification Checklist: PlayStation, Xbox, Nintendo"
 hide_title: true
 date: 2026-10-06
 lastmod: 2026-11-26

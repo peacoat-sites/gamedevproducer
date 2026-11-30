@@ -7,7 +7,7 @@ slug: "game-producer-interview-questions"
 categories: ["careers"]
 tool: true
 app_category: "EducationalApplication"
-description: "Practice 40 game producer interview questions by level and topic, with what each question tests, what a strong answer covers, red flags, likely follow-ups and a timed practice mode."
+description: "40 game producer interview questions by level and topic, each with what it tests, what a strong answer covers, red flags and likely follow-ups."
 image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"

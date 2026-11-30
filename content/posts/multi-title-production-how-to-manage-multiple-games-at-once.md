@@ -2,7 +2,7 @@
 title: "Multi-Title Production: How to Manage Multiple Games at Once"
 date: 2026-05-22T01:01:27.003348+00:00
 draft: false
-description: "Manage multiple games at once with a portfolio dashboard, written resource allocation, separate sprint rhythms, and a P1 to P4 triage table for urgent requests."
+description: "Manage multiple games at once with a portfolio dashboard, written resource allocation, separate sprint rhythms and a P1 to P4 triage table."
 image: "/img/heroes/3977908.jpg"
 categories: ["industry intel"]
 tags: ["multi-title", "production", "manage", "multiple", "games"]

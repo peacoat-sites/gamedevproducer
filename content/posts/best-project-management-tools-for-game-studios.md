@@ -2,7 +2,7 @@
 title: "Project Management Tools for Game Studios: Jira, Notion, HacknPlan"
 date: 2026-06-01T15:37:29.227786+00:00
 draft: false
-description: "Discover the best project management tools for game studios. Compare top platforms to streamline workflows, boost team collaboration, and ship games on time."
+description: "The best project management tools for game studios, including Jira, Notion and HacknPlan, plus how to manage contractors and a framework to choose."
 image: "/img/heroes/10376020.jpg"
 categories: ["project management"]
 tags: ["best", "project", "management", "tools", "game"]
@@ -39,7 +39,7 @@ Here's what actually matters, and which tools are worth your time.
 
 The enterprise PM market is enormous. Hundreds of tools are competing for your subscription. Most of them are designed around linear project delivery: you have requirements, you build the thing, you ship it. Games don't work that way. A feature that felt finished in alpha gets ripped out in beta because it isn't fun. A level that was "complete" gets rebuilt because a new mechanic changed the flow. Scope doesn't shrink toward a deadline in game dev; it oscillates wildly.
 
-Tools like Microsoft Project are built on fixed work breakdown structures and Gantt charts. They're genuinely excellent if you're building a highway. For game production, they create the illusion of control while actual work drifts invisibly underneath the bars. Studios can easily end up spending more time keeping their MS Project file accurate than actually managing the project.
+Tools like Microsoft Project are built on fixed work breakdown structures and Gantt charts. They're genuinely excellent if you're building a highway. For [game production](/game-production-guide/), they create the illusion of control while actual work drifts invisibly underneath the bars. Studios can easily end up spending more time keeping their MS Project file accurate than actually managing the project.
 
 The game-specific needs that most generic tools handle poorly:
 

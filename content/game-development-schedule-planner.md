@@ -1,12 +1,12 @@
 ---
-title: "Game Development Schedule Planner: Free Milestone and Roadmap Tool"
+title: "Game Development Schedule Planner: Free Milestone Tool"
 hide_title: true
 date: 2026-10-06
 lastmod: 2026-11-26
 slug: "game-development-schedule-planner"
 categories: ["planning"]
 tool: true
-description: "Free game development schedule planner. Enter a launch or start date, scope and platforms to get alpha, beta, certification, Steam Coming Soon and Next Fest dates with a protected buffer. Export to CSV or your calendar."
+description: "Plan your game schedule free: enter a launch date, scope and platforms to get alpha, beta, certification and Steam dates with a protected buffer."
 image: "/img/heroes/273153.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"

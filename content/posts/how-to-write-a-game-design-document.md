@@ -2,7 +2,7 @@
 title: "How to Write a Game Design Document (GDD) Step by Step"
 date: 2026-06-04T12:23:59.741108+00:00
 draft: false
-description: "Learn how to write a game design document that your team will read: the five core sections, the right length, and how to keep it current."
+description: "To write a game design document your team will read, use five core sections, the right length, and a plan to keep it current as the game changes."
 image: "/img/heroes/9572697.jpg"
 categories: ["production"]
 tags: ["write", "game", "design", "document"]

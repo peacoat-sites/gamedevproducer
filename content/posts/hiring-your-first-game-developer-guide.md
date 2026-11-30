@@ -2,7 +2,7 @@
 title: "How To Hire Your First Game Developer"
 date: 2026-06-11T12:26:14.180801+00:00
 draft: false
-description: "Learn how to hire your first game developer with confidence. Discover key skills to look for, interview tips, and budgeting advice to build your dream game team"
+description: "How to hire your first game developer: match your bottleneck to a role, then judge portfolios, weigh contractor vs. employee, and set pay."
 image: "/img/heroes/36706460.jpg"
 categories: ["team management"]
 tags: ["hiring", "your", "first", "game", "developer"]

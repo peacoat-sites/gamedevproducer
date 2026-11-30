@@ -1,9 +1,9 @@
 ---
-title: "Creative Conflict on Game Teams: When Disagreements Drive Better Games"
+title: "Creative Conflict on Game Teams: Resolve It Productively"
 date: 2026-07-29T11:00:06.044697+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn how to transform creative disagreements into stronger game design. Strategies for managing conflict productively on development teams."
+description: "Handle creative conflict on a game team by setting decision rules early. Covers what to do mid-dispute and how conflict varies by team size."
 image: "/img/heroes/6803519.jpg"
 categories: ["team management"]
 tags: ["managing", "creative", "conflict", "game", "team"]

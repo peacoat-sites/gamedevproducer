@@ -1,9 +1,9 @@
 ---
-title: "What Does an Associate Producer Do in Games? Responsibilities, Skills and Career Path"
+title: "What Does an Associate Producer Do in Games? Career Path"
 date: 2026-07-13T11:33:46.906442+00:00
 lastmod: 2026-11-26
 draft: false
-description: "An associate producer in games tracks schedules, coordinates teams, manages workstreams and reports risk to senior producers. See the daily work and how it varies."
+description: "An associate producer in games tracks schedules and reports risk to senior producers. See a realistic week and how the role changes by studio type."
 image: "/img/heroes/933245.jpg"
 categories: ["careers"]
 tags: ["associate", "producer", "game", "industry", "responsibilities"]

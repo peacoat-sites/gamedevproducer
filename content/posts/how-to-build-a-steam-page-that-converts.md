@@ -1,5 +1,5 @@
 ---
-title: "Convert More Players: The Steam Page Blueprint for Indie Devs"
+title: "Create a Steam Page That Converts: Capsule, Trailer, Tags"
 date: 2026-06-02T12:54:05.390929+00:00
 draft: false
 description: "Build a Steam page that converts visitors into wishlists and buyers: capsule art, trailer, short description, screenshots and tags, with what to fix first."

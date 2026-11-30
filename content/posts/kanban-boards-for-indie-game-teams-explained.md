@@ -1,8 +1,8 @@
 ---
-title: "Kanban Boards: The Project System Indie Studios Actually Need"
+title: "Kanban Boards for Indie Game Teams: Setup and WIP Limits"
 date: 2026-06-30T11:24:23.049744+00:00
 draft: false
-description: "Learn how kanban boards help indie game teams stay organized, track tasks, and ship games faster with simple visual workflow management."
+description: "A kanban board shows an indie game team what is in progress and stuck. Covers game-specific board setup, WIP limits and where kanban breaks down."
 image: "/img/heroes/7580842.jpg"
 categories: ["project management"]
 tags: ["kanban", "boards", "indie", "game", "teams"]

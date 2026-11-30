@@ -1,9 +1,9 @@
 ---
-title: "How to Plan a Steam Next Fest Demo: Timeline, Scope and Deadlines"
+title: "Steam Next Fest Guide: Plan Your Demo, Timeline and Scope"
 date: 2026-07-24T10:31:45.350409+00:00
 lastmod: 2026-10-06
 draft: false
-description: "Plan a Steam Next Fest demo that converts: Valve's real deadlines for February and June 2027, eligibility rules, a week-by-week timeline, demo scope, playtesting, store page and streaming."
+description: "A Steam Next Fest guide with Valve's real deadlines for February and June 2027, eligibility rules, a week-by-week timeline and how to scope your demo."
 image: "/img/heroes/26580905.jpg"
 categories: ["publishing"]
 tags: ["plan", "game", "demo", "steam", "next"]

@@ -79,7 +79,7 @@ Live service games add another layer. Revenue isn't a single theatrical release 
 
 Film production runs on a mature, standardized toolset. Call sheets, script breakdowns, script supervisor reports, standardized budget templates. These have been industry standard for decades. Move between productions and the tools look familiar.
 
-Game production tooling is more fragmented and studio-specific. Some studios run Jira with custom workflows. Others use Hansoft, Shotgun, or elaborate Notion setups. Agile frameworks like Scrum and Kanban are common but applied inconsistently. Before you assume Scrum is the right choice, it's worth understanding when Kanban actually outperforms Scrum for game teams, because the answer isn't as obvious as most people assume.
+[Game production](/game-production-guide/) tooling is more fragmented and studio-specific. Some studios run Jira with custom workflows. Others use Hansoft, Shotgun, or elaborate Notion setups. Agile frameworks like Scrum and Kanban are common but applied inconsistently. Before you assume Scrum is the right choice, it's worth understanding when Kanban actually outperforms Scrum for game teams, because the answer isn't as obvious as most people assume.
 
 The iterative nature of game development also means the process methodology matters enormously. Film has a locked script as its north star. Games don't. Features change. Systems get cut or redesigned based on playtesting feedback. A producer who is used to executing against a fixed plan will struggle when the plan is a living document.
 

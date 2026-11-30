@@ -2,7 +2,7 @@
 title: "How Game Studios Learn From Failed Projects"
 date: 2026-05-25T21:47:02.833180+00:00
 draft: false
-description: "Learn how a structured game studio post-mortem process can improve your team, fix recurring problems, and ship better games with honest, actionable retrospectiv"
+description: "A post mortem in game development is a diagnostic tool. See why most fail, how to run the session, what to measure, and how to keep the lessons."
 image: "/img/heroes/7550286.jpg"
 categories: ["industry intel"]
 tags: ["game", "studio", "post-mortem", "process", "that"]

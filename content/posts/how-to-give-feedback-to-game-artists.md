@@ -3,7 +3,7 @@ title: "How to Give Feedback to Game Artists: A Producer's Guide to Better Art R
 date: 2026-07-25T10:04:01.233843+00:00
 lastmod: 2026-10-06
 draft: false
-description: "How to give feedback to game artists that speeds up revisions: describe what the art needs to do, match notes to the asset's stage, prioritize, and run reviews that end with agreement."
+description: "How to give feedback to game artists: describe what the art must do, match notes to the asset's stage, prioritize, and end reviews in agreement."
 image: "/img/heroes/8867373.jpg"
 categories: ["team management"]
 tags: ["give", "feedback", "game", "artists"]

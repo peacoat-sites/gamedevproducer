@@ -1,7 +1,7 @@
 ---
-title: "Game Engine Comparison: 12 Engines Compared Side by Side (2026)"
+title: "Game Engine Comparison: 12 Engines Side by Side (2026)"
 hide_title: true
-description: "Compare 12 game engines, including Unity, Unreal, Godot and GameMaker, by language, 2D/3D focus, pricing, royalties, and difficulty. Sort and filter to find your engine."
+description: "Game engine comparison of 12 engines, including Unity, Unreal, Godot and GameMaker, by language, 2D/3D focus, pricing, royalties and difficulty."
 date: 2026-06-12
 lastmod: 2026-11-26
 slug: "game-engine-comparison"

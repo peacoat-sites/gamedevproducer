@@ -43,7 +43,7 @@ What actually works in practice is pragmatic agile: taking the useful principles
 
 ## How Traditional Agile Breaks in Game Development
 
-Standard Scrum assumes that tasks are divisible into roughly equal chunks of effort, that velocity becomes predictable after a few sprints, and that a feature is done when it's done. None of these assumptions hold well in game production.
+Standard Scrum assumes that tasks are divisible into roughly equal chunks of effort, that velocity becomes predictable after a few sprints, and that a feature is done when it's done. None of these assumptions hold well in [game production](/game-production-guide/).
 
 Art is inherently unpredictable. A character animator might discover that the rig doesn't support a specific motion they're trying to execute. That's not a scope management failure, it's just how character animation works. Same with vfx, environment art, and technical art. The work is exploratory. You can't know for certain how long it'll take until you're doing it.
 

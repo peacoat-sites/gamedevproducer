@@ -3,7 +3,7 @@ title: "Risk Management in Game Production: Strategies That Work"
 date: 2026-07-21T10:36:12.962252+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn how to manage risk in game production: build a simple risk register, score risks by probability and impact, and pick tools like Notion, Jira or Sheets."
+description: "Risk management for game developers starts with a simple risk register, scoring by probability and impact, and tools like Notion, Jira or Sheets.Â."
 image: "/img/heroes/7437491.jpg"
 categories: ["production"]
 tags: ["risk", "management", "game", "production", "explained"]

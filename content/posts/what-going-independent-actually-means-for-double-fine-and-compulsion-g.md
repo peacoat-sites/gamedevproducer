@@ -1,5 +1,5 @@
 ---
-title: "What Going Independent Actually Means for Double Fine and Compulsion Games"
+title: "Double Fine and Compulsion Games Go Independent: What It Means"
 date: 2026-07-23T10:37:20.383827+00:00
 lastmod: 2026-10-06
 draft: false

@@ -3,7 +3,7 @@ title: "Keeping Your Game Team Motivated: Strategies That Actually Work"
 date: 2026-07-13T11:36:17.796469+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Build momentum and morale in your small game studio. Discover practical strategies to keep your team engaged, focused, and excited about shipping great games."
+description: "Keep a small game team motivated by making progress visible and giving ownership, plus spotting early signs, boredom, and the long middle slump."
 image: "/img/heroes/6803525.jpg"
 categories: ["team management"]
 tags: ["keep", "small", "game", "team", "motivated"]

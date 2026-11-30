@@ -35,7 +35,7 @@ Broken pipelines are one of the most common reasons projects stall.
 
 ## The honest definition
 
-A game production pipeline is the end-to-end process through which a game gets made, from the first concept sketches to the build that ships on a storefront. It covers people, tools, workflows, and handoffs. Every discipline in game dev, art, design, audio, engineering, QA, has its own internal pipeline, and those pipelines have to connect to each other in ways that don't create constant bottlenecks.
+A [game production](/game-production-guide/) pipeline is the end-to-end process through which a game gets made, from the first concept sketches to the build that ships on a storefront. It covers people, tools, workflows, and handoffs. Every discipline in game dev, art, design, audio, engineering, QA, has its own internal pipeline, and those pipelines have to connect to each other in ways that don't create constant bottlenecks.
 
 The word "pipeline" originally comes from the art side of game production. Character art pipelines, environment art pipelines, VFX pipelines. Raw input goes in one end, a game-ready asset comes out the other. That metaphor expanded over time to cover the whole production process, and I think it's actually useful because it keeps you thinking about flow rather than just tasks.
 

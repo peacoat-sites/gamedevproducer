@@ -3,7 +3,7 @@ title: "Document Game Systems: A Team Guide to Rules and Mechanics"
 date: 2026-08-04T11:00:40.703185+00:00
 lastmod: 2026-11-26
 draft: false
-description: "Learn how to document game systems in three layers (intent, behavior, edge cases), pick the right format, and get your team to write docs that stay useful."
+description: "Good game documentation has three layers: intent, behavior and edge cases. Covers formats, drawing state machines, and getting the team to write docs."
 image: "/img/heroes/6557749.jpg"
 categories: ["production"]
 tags: ["document", "game", "systems", "your", "team"]

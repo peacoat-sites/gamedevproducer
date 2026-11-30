@@ -33,7 +33,7 @@ Most game development schedules are wrong the moment you finish writing them. No
 
 ## Why Your Mental Model of "The Schedule" Is Probably Broken
 
-Most people come into game production thinking a schedule is a prediction. You list all the tasks, estimate the hours, stack them against your team's capacity, and land on a ship date. That's project management 101, and it works great for building a bridge or rolling out a software update with well-defined requirements.
+Most people come into [game production](/game-production-guide/) thinking a schedule is a prediction. You list all the tasks, estimate the hours, stack them against your team's capacity, and land on a ship date. That's project management 101, and it works great for building a bridge or rolling out a software update with well-defined requirements.
 
 Games don't have well-defined requirements. You're discovering the game as you make it. A mechanic that looked solid on paper spends three months in engine before your lead designer admits it isn't fun. An artist knocks out a character in two days and then spends three weeks on the next one because the reference was ambiguous. Your milestone date was based on the version of the game you imagined in month one, not the one you're actually building in month six.
 

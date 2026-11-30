@@ -2,7 +2,7 @@
 title: "Get Your Game on Steam: The $100 Fee and What Comes Next"
 date: 2026-11-18T17:22:31.854715+00:00
 draft: false
-description: "Learn the Steam publishing fee, revenue split, and complete steps to launch your indie game on the world's largest PC gaming platform."
+description: "The Steam Direct fee is $100 per app, recouped at $1,000 in adjusted gross revenue. Covers account setup, store page, builds and revenue split."
 image: "/img/heroes/13450798.jpg"
 categories: ["publishing"]
 tags: ["your", "game", "steam"]

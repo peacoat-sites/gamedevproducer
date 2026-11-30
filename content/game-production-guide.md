@@ -1,10 +1,10 @@
 ---
-title: "Game Production Guide: How Games Get Made, From Concept to Live Ops"
+title: "Game Production Guide: Phases, Planning and Live Ops"
 hide_title: true
 date: 2026-10-06
 lastmod: 2026-11-26
 slug: "game-production-guide"
-description: "Game production explained: the phases from concept to live ops, plus planning, team management, shipping and the producer career, with guides and tools for each."
+description: "Game production explained: phases from concept to live ops, plus planning, running the team, shipping and the producer career, with tools for each."
 image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"

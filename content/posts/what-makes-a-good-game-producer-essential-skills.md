@@ -1,5 +1,5 @@
 ---
-title: "The Core Skills Every Game Producer Needs"
+title: "Skills Necessary to Be a Good Video Game Producer"
 date: 2026-05-29T03:09:26.650340+00:00
 draft: false
 description: "Discover the essential skills every game producer needs to succeed, from leadership and communication to budgeting and project management in game development."

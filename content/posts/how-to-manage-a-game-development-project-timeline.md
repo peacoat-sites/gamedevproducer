@@ -2,7 +2,7 @@
 title: "Keep Your Game Project On Track: Timeline Management Guide"
 date: 2026-06-04T12:22:00.674646+00:00
 draft: false
-description: "Plan your game development project timeline with confidence. Learn key strategies for scheduling milestones, managing scope, and keeping your team on track."
+description: "Game dev project management starts with a timeline you tend weekly. Covers building it, the weekly review, catching up when behind, and tools worth using."
 image: "/img/heroes/7580765.jpg"
 categories: ["project management"]
 tags: ["manage", "game", "development", "project", "timeline"]

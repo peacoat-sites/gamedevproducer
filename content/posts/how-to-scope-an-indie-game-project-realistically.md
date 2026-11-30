@@ -1,8 +1,8 @@
 ---
-title: "How to Scope an Indie Game Project Realistically"
+title: "Overscoping in Indie Games: How to Scope Realistically"
 date: 2026-05-31T11:11:35.901305+00:00
 draft: false
-description: "Learn how to scope an indie game project realistically with practical tips on setting limits, cutting features, and shipping a finished game without burning out"
+description: "Stop overscoping your indie game by running a scope audit, estimating time honestly and checking real team capacity, with a scoped vs unscoped table."
 image: "/img/heroes/14547032.jpg"
 categories: ["project management"]
 tags: ["scope", "indie", "game", "project", "realistically"]
@@ -121,7 +121,7 @@ The single biggest predictor of whether an indie game ships is whether the team 
 
 Scoping isn't a one-time meeting. It's an ongoing production discipline, and the right tools make it dramatically easier to maintain.
 
-For project management, **HacknPlan** was built specifically for game development and uses a task structure that maps naturally to game production. It's free for small teams. If you want something more flexible, **Linear** is fast, clean, and handles backlogs well. **Notion** works for documentation-heavy teams who want design docs and task tracking in one place.
+For project management, **HacknPlan** was built specifically for game development and uses a task structure that maps naturally to [game production](/game-production-guide/). It's free for small teams. If you want something more flexible, **Linear** is fast, clean, and handles backlogs well. **Notion** works for documentation-heavy teams who want design docs and task tracking in one place.
 
 For tracking estimates versus actuals, **Toggl Track** is free and simple, and quickly shows you where estimates are wrong. After two or three sprints of tracking real time, your estimates will improve measurably.
 

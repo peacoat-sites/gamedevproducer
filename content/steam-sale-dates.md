@@ -1,12 +1,12 @@
 ---
-title: "Steam Sale and Next Fest Dates 2026-2027: The Developer Calendar"
+title: "Steam Next Fest and Sale Dates 2027: Developer Calendar"
 hide_title: true
 date: 2026-10-06
 lastmod: 2026-10-06
 slug: "steam-sale-dates"
 categories: ["publishing"]
 tool: true
-description: "Every Steam seasonal sale, Next Fest and themed fest for 2026 and 2027 with registration deadlines, plus a checker that tells you when your game can discount and which sales it can join."
+description: "Steam Next Fest February 2027 plus every seasonal sale and themed fest for 2026 and 2027, with registration deadlines and a discount eligibility checker."
 image: "/img/heroes/26580905.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
