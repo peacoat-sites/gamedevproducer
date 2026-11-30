@@ -81,8 +81,8 @@ When you get a Slack saying "we need to talk about the combat system," that's no
 
 If you want to go deeper on the systems side:
 
-- **"The Art of Game Design" by Jesse Schell** won't teach you production directly, but it builds the design literacy that makes you a better partner across titles.
-- **"Agile Game Development" by Clinton Keith** is the closest thing to a textbook for this environment. Practical and honest.
+- **"[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell** won't teach you production directly, but it builds the design literacy that makes you a better partner across titles.
+- **"[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)" by Clinton Keith** is the closest thing to a textbook for this environment. Practical and honest.
 - **Project Management Professional (PMP) certification** or, more specifically for games, **the PMI-ACP** track covers portfolio management concepts that transfer well.
 - **MasterClass on Game Design by Will Wright** gives you design context that helps you ask smarter scope questions.
 - **GDC Vault** has multiple sessions on production at scale. Free, searchable by topic.

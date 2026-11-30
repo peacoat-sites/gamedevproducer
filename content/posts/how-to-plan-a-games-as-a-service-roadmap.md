@@ -102,7 +102,7 @@ For the player lifecycle and metrics side, GameAnalytics is free at the base tie
 
 For stakeholder-facing roadmap communication, ProductPlan produces clean visual roadmaps that look good in pitch decks and executive reviews. It's not a project management tool. It's a communication tool. That distinction matters.
 
-On the reading side: "The Art of Game Design" by Jesse Schell (3rd edition) has surprisingly strong thinking on player experience over time that maps directly to roadmap sequencing. "Sprint" by Jake Knapp from Google Ventures isn't game-specific but the decision-making frameworks apply directly to H2 planning. For live-service depth, search the GDC Vault for postmortems and talks from long-running live games on how they plan and communicate roadmaps. For the scheduling side of a launch, the [game development schedule planner](/game-development-schedule-planner/) has a live-service mode with technical tests, soft launch and season readiness.
+On the reading side: "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)" by Jesse Schell (3rd edition) has surprisingly strong thinking on player experience over time that maps directly to roadmap sequencing. "Sprint" by Jake Knapp from Google Ventures isn't game-specific but the decision-making frameworks apply directly to H2 planning. For live-service depth, search the GDC Vault for postmortems and talks from long-running live games on how they plan and communicate roadmaps. For the scheduling side of a launch, the [game development schedule planner](/game-development-schedule-planner/) has a live-service mode with technical tests, soft launch and season readiness.
 
 
 

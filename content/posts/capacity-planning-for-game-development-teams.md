@@ -73,7 +73,7 @@ Build a simple capacity map broken down by discipline. Spreadsheet, Notion table
 | **Shotgrid (Autodesk)** | Asset-heavy production pipelines | Resource scheduling, bid tracking | Strong for art-heavy teams |
 | **Trello** | Very small teams | None natively | Limited for real capacity work |
 
-**"The Game Production Handbook" by Heather Maxwell Chandler** remains one of the most practical references on resource planning in actual game production. Coursera and LinkedIn Learning both offer project management courses that cover capacity fundamentals, though you'll need to adapt frameworks from general software to game dev realities.
+**"[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)" by Heather Maxwell Chandler** remains one of the most practical references on resource planning in actual game production. Coursera and LinkedIn Learning both offer project management courses that cover capacity fundamentals, though you'll need to adapt frameworks from general software to game dev realities.
 
 ## The Invisible Capacity Drain: Lead Time
 

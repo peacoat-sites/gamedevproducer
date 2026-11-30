@@ -79,7 +79,7 @@ A few tools worth having:
 - **Linear or Jira**: Async task tracking that lets quiet contributors show progress without needing to perform it verbally
 - **Loom**: Short async video updates, useful for people who communicate better with prep time but still want a human element
 - **Miro or FigJam**: Visual async collaboration that works well for introverts doing pre-work before a synchronous session
-- **"An Elegant Puzzle" by Will Larson**: Best practical management book I've recommended in years, especially for technical creative leads
+- **"[An Elegant Puzzle](https://www.amazon.com/s?k=an+elegant+puzzle+will+larson+book&tag=contentportfo-20)" by Will Larson**: Best practical management book I've recommended in years, especially for technical creative leads
 - **"Quiet" by Susan Cain**: Not a management manual, but it'll permanently change how you read a room
 
 ## The Crunch Variable

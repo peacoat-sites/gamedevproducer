@@ -90,7 +90,7 @@ Track your schedule. This sounds obvious. Most indie studios don't actually do i
 
 For communication, Slack or Discord both work. Discord is free and many indie teams already live there. The key thing: keep design decisions out of chat and into a documented decision log. Chat is ephemeral. Decisions about how your save system works need to be findable six months later.
 
-"The Game Production Handbook" by Heather Maxwell Chandler is the closest thing to a complete reference for production processes. Jason Schreier's "Blood, Sweat, and Pixels" isn't a how-to, but reading what went wrong at studios larger than yours is useful calibration. On the business side, *The Business of Indie Games* by Alex Josef and Alex Kanaris-Sotiriou covers funding, publishing and marketing for independent studios.
+"[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)" by Heather Maxwell Chandler is the closest thing to a complete reference for production processes. Jason Schreier's "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier&tag=contentportfo-20)" isn't a how-to, but reading what went wrong at studios larger than yours is useful calibration. On the business side, *The Business of Indie Games* by Alex Josef and Alex Kanaris-Sotiriou covers funding, publishing and marketing for independent studios.
 
 For something game-specific and practical, the GDC Vault has hundreds of postmortem talks, many free, where developers explain what worked and what didn't on actual shipped titles. That's your best continuing education.
 

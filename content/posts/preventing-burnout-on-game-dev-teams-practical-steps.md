@@ -104,7 +104,7 @@ Burnout prevention is an operational problem, and operations have tooling.
 
 **Notion or Confluence** for documentation that reduces the bus-factor anxiety driving a lot of overtime. When knowledge lives in one person's head, that person can never fully disconnect.
 
-For professional development on this specifically: Jason Schreier's *Blood, Sweat, and Pixels* is required reading for understanding how scope and crunch interact at the production level. Less a how-to than a brutal case study collection. For the evidence behind sustainable pace, Evan Robinson's essay "Why Crunch Mode Doesn't Work: Six Lessons," published by the IGDA in 2005, is still the clearest summary.
+For professional development on this specifically: Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book+jason+schreier&tag=contentportfo-20)* is required reading for understanding how scope and crunch interact at the production level. Less a how-to than a brutal case study collection. For the evidence behind sustainable pace, Evan Robinson's essay "Why Crunch Mode Doesn't Work: Six Lessons," published by the IGDA in 2005, is still the clearest summary.
 
 The best producers treat team sustainability the same way they treat the critical path: something to be actively managed, with clear owners and visible metrics, not left to chance or goodwill. The games that ship well aren't made by teams who grind hardest. They're made by teams that were still functional, still motivated, and still actually there in the final three months when it mattered most.
 

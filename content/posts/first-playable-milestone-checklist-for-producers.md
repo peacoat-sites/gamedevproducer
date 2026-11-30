@@ -123,7 +123,7 @@ For milestone tracking, HacknPlan is purpose-built for game dev and handles mile
 
 For playtest session documentation, Loom is underrated. Record the playtest, timestamp your notes, and you have a reference that's harder to argue with than memory. For anything more structured, PlaytestCloud is worth the cost if you're doing remote unmoderated playtests.
 
-If you want to go deeper on production methodology, *The Game Production Handbook* by Heather Maxwell Chandler is the closest thing to a standard text the industry has, and it covers milestone structures in useful detail. Raph Koster's *A Theory of Fun* isn't a production book, but understanding it will make you better at assessing whether your first playable is actually testing the right thing.
+If you want to go deeper on production methodology, *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler is the closest thing to a standard text the industry has, and it covers milestone structures in useful detail. Raph Koster's *[A Theory of Fun](https://www.amazon.com/s?k=a+theory+of+fun+raph+koster&tag=contentportfo-20)* isn't a production book, but understanding it will make you better at assessing whether your first playable is actually testing the right thing.
 
 ## Sources
 

@@ -79,7 +79,7 @@ Two habits compound. First, make risk discussable: a short weekly review where l
 
 Jira remains the default at mid-size and large studios, Notion is common at smaller ones, and Autodesk Flow Production Tracking (formerly ShotGrid) is widespread where asset pipelines are heavy. Fluency in all three makes you more hireable.
 
-Three books earn their place: *The Art of Game Design* by Jesse Schell for design fundamentals; *Slack* by Tom DeMarco, which explains why slack in a schedule is how functional teams survive rather than a sign of dishonest estimates; and *Agile Game Development* by Clinton Keith, the closest thing the industry has to a production field manual. The GDC Vault's postmortems are also worth time, because they show how real projects went wrong.
+Three books earn their place: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)* by Jesse Schell for design fundamentals; *Slack* by Tom DeMarco, which explains why slack in a schedule is how functional teams survive rather than a sign of dishonest estimates; and *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* by Clinton Keith, the closest thing the industry has to a production field manual. The GDC Vault's postmortems are also worth time, because they show how real projects went wrong.
 
 ## What comes next
 

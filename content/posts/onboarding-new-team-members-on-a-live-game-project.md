@@ -84,7 +84,7 @@ A few things that actually help:
 
 **Knowledge capture:** Loom for async video walkthroughs of complex systems. A 10-minute screen recording of how the content pipeline works beats a 40-page doc.
 
-**Books worth assigning:** *The Art of Game Design* by Jesse Schell for design philosophy grounding, and *Agile Game Development* by Clinton Keith for understanding how sprint cadence applies to live ops specifically. For producers who are also managing people dynamics on a tight team, *The Making of a Manager* by Julie Zhuo is genuinely practical.
+**Books worth assigning:** *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell for design philosophy grounding, and *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith for understanding how sprint cadence applies to live ops specifically. For producers who are also managing people dynamics on a tight team, *The Making of a Manager* by Julie Zhuo is genuinely practical.
 
 **Talks:** GDC's free production talks, on YouTube and in the GDC Vault, include live-service postmortems that are good context-setting without pulling senior staff away from their actual work.
 

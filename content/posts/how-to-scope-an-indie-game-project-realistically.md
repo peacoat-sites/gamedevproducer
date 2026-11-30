@@ -125,7 +125,7 @@ For project management, **HacknPlan** was built specifically for game developmen
 
 For tracking estimates versus actuals, **Toggl Track** is free and simple, and quickly shows you where estimates are wrong. After two or three sprints of tracking real time, your estimates will improve measurably.
 
-For learning fundamentals, Heather Chandler's *The Game Production Handbook* is the most practical field guide I've found. For something shorter, GDC's free talks on YouTube include several on choosing and scoping a game you can actually finish.
+For learning fundamentals, Heather Chandler's *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+chandler&tag=contentportfo-20)* is the most practical field guide I've found. For something shorter, GDC's free talks on YouTube include several on choosing and scoping a game you can actually finish.
 
 If you want hands-on, indie-focused material, **GameDev.tv** courses cover production alongside technical work. To test your scope against a real calendar, run it through the [game development schedule planner](/game-development-schedule-planner/).
 

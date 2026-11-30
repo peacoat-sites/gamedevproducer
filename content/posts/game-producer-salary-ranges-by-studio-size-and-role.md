@@ -112,7 +112,7 @@ One piece of context should frame the whole conversation: in the GDC 2025 survey
 
 Documented wins are negotiating leverage, so keep your own production records even when your studio mandates a tool. [Notion](https://www.notion.so) and [Linear](https://linear.app) both work well for a personal log of shipped milestones and outcomes.
 
-For grounding, two books earn their place on a producer's shelf: *The Art of Game Design* by Jesse Schell for design fundamentals that make you harder to underpay, and *Blood, Sweat, and Pixels* by Jason Schreier for an honest look at what production really looks like under pressure.
+For grounding, two books earn their place on a producer's shelf: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell for design fundamentals that make you harder to underpay, and *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)* by Jason Schreier for an honest look at what production really looks like under pressure.
 
 ## Sources
 

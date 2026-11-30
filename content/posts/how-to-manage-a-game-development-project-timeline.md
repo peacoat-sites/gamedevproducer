@@ -97,7 +97,7 @@ Most of the time, cut scope and adjust the milestone. Then figure out why you fe
 
 For lighter-weight sprint tracking without the chaos of a 400-message Discord server, [Linear](https://linear.app) works well for small teams, and the velocity tracking alone earns its keep if you run regular sprint planning.
 
-On the reading side, Clinton Keith's *Agile Game Development* is the most practical book I know on adapting sprint methodology to games, precisely because Keith is honest about where agile breaks down in a game context and what to do about it. Jesse Schell's *The Art of Game Design* isn't a production book, but the lens it gives you on what a game actually is helps you make faster scope calls.
+On the reading side, Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* is the most practical book I know on adapting sprint methodology to games, precisely because Keith is honest about where agile breaks down in a game context and what to do about it. Jesse Schell's *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* isn't a production book, but the lens it gives you on what a game actually is helps you make faster scope calls.
 
 The calendar is going to move whether you're watching it or not. The only question is whether you're driving that movement intentionally, or just finding out about it after the fact.
 

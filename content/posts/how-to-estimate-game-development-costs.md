@@ -109,7 +109,7 @@ For collaborative estimation and documentation, **Confluence** pairs with Jira i
 
 For budgeting specifically, a well-structured **Google Sheet or Excel workbook** with linked tabs for headcount, task estimates, and cash flow forecasting will beat a fancy tool that doesn't fit your workflow. The tool matters less than the discipline of actually updating it.
 
-On the learning side, *The Game Production Handbook* by Heather Maxwell Chandler is the closest thing the industry has to a textbook on production fundamentals. The GDC Vault's production talks and postmortems, many of them free, show how real budgets held up. To turn this method into numbers quickly, use the [indie game budget calculator](/indie-game-budget-calculator/).
+On the learning side, *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler is the closest thing the industry has to a textbook on production fundamentals. The GDC Vault's production talks and postmortems, many of them free, show how real budgets held up. To turn this method into numbers quickly, use the [indie game budget calculator](/indie-game-budget-calculator/).
 
 ## How to Present Estimates to Stakeholders Without Lying to Yourself
 

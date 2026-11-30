@@ -87,7 +87,7 @@ This section is what developers skip most often and regret loudest. Technical is
 - Build and test your gold master on a clean machine that isn't your dev machine
 - Verify where save files live and what happens if they corrupt
 - Test your Steam Achievements or platform-specific features on actual hardware
-- Verify your controller mapping works with Xbox and PlayStation controllers if you claim controller support
+- Verify your controller mapping works with [Xbox and PlayStation controllers](https://www.amazon.com/s?k=xbox+playstation+game+controller&tag=contentportfo-20) if you claim controller support
 - Enable crash reporting. Services such as **Sentry** and **Backtrace** support game crash reporting, and Sentry has a free tier for individual developers.
 
 **One week before launch:**

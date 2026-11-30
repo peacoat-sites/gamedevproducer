@@ -97,7 +97,7 @@ Let's talk tools, because producers always want to know what to use.
 
 My honest take: for teams under 8 people, a well-maintained spreadsheet combined with Trello or Notion gets you 80% of the way there. For teams above 15, you need something like Jira or Hansoft because the coordination cost of informal systems starts eating everyone's time.
 
-If you want to go deeper on production methodology, the book I recommend most often is *Game Production Toolbox* by Heather Maxwell Chandler. It's dense and practical, not theoretical. Clinton Keith's *Agile Game Development* is also worth reading if you want to understand how to actually adapt Scrum and Kanban to game teams, which is different from adapting it to software teams in ways that matter.
+If you want to go deeper on production methodology, the book I recommend most often is *Game Production Toolbox* by Heather Maxwell Chandler. It's dense and practical, not theoretical. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* is also worth reading if you want to understand how to actually adapt Scrum and Kanban to game teams, which is different from adapting it to software teams in ways that matter.
 
 For talks, the GDC Vault has production-focused sessions and postmortems worth searching, many of them candid about how schedules went wrong.
 

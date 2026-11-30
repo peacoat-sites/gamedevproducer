@@ -85,7 +85,7 @@ For brief creation and style documentation, Confluence or Notion pages with embe
 
 Communication-wise, Loom is worth having. Being able to record a 90-second video walking through revision notes on an asset is faster and clearer than writing the same feedback in text, and vendors almost universally prefer it. Free tier is adequate for most outsource workflows.
 
-For producers who want to go deeper on the craft side, "The Art of Game Design" by Jesse Schell isn't an outsource management book but it'll sharpen your ability to articulate visual intent, which directly improves brief quality. On the production methodology side, Clinton Keith's "[Agile Game Development](/posts/agile-game-development-what-actually-works-in-practice/)" covers cross-team coordination patterns that apply directly to vendor workflows.
+For producers who want to go deeper on the craft side, "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)" by Jesse Schell isn't an outsource management book but it'll sharpen your ability to articulate visual intent, which directly improves brief quality. On the production methodology side, Clinton Keith's "[Agile Game Development](/posts/agile-game-development-what-actually-works-in-practice/)" covers cross-team coordination patterns that apply directly to vendor workflows.
 
 ## Sources
 

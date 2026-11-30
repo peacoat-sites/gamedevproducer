@@ -82,7 +82,7 @@ Here's what actually works for getting better estimates before production locks 
 4. **Track your estimate accuracy per sprint.** If you're consistently off by 40%, adjust your estimation formula. This is called velocity tracking, and it's standard in agile frameworks for good reason.
 5. **Run a pre-mortem.** Before you commit to a timeline, ask the team: "Assume we shipped late. What caused it?" You'll surface risks nobody was consciously acknowledging.
 
-Tools: **Jira** with proper sprint velocity tracking is the industry standard for mid-to-large teams. **Hack n' Plan** is built specifically for game dev and handles task breakdown well. For learning the methodology, Jason Schreier's *Blood, Sweat, and Pixels* is essential reading. It's not a textbook but it shows you what these failures look like from the inside.
+Tools: **Jira** with proper sprint velocity tracking is the industry standard for mid-to-large teams. **Hack n' Plan** is built specifically for game dev and handles task breakdown well. For learning the methodology, Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)* is essential reading. It's not a textbook but it shows you what these failures look like from the inside.
 
 ## The "What Went Right" Section Is Often a Warning Sign
 

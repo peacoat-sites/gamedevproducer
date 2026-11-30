@@ -81,7 +81,7 @@ The last question especially. An evasive answer to it is a real warning sign.
 
 Interviewers at mid-size and larger studios will assume you know at least one project management platform deeply. JIRA is still the default for many studios; Hansoft shows up frequently in AAA; some indie/AA studios are running on Shortcut (formerly Clubhouse) or even Linear. Knowing the philosophy behind any tool matters more than knowing the specific buttons.
 
-Beyond project management software, producers who can discuss resource planning tools (Smartsheet, Float) and have read something like *The Art of Game Design* by Jesse Schell or *Blood, Sweat, and Pixels* by Jason Schreier tend to have richer conversations in interviews. Not because the books are required reading, but because producers who read about game development think about it differently.
+Beyond project management software, producers who can discuss resource planning tools (Smartsheet, Float) and have read something like *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell or *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)* by Jason Schreier tend to have richer conversations in interviews. Not because the books are required reading, but because producers who read about game development think about it differently.
 
 For async communication and documentation, Notion and Confluence still dominate. If you haven't used either, spend a week with one of them before your next interview loop.
 

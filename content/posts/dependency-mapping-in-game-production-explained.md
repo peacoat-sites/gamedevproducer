@@ -25,7 +25,7 @@ faqs:
     a: "Identify the full downstream impact first, before escalating. Walk the dependency chain forward from the broken task and list every affected deliverable with its delay estimate. Then bring that list to the decision-makers, not just the problem in isolation. That's what turns a dependency crisis into a recoverable schedule conversation."
 ---
 
-Dependency mapping is one of those production fundamentals that every experienced producer swears by and roughly half of new producers skip entirely. Don't skip it. If your team has more than a handful of people and your content list runs longer than a whiteboard can hold, an unmapped dependency web will eventually stall a critical path you didn't know existed.
+Dependency mapping is one of those production fundamentals that every experienced producer swears by and roughly half of new producers skip entirely. Don't skip it. If your team has more than a handful of people and your content list runs longer than a [whiteboard](https://www.amazon.com/s?k=whiteboard+for+office+planning&tag=contentportfo-20) can hold, an unmapped dependency web will eventually stall a critical path you didn't know existed.
 
 The core idea is straightforward: a dependency map identifies which tasks, assets, features, or systems must be completed before another can start (or finish). It's the difference between scheduling your audio team to implement a boss's combat sounds and discovering mid-sprint that the character controller still doesn't have finalized hit reactions. That discovery on paper costs an hour. That discovery in production costs a sprint.
 

@@ -82,7 +82,7 @@ Generic project management templates don't account for how games actually break.
 Don't build this alone. A risk register written by the producer in isolation misses the risks only the people doing the work can see. Here's a process that actually works:
 
 1. Block 90 minutes with your leads (design, engineering, art, audio, production).
-2. Give everyone five minutes of silent writing first. Each person writes their top five worries on sticky notes or a shared doc.
+2. Give everyone five minutes of silent writing first. Each person writes their top five worries on [sticky notes](https://www.amazon.com/s?k=sticky+notes&tag=contentportfo-20) or a shared doc.
 3. Read every risk out loud. Group the duplicates.
 4. Score each one together using a quick dot vote for probability and impact. Don't let one voice dominate the scoring.
 5. Assign an owner to every risk with a score above 12. Below that, batch-review monthly.
@@ -106,7 +106,7 @@ Don't let the register bloat forever. If you're adding risks but never closing t
 
 For the register itself, **Notion** with a filtered database view is my recommendation for indie and mid-size teams. You can link risks directly to sprint tasks, which creates useful traceability. **Airtable** works similarly. For teams already inside Jira, the Confluence marketplace has risk register templates that integrate cleanly.
 
-If you want to go deeper on the production methodology behind all of this, Heather Maxwell Chandler's *The Game Production Toolbox* is the most practical book I've found on applied production methods for games specifically. Clinton Keith's *Agile Game Development* also covers risk framing in a way that's actually adapted for creative iteration cycles, not just software engineering contexts.
+If you want to go deeper on the production methodology behind all of this, Heather Maxwell Chandler's *[The Game Production Toolbox](https://www.amazon.com/s?k=the+game+production+toolbox+heather+maxwell+chandler&tag=contentportfo-20)* is the most practical book I've found on applied production methods for games specifically. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* also covers risk framing in a way that's actually adapted for creative iteration cycles, not just software engineering contexts.
 
 The best risk registers aren't the most elaborate ones. They're the ones the team actually reads. Start simple, review consistently, and use the postmortem from your last project to seed the register for your next one. The risks that killed your last schedule are almost always lurking in your next one, just wearing different names.
 

@@ -130,7 +130,7 @@ A few tools worth knowing if you're building or improving your estimation proces
 
 **Notion** plus a manual velocity spreadsheet works fine for teams under 6 people. Overhead stays low. You lose some automation but gain flexibility.
 
-For reading: McConnell's "Software Estimation" is the canonical text on the math. For something more game-specific, "The Game Production Handbook" by Heather Maxwell Chandler is solid on production workflow and milestone structure. Jason Schreier's "Blood, Sweat, and Pixels" isn't a production manual, but every game producer should read it to understand what bad estimation and bad production culture actually does to a team.
+For reading: McConnell's "Software Estimation" is the canonical text on the math. For something more game-specific, "[The Game Production Handbook](https://www.amazon.com/s?k=game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)" by Heather Maxwell Chandler is solid on production workflow and milestone structure. Jason Schreier's "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier&tag=contentportfo-20)" isn't a production manual, but every game producer should read it to understand what bad estimation and bad production culture actually does to a team.
 
 For learning the discipline more formally, Michigan State University's Game Design and Development specialization on Coursera touches on production fundamentals, and the IGDA's own professional development resources are underused by most indie devs who would benefit from them.
 

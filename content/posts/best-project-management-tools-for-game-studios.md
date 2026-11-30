@@ -129,9 +129,9 @@ The tooling conversation is downstream of production methodology. If your proces
 
 **Books:**
 
-- *The Game Production Handbook* by Heather Maxwell Chandler is still the most comprehensive text on game production practice. Read it before you configure anything.
-- *Agile Game Development* by Clinton Keith is the definitive resource on adapting Scrum and Kanban to game contexts. It's honest about where agile works and where it doesn't in game dev.
-- *The Art of Game Design* by Jesse Schell isn't a production book, but producers who don't understand design make bad prioritization decisions. Worth reading.
+- *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler is still the most comprehensive text on game production practice. Read it before you configure anything.
+- *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* by Clinton Keith is the definitive resource on adapting Scrum and Kanban to game contexts. It's honest about where agile works and where it doesn't in game dev.
+- *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)* by Jesse Schell isn't a production book, but producers who don't understand design make bad prioritization decisions. Worth reading.
 
 **Courses:**
 

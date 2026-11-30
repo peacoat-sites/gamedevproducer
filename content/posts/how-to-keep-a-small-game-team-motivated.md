@@ -96,7 +96,7 @@ That "Long Middle" is where most small teams either figure out how to sustain th
 
 For project tracking, I'd recommend Linear over Jira for small teams right now (current as of July 2026). Jira is powerful but the overhead-to-team-size ratio is punishing for six or fewer people. Linear is faster, cleaner, and the backlog doesn't feel like a graveyard of forgotten tasks. Notion or Obsidian for documentation depending on whether you prefer collaborative or local-first. For async video updates (which I find more human than long text), Loom is still the go-to.
 
-For producers who want to go deeper on this stuff, "The Progress Principle" by Amabile and Kramer is genuinely useful, not theoretical fluff. Jason Schreier's "Blood, Sweat, and Pixels" is worth reading not as a how-to but as a motivation autopsy of what happens when teams hold together under pressure (and when they don't).
+For producers who want to go deeper on this stuff, "The Progress Principle" by Amabile and Kramer is genuinely useful, not theoretical fluff. Jason Schreier's "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)" is worth reading not as a how-to but as a motivation autopsy of what happens when teams hold together under pressure (and when they don't).
 
 ## Sources
 

@@ -62,7 +62,7 @@ This table lives in your project management tool, gets reviewed at every milesto
 
 Good producers know their way around **Jira**, **Flow Production Tracking** (formerly ShotGrid), **Notion**, **Confluence**, or whatever system the team uses. They're not religious about any of them. The tool serves the process, not the other way around. I've watched producers spend more time building beautiful dashboards than actually talking to their team. The dashboard can't tell you that your senior designer is burned out.
 
-For book recommendations: *The Art of Game Design* by Jesse Schell isn't a producer book, but every producer should read it to understand how designers think. *Agile Game Development* by Clinton Keith is the most practical production methodology book specific to games. For practice questions on all of these skills, see [game producer interview questions](/posts/interview-questions-for-game-producer-roles/).
+For book recommendations: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell isn't a producer book, but every producer should read it to understand how designers think. *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith is the most practical production methodology book specific to games. For practice questions on all of these skills, see [game producer interview questions](/posts/interview-questions-for-game-producer-roles/).
 
 For task tracking on smaller indie projects, **Trello** or **Notion** databases work fine. Don't let anyone tell you you're not a real studio because you're not running Jira.
 

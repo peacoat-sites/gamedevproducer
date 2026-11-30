@@ -51,7 +51,7 @@ Where programs often underdeliver: agile and Scrum as actually practiced in stud
 
 The self-taught producers who succeed share one pattern: they ship something, document it, and talk honestly about what went wrong. A realistic structure looks like this.
 
-**Months 1 to 6: foundations.** Read *The Art of Game Design* by Jesse Schell for how designers think, and *The Game Production Handbook* by Heather Maxwell Chandler for the craft of production. Take a structured fundamentals course, such as Google's Project Management Certificate. Join a small mod or hobby project in a production role.
+**Months 1 to 6: foundations.** Read *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell for how designers think, and *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler for the craft of production. Take a structured fundamentals course, such as Google's Project Management Certificate. Join a small mod or hobby project in a production role.
 
 **Months 7 to 14: produce real projects.** Produce a team through several game jams. Track every sprint in a real tool, and write a short postmortem after each one. You will learn more from three jams with honest postmortems than from a year of tutorials.
 

@@ -73,7 +73,7 @@ Build a formal swap protocol. New work in means old work out, with the same poin
 
 *[Agile Game Development](/posts/agile-game-development-what-actually-works-in-practice/)* by Clinton Keith is the closest thing the industry has to a canonical reference. Keith led agile adoption as a studio CTO before becoming a coach and trainer, and writes with real production credibility.
 
-For broader production fundamentals, *The Game Production Handbook* by Heather Maxwell Chandler covers planning and workflows for teams of every size.
+For broader production fundamentals, *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler covers planning and workflows for teams of every size.
 
 On tools: Hack'n'Plan is worth a serious look for any team under 50 people. Jira remains the industry standard at scale, though the setup cost is real. Notion works surprisingly well for indie teams that need lightweight sprint boards without infrastructure overhead. Confluence paired with Jira is the right call for documentation-heavy teams. Google Workspace is fine until it isn't. The tool matters less than the discipline of maintaining it.
 

@@ -91,7 +91,7 @@ The pattern that works: feature-based vertical slices, not role-based sprints. I
 
 This means your standups need to be feature-based, not role-based. You don't say "what did engineering do" and "what did art do." You say "the player hub is blocked waiting on character models" and "we hit a performance target on the marketplace screen." This changes how people think about their work. They're thinking in terms of features shipping, not tasks completing.
 
-Dependency mapping becomes critical. Before sprint planning, map which features depend on which other features. If the UI team needs the networking layer to test multiplayer menus, that needs to be visible and scheduled. Use tools like Jira's dependency tracking, or even just draw it on a whiteboard. Miro has a good template for this.
+Dependency mapping becomes critical. Before sprint planning, map which features depend on which other features. If the UI team needs the networking layer to test multiplayer menus, that needs to be visible and scheduled. Use tools like Jira's dependency tracking, or even just draw it on a [whiteboard](https://www.amazon.com/s?k=whiteboard&tag=contentportfo-20). Miro has a good template for this.
 
 ## Ceremonies That Actually Serve the Team
 

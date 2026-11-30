@@ -102,7 +102,7 @@ For producers building and tracking a marketing roadmap, the toolset doesn't nee
 
 **Airtable** is a better fit if your roadmap has a lot of structured tracking (influencer contacts, press list status, asset versions). The relational table model handles that kind of multi-column tracking better than Notion does.
 
-For learning more about the production-marketing interface specifically, Mike Rose has published publicly available talks through GDC that address indie marketing from a producer's operational angle. Rose's talk on "How to Market a Game" (GDC Vault, free tier) is one of the more cited resources in this space. The book "Press Reset" by Jason Schreier doesn't teach marketing directly, but it's instructive on what happens when marketing and production timelines diverge badly at the studio level.
+For learning more about the production-marketing interface specifically, Mike Rose has published publicly available talks through GDC that address indie marketing from a producer's operational angle. Rose's talk on "How to Market a Game" (GDC Vault, free tier) is one of the more cited resources in this space. The book "[Press Reset](https://www.amazon.com/s?k=press+reset+jason+schreier+book&tag=contentportfo-20)" by Jason Schreier doesn't teach marketing directly, but it's instructive on what happens when marketing and production timelines diverge badly at the studio level.
 
 For paid media management, **Google Ads** and **Meta Ads Manager** are the standard platforms. If you're running even a modest launch campaign, learning the basics of UTM tracking and conversion events before you spend money will prevent a lot of waste.
 

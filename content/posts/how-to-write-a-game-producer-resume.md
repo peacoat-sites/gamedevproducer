@@ -106,7 +106,7 @@ For building and managing the actual document, nothing fancy is needed. Google D
 
 For tracking your job search and tailoring notes per application, Notion or Trello work well (Trello is free and more than sufficient). JobScan is useful if you're applying to large studios that do use ATS, but in my experience the ROI is lower in games than in other industries.
 
-If you're trying to sharpen your production vocabulary and framing, Jason Schreier's reporting (particularly "Blood, Sweat, and Pixels") gives real texture to how production decisions get made and talked about inside studios, which can help you write about your own experience more precisely. On the formal training side, the Project Management Institute's CAPM is sometimes listed as a "nice to have" on mid-level postings at larger studios.
+If you're trying to sharpen your production vocabulary and framing, Jason Schreier's reporting (particularly "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)") gives real texture to how production decisions get made and talked about inside studios, which can help you write about your own experience more precisely. On the formal training side, the Project Management Institute's CAPM is sometimes listed as a "nice to have" on mid-level postings at larger studios.
 
 List the specific tools you have used in a short skills line, such as Jira, Confluence, Autodesk Flow Production Tracking (formerly ShotGrid) and Perforce. Not because the tools are impressive, but because it saves the recruiter from having to ask. To prepare for what comes after the callback, work through [common game producer interview questions](/posts/interview-questions-for-game-producer-roles/).
 

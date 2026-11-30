@@ -121,7 +121,7 @@ A few things that make a real difference over time:
 
 **Make direction changes legible.** When you pivot, explain the real reason. Not "we're taking a different approach," but "player testing showed that version confused first-time players at a 70% rate, so we're pulling back toward a clearer tutorial pattern." Respect the team enough to give them the actual information.
 
-**Read Liz Wiseman's *Multipliers* and Kim Scott's *Radical Candor*.** Neither is specifically about games, but both are among the most practically useful books I've given to studio leads dealing with feedback culture issues. *The Art of Game Design* by Jesse Schell also has useful chapters on teams and playtesting.
+**Read Liz Wiseman's *Multipliers* and Kim Scott's *[Radical Candor](https://www.amazon.com/s?k=radical+candor+kim+scott+book&tag=contentportfo-20)*.** Neither is specifically about games, but both are among the most practically useful books I've given to studio leads dealing with feedback culture issues. *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell also has useful chapters on teams and playtesting.
 
 For producers who want a more structured approach to team health, [TeamRetro](https://www.teamretro.com/) integrates with agile workflows and gives you a regular, structured way to surface feedback issues before they compound.
 

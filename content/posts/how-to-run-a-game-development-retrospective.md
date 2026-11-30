@@ -29,7 +29,7 @@ author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 lastmod: 2026-11-26
 ---
-A game development retrospective is a time-boxed meeting where the team reviews how it worked during a sprint, milestone, or project, picks a few specific problems, and commits to owned action items. To run one well, build psychological safety first, keep it to 60 to 90 minutes, use a format like 4Ls, and track every action item in your project management tool. Too many retros end up as group therapy sessions where the team vents, someone fills a board with sticky notes, and nothing actually changes. The problem usually isn't the format. It's that producers treat retros as a ceremony to complete rather than a tool to use. A good retro can be the single highest-leverage hour of your sprint, and a bad one actively damages trust. Here's how to run one that does real work.
+A game development retrospective is a time-boxed meeting where the team reviews how it worked during a sprint, milestone, or project, picks a few specific problems, and commits to owned action items. To run one well, build psychological safety first, keep it to 60 to 90 minutes, use a format like 4Ls, and track every action item in your project management tool. Too many retros end up as group therapy sessions where the team vents, someone fills a board with [sticky notes](https://www.amazon.com/s?k=sticky+notes+pack&tag=contentportfo-20), and nothing actually changes. The problem usually isn't the format. It's that producers treat retros as a ceremony to complete rather than a tool to use. A good retro can be the single highest-leverage hour of your sprint, and a bad one actively damages trust. Here's how to run one that does real work.
 
 ## Why Most Game Dev Retros Fail Before They Start
 
@@ -112,7 +112,7 @@ Morale tends to improve quickly when you do this consistently, not because the p
 - **FunRetro**: lightweight, gets out of your way
 
 **Books I actually recommend:**
-- *Agile Game Development* by Clinton Keith is the definitive text for applying agile to game dev specifically
+- *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith is the definitive text for applying agile to game dev specifically
 - *The Retrospective Handbook* by Patrick Kua is short, practical, and worth reading in a single afternoon
 - *The Game Production Handbook* by Heather Maxwell Chandler is dense but comprehensive
 

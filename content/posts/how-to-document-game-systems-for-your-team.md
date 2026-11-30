@@ -111,7 +111,7 @@ A few specific recommendations that are worth the investment, current as of Augu
 
 For diagrams, **Miro** and **Lucidchart** are the two I'd pick from. Miro is more flexible for collaborative whiteboarding during design; Lucidchart is cleaner for formal state machine diagrams you're embedding in documentation.
 
-*The Game Production Handbook* by Heather Maxwell Chandler (third edition) has a solid chapter on technical documentation practices that's worth reading before you design your team's template. It doesn't over-index on software tools, which is refreshing.
+*[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler (third edition) has a solid chapter on technical documentation practices that's worth reading before you design your team's template. It doesn't over-index on software tools, which is refreshing.
 
 For producers who want a deeper take on design documentation specifically, **The Art of [Game Design](/posts/how-to-write-a-game-design-document/)** by Jesse Schell has an underrated section on communicating design intent to teams, which maps directly to the intent layer I described above.
 

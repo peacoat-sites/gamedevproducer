@@ -88,7 +88,7 @@ When a team consistently completes 60% of what they planned, something's wrong. 
 
 [Jira](https://www.atlassian.com/software/jira) handles this well on larger projects, and [HacknPlan](https://hacknplan.com/) on smaller ones. HacknPlan is worth knowing about if you haven't tried it; it's built specifically for game development workflows and makes milestone tracking considerably more intuitive than adapting a generic project management tool.
 
-If you want to go deeper on production fundamentals, Heather Maxwell Chandler's "The Game Production Handbook" is one of the most practical references I've found. For project management methodology with game context, the Game Developer Conference Vault has sessions on agile and scope management from teams that actually shipped.
+If you want to go deeper on production fundamentals, Heather Maxwell Chandler's "[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)" is one of the most practical references I've found. For project management methodology with game context, the Game Developer Conference Vault has sessions on agile and scope management from teams that actually shipped.
 
 ## The Honest Conversation You Need to Have With Your Director
 

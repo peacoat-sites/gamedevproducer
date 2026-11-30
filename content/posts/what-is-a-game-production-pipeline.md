@@ -59,7 +59,7 @@ Post-launch isn't always in the pipeline conversation, but it should be. If you'
 
 ## The disciplines and where they connect
 
-An art pipeline typically runs concept art, then modeling (high-poly and low-poly), then UV unwrapping, then texture and material creation, then rigging for characters and anything animated, then import into engine, then tech art review, then QA. That's simplified. In reality there are review gates between most of those steps, and the pipeline has to account for revisions looping back upstream. Good production software lets you track that. A physical whiteboard usually can't.
+An art pipeline typically runs concept art, then modeling (high-poly and low-poly), then UV unwrapping, then texture and material creation, then rigging for characters and anything animated, then import into engine, then tech art review, then QA. That's simplified. In reality there are review gates between most of those steps, and the pipeline has to account for revisions looping back upstream. Good production software lets you track that. A [physical whiteboard](https://www.amazon.com/s?k=whiteboard+for+office&tag=contentportfo-20) usually can't.
 
 The design pipeline is less linear and more iterative. A feature usually goes initial design doc, design review, prototype or paper design sign-off, implementation spec written (sometimes by the designer, sometimes with engineering), then development begins, then design review of the built feature, then iteration, then QA, then certification if it affects a platform-compliance-sensitive system. The gap between "design approval" and "implementation spec" is where the most friction tends to show up. Designers think a decision is made. Engineers see the spec and realize the decision left a dozen open questions. Budget time for back-and-forth here.
 
@@ -75,7 +75,7 @@ Jira (free for small teams, with paid plans per user) is the industry standard a
 
 Autodesk Flow Production Tracking (formerly ShotGrid) is built specifically for asset tracking and review pipelines in games and VFX. If your bottleneck is in the art pipeline and you have the budget, it is worth evaluating.
 
-For learning, Jason Schreier's *Blood, Sweat, and Pixels* isn't a how-to book, but it's the most honest account of how game pipelines break under pressure that's publicly available. Read it as a case study collection. Clinton Keith's *Agile Game Development* is the closest thing to a production textbook that actually accounts for how game dev works, including how multidisciplinary teams hand work to each other.
+For learning, Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)* isn't a how-to book, but it's the most honest account of how game pipelines break under pressure that's publicly available. Read it as a case study collection. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* is the closest thing to a production textbook that actually accounts for how game dev works, including how multidisciplinary teams hand work to each other.
 
 For talks, the GDC Vault's production sessions and postmortems show how real pipelines held up, or didn't, under pressure.
 

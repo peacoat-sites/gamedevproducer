@@ -72,7 +72,7 @@ You don't have to throw out every Agile tool. You just have to be selective.
 
 **Weekly milestones** work better than sprints during this phase. Define what question you'll answer or what prototype you'll have by end of week, keep the team pointed at that, and run a lightweight retrospective focused on "did we answer the question and what did we learn?" not "did we hit our velocity target?"
 
-For producers who want to go deeper, *The Art of Game Design* by Jesse Schell has a solid lens on iterative design thinking that maps well onto pre-production planning, even though it's not explicitly a production methodology book. *Blood, Sweat, and Pixels* by Jason Schreier is great for understanding how real pre-production actually went on shipped games, warts and all. For timing your phases, the [game development schedule planner](/game-development-schedule-planner/) lays out pre-production, the vertical slice and later gates from a target date.
+For producers who want to go deeper, *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)* by Jesse Schell has a solid lens on iterative design thinking that maps well onto pre-production planning, even though it's not explicitly a production methodology book. *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier&tag=contentportfo-20)* by Jason Schreier is great for understanding how real pre-production actually went on shipped games, warts and all. For timing your phases, the [game development schedule planner](/game-development-schedule-planner/) lays out pre-production, the vertical slice and later gates from a target date.
 
 ## How to Transition Your Team Without Blowing Up Trust
 

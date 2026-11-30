@@ -38,7 +38,7 @@ For a multiplayer shooter hitting a network stability milestone, your criteria m
 
 Break criteria into categories. Functionality criteria address whether features work. Performance criteria establish frame rate targets, load time maximums, or memory footprints. Polish criteria define animation completeness, UI responsiveness, and visual polish levels. Quality assurance criteria specify which platforms have been tested and what bug severity threshold must be met.
 
-A real example: if your milestone includes controller support, don't just write "controller support implemented." Write: "All gameplay, menu navigation, and cutscene skipping functional with standard Xbox and PlayStation controllers. All on-screen button prompts reflect the controller in use. No gamepad input drops on any of three test units during 2-hour play sessions." That's testable and defensible.
+A real example: if your milestone includes controller support, don't just write "controller support implemented." Write: "All gameplay, menu navigation, and cutscene skipping functional with standard [Xbox and PlayStation controllers](https://www.amazon.com/s?k=xbox+playstation+controller&tag=contentportfo-20). All on-screen button prompts reflect the controller in use. No gamepad input drops on any of three test units during 2-hour play sessions." That's testable and defensible.
 
 ## Technical and Production Documentation
 

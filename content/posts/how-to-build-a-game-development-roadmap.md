@@ -79,7 +79,7 @@ The research on this is genuinely mixed. Some designers argue that constraints b
 
 The roadmap is your tool for making scope decisions visible. When someone wants to add a feature, the question isn't "is this a good idea?" The question is: "which milestone does this fall before, and what does it push out?" Making the tradeoff explicit changes the conversation. Feature requests often evaporate the moment a developer has to say out loud which other thing they're willing to delay.
 
-There are two books I keep recommending on this. "The Art of Game Design" by Jesse Schell covers design decision-making in ways that directly inform scope conversations. For the production and business side, "Blood, Sweat, and Pixels" by Jason Schreier is required reading. Not as a how-to, but because it documents, with brutal specificity, what happens when scope and roadmap discipline break down.
+There are two books I keep recommending on this. "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell covers design decision-making in ways that directly inform scope conversations. For the production and business side, "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)" by Jason Schreier is required reading. Not as a how-to, but because it documents, with brutal specificity, what happens when scope and roadmap discipline break down.
 
 ## Content roadmaps: planning what ships after launch
 
