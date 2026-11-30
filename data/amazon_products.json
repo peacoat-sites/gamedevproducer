@@ -1,1 +1,917 @@
-{"products":[{"asin":"B079HL9YSF","title":"Wacom Intuos Small Graphics Drawing Tablet","desc":"4096-level pressure-sensitive pen tablet with 4 ExpressKeys for concept art, UI mockups, and digital sketching.","tags":["drawing tablet","game art","concept art","game development"]},{"asin":"B07XW9WW98","title":"One by Wacom Medium Drawing Tablet for Beginners","desc":"10.9x7.4-inch pen tablet compatible with Chromebook, Mac, and Windows for game artists and designers.","tags":["drawing tablet","game art","indie developer","digital art"]},{"asin":"0062651234","title":"Blood Sweat and Pixels by Jason Schreier","desc":"Behind-the-scenes accounts of how major video games are made, essential reading for aspiring game producers.","tags":["game development","game industry","game producer","game design"]},{"asin":"1538735490","title":"Press Reset: Ruin and Recovery in the Video Game Industry","desc":"Jason Schreier's investigation into studio shutdowns and how developers navigate layoffs and recovery.","tags":["game industry","game production","studio management","game developer"]},{"asin":"B0CCZ26B5V","title":"Bose QuietComfort Wireless Noise Cancelling Headphones","desc":"Industry-leading noise cancellation with 24-hour battery life for focused game development work sessions.","tags":["noise canceling headphones","developer tools","focus work","game development"]},{"asin":"B0CP22DQQS","title":"Marsail Ergonomic Mesh Office Chair with Headrest","desc":"High-back mesh chair with adjustable lumbar support, 3D armrests, and headrest for long dev sessions.","tags":["ergonomic chair","home office","game development","developer setup"]}]}
+{
+  "products": [
+    {
+      "asin": "B079HL9YSF",
+      "title": "Wacom Intuos Small Graphics Drawing Tablet",
+      "desc": "4096-level pressure-sensitive pen tablet with 4 ExpressKeys for concept art, UI mockups, and digital sketching.",
+      "tags": [
+        "drawing tablet",
+        "game art",
+        "concept art",
+        "game development"
+      ]
+    },
+    {
+      "asin": "B07XW9WW98",
+      "title": "One by Wacom Medium Drawing Tablet for Beginners",
+      "desc": "10.9x7.4-inch pen tablet compatible with Chromebook, Mac, and Windows for game artists and designers.",
+      "tags": [
+        "drawing tablet",
+        "game art",
+        "indie developer",
+        "digital art"
+      ]
+    },
+    {
+      "asin": "0062651234",
+      "title": "Blood Sweat and Pixels by Jason Schreier",
+      "desc": "Behind-the-scenes accounts of how major video games are made, essential reading for aspiring game producers.",
+      "tags": [
+        "game development",
+        "game industry",
+        "game producer",
+        "game design"
+      ]
+    },
+    {
+      "asin": "1538735490",
+      "title": "Press Reset: Ruin and Recovery in the Video Game Industry",
+      "desc": "Jason Schreier's investigation into studio shutdowns and how developers navigate layoffs and recovery.",
+      "tags": [
+        "game industry",
+        "game production",
+        "studio management",
+        "game developer"
+      ]
+    },
+    {
+      "asin": "B0CCZ26B5V",
+      "title": "Bose QuietComfort Wireless Noise Cancelling Headphones",
+      "desc": "Industry-leading noise cancellation with 24-hour battery life for focused game development work sessions.",
+      "tags": [
+        "noise canceling headphones",
+        "developer tools",
+        "focus work",
+        "game development"
+      ]
+    },
+    {
+      "asin": "B0CP22DQQS",
+      "title": "Marsail Ergonomic Mesh Office Chair with Headrest",
+      "desc": "High-back mesh chair with adjustable lumbar support, 3D armrests, and headrest for long dev sessions.",
+      "tags": [
+        "ergonomic chair",
+        "home office",
+        "game development",
+        "developer setup"
+      ]
+    },
+    {
+      "query": "The Art of Game Design Schell",
+      "title": "The Art of Game Design: A Book of Lenses",
+      "desc": "Game design explained through a set of question-driven lenses.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "A Theory of Fun for Game Design Koster",
+      "title": "A Theory of Fun for Game Design",
+      "desc": "Short illustrated book on why games are fun and how players learn.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Rules of Play Zimmerman",
+      "title": "Rules of Play: Game Design Fundamentals",
+      "desc": "Academic foundation text on game design theory and play.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Game Design Workshop Fullerton",
+      "title": "Game Design Workshop",
+      "desc": "Playcentric approach to prototyping, playtesting and iterating on games.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Level Up! The Guide to Great Video Game Design Rogers",
+      "title": "Level Up! The Guide to Great Video Game Design",
+      "desc": "Practical, illustrated guide to designing levels, characters and mechanics.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Game Feel Swink",
+      "title": "Game Feel",
+      "desc": "How controls, response and polish shape the feel of a game.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "An Architectural Approach to Level Design Totten",
+      "title": "An Architectural Approach to Level Design",
+      "desc": "Level design through the lens of architecture and space.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Game Mechanics Dormans",
+      "title": "Game Mechanics: Advanced Game Design",
+      "desc": "Modeling and balancing game mechanics and internal economies.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Designing Games Sylvester",
+      "title": "Designing Games",
+      "desc": "Game design guide from the creator of RimWorld.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "The Gamer's Brain Hodent",
+      "title": "The Gamer's Brain",
+      "desc": "Applying cognitive science and UX to game design.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Players Making Decisions Hiwiller",
+      "title": "Players Making Decisions",
+      "desc": "Game design essentials framed around player choices.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Video Game Storytelling Skolnick",
+      "title": "Video Game Storytelling",
+      "desc": "Narrative fundamentals written for the whole development team.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "The Design of Everyday Things Norman",
+      "title": "The Design of Everyday Things",
+      "desc": "Classic book on usability and user-centered design.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Understanding Comics McCloud",
+      "title": "Understanding Comics",
+      "desc": "Visual storytelling principles widely read by game artists and designers.",
+      "tags": [
+        "design",
+        "game",
+        "development",
+        "creative"
+      ]
+    },
+    {
+      "query": "Agile Game Development Keith",
+      "title": "Agile Game Development",
+      "desc": "Applying Scrum and agile practices to game development teams.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "The Game Production Handbook Chandler",
+      "title": "The Game Production Handbook",
+      "desc": "Reference on game production phases, roles and processes.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "The Game Production Toolbox Chandler",
+      "title": "The Game Production Toolbox",
+      "desc": "Production tools and templates for planning and running game projects.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "Scrum Sutherland",
+      "title": "Scrum: The Art of Doing Twice the Work in Half the Time",
+      "desc": "Origins and practice of Scrum from its co-creator.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "Making Things Happen Berkun",
+      "title": "Making Things Happen",
+      "desc": "Project management lessons from leading software projects.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "Software Estimation McConnell",
+      "title": "Software Estimation: Demystifying the Black Art",
+      "desc": "Techniques for estimating software schedules and effort.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Rapid Development McConnell",
+      "title": "Rapid Development",
+      "desc": "Classic guide to software schedules, risk and process.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "The Mythical Man-Month Brooks",
+      "title": "The Mythical Man-Month",
+      "desc": "Essays on software project management and team scaling.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "The Deadline DeMarco",
+      "title": "The Deadline: A Novel About Project Management",
+      "desc": "Project management principles told as a novel.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "The Phoenix Project Kim",
+      "title": "The Phoenix Project",
+      "desc": "Novel about IT operations, flow and delivery.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Accelerate Forsgren",
+      "title": "Accelerate",
+      "desc": "Research on what drives software delivery performance.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Lean Software Development Poppendieck",
+      "title": "Lean Software Development",
+      "desc": "Lean principles applied to software teams.",
+      "tags": [
+        "production",
+        "producer",
+        "management",
+        "project",
+        "planning"
+      ]
+    },
+    {
+      "query": "The Goal Goldratt",
+      "title": "The Goal",
+      "desc": "Business novel on bottlenecks and the theory of constraints.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Peopleware Lister",
+      "title": "Peopleware: Productive Projects and Teams",
+      "desc": "How people and environment shape team productivity.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "Team Topologies Pais",
+      "title": "Team Topologies",
+      "desc": "Organizing teams around flow and clear responsibilities.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "The Manager's Path Fournier",
+      "title": "The Manager's Path",
+      "desc": "Career guide for technical leads and engineering managers.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "An Elegant Puzzle Larson",
+      "title": "An Elegant Puzzle",
+      "desc": "Systems approach to engineering management.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "Radical Candor Scott",
+      "title": "Radical Candor",
+      "desc": "Giving direct feedback while caring about the people you lead.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "Crucial Conversations Patterson",
+      "title": "Crucial Conversations",
+      "desc": "Handling high-stakes conversations at work.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "Extreme Ownership Willink",
+      "title": "Extreme Ownership",
+      "desc": "Leadership principles focused on accountability.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "The Culture Code Coyle",
+      "title": "The Culture Code",
+      "desc": "What makes groups work well together.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "High Output Management Grove",
+      "title": "High Output Management",
+      "desc": "Management classic from the former Intel CEO.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "Creativity, Inc. Catmull",
+      "title": "Creativity, Inc.",
+      "desc": "How Pixar built and protected a creative culture.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "The Hard Thing About Hard Things Horowitz",
+      "title": "The Hard Thing About Hard Things",
+      "desc": "Lessons on running a company through difficult periods.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Good Strategy Bad Strategy Rumelt",
+      "title": "Good Strategy Bad Strategy",
+      "desc": "How to recognize and write a real strategy.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Measure What Matters Doerr",
+      "title": "Measure What Matters",
+      "desc": "Setting goals with OKRs.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "The Lean Startup Ries",
+      "title": "The Lean Startup",
+      "desc": "Building products through fast experiments and validated learning.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Thinking, Fast and Slow Kahneman",
+      "title": "Thinking, Fast and Slow",
+      "desc": "How intuition and deliberate thinking shape decisions.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Drive Pink",
+      "title": "Drive",
+      "desc": "What motivates people at work.",
+      "tags": [
+        "teams",
+        "team",
+        "management",
+        "studio"
+      ]
+    },
+    {
+      "query": "Game Engine Architecture Gregory",
+      "title": "Game Engine Architecture",
+      "desc": "In-depth reference on how game engines are built.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Game Programming Patterns Nystrom",
+      "title": "Game Programming Patterns",
+      "desc": "Design patterns applied to game code.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Real-Time Rendering Akenine-Moller",
+      "title": "Real-Time Rendering",
+      "desc": "Reference on real-time graphics techniques.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Artificial Intelligence for Games Millington",
+      "title": "Artificial Intelligence for Games",
+      "desc": "Game AI techniques from movement to decision making.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Unity in Action Hocking",
+      "title": "Unity in Action",
+      "desc": "Hands-on introduction to building games in Unity.",
+      "tags": [
+        "development",
+        "developers",
+        "build",
+        "pipeline",
+        "tools"
+      ]
+    },
+    {
+      "query": "Free to Play Luton",
+      "title": "Free to Play: Making Money From Games You Give Away",
+      "desc": "Design and business of free-to-play games.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Game Analytics El-Nasr",
+      "title": "Game Analytics: Maximizing the Value of Player Data",
+      "desc": "Using player data to inform game decisions.",
+      "tags": [
+        "management",
+        "risk",
+        "planning",
+        "launch",
+        "scope"
+      ]
+    },
+    {
+      "query": "Blood, Sweat, and Pixels Schreier",
+      "title": "Blood, Sweat, and Pixels",
+      "desc": "Behind-the-scenes stories of how ten games were made.",
+      "tags": [
+        "game",
+        "games",
+        "studio",
+        "indie",
+        "development"
+      ]
+    },
+    {
+      "query": "Press Reset Schreier",
+      "title": "Press Reset",
+      "desc": "Reporting on studio closures and careers in the games industry.",
+      "tags": [
+        "game",
+        "games",
+        "studio",
+        "indie",
+        "development"
+      ]
+    },
+    {
+      "query": "Masters of Doom Kushner",
+      "title": "Masters of Doom",
+      "desc": "The story of id Software and the making of Doom.",
+      "tags": [
+        "game",
+        "games",
+        "studio",
+        "indie",
+        "development"
+      ]
+    },
+    {
+      "query": "Console Wars Harris",
+      "title": "Console Wars",
+      "desc": "Sega versus Nintendo in the 1990s console market.",
+      "tags": [
+        "game",
+        "games",
+        "studio",
+        "indie",
+        "development"
+      ]
+    },
+    {
+      "query": "The Making of Prince of Persia Mechner",
+      "title": "The Making of Prince of Persia",
+      "desc": "Development journals from the original Prince of Persia.",
+      "tags": [
+        "game",
+        "games",
+        "studio",
+        "indie",
+        "development"
+      ]
+    },
+    {
+      "query": "Breaking Into the Game Industry Adams",
+      "title": "Breaking Into the Game Industry",
+      "desc": "Career advice for getting a job in game development.",
+      "tags": [
+        "game",
+        "games",
+        "studio",
+        "indie",
+        "development"
+      ]
+    },
+    {
+      "query": "Mechanical Keyboards for Gaming",
+      "title": "Mechanical Keyboard for Gaming Development",
+      "desc": "Responsive keyboard for extended typing and coding sessions.",
+      "tags": [
+        "development",
+        "game",
+        "tools"
+      ]
+    },
+    {
+      "query": "Ergonomic Vertical Mouse Trackball",
+      "title": "Ergonomic Vertical Mouse for Development",
+      "desc": "Reduces strain during extended design and production work.",
+      "tags": [
+        "development",
+        "game",
+        "tools"
+      ]
+    },
+    {
+      "query": "USB Condenser Microphone Recording",
+      "title": "USB Condenser Microphone for Developers",
+      "desc": "Records audio for voice acting, meetings, and streaming.",
+      "tags": [
+        "development",
+        "game",
+        "teams"
+      ]
+    },
+    {
+      "query": "Webcam for Game Streaming Production",
+      "title": "1080p Webcam for Streaming Production",
+      "desc": "Records video for game streaming and team communication.",
+      "tags": [
+        "production",
+        "game",
+        "development"
+      ]
+    },
+    {
+      "query": "Portable Monitor USB-C Display",
+      "title": "Portable USB-C Monitor",
+      "desc": "Second display for game development and playtesting.",
+      "tags": [
+        "development",
+        "game",
+        "teams"
+      ]
+    },
+    {
+      "query": "4K Monitor 27 inch Professional",
+      "title": "27 Inch 4K Monitor",
+      "desc": "High-resolution display for game design and asset creation.",
+      "tags": [
+        "development",
+        "game",
+        "design"
+      ]
+    },
+    {
+      "query": "Drawing Tablet Large Display Pen",
+      "title": "Large Display Graphics Drawing Tablet",
+      "desc": "Direct drawing surface for concept art and game design.",
+      "tags": [
+        "design",
+        "game",
+        "development"
+      ]
+    },
+    {
+      "query": "Xbox Controller for PC Gaming",
+      "title": "Xbox Wireless Controller",
+      "desc": "Gamepad for playtesting and developing game controls.",
+      "tags": [
+        "game",
+        "development",
+        "process"
+      ]
+    },
+    {
+      "query": "PlayStation Controller PC Compatible",
+      "title": "PlayStation DualSense Controller",
+      "desc": "Gamepad for cross-platform game testing and development.",
+      "tags": [
+        "game",
+        "development",
+        "process"
+      ]
+    },
+    {
+      "query": "Nintendo Switch Pro Controller",
+      "title": "Nintendo Switch Pro Controller",
+      "desc": "Controller for playtesting Switch and cross-platform games.",
+      "tags": [
+        "game",
+        "development",
+        "process"
+      ]
+    },
+    {
+      "query": "USB Hub Multiple Ports Expansion",
+      "title": "USB 3.0 Hub Multiple Ports",
+      "desc": "Expands USB connections for controllers, microphones, and devices.",
+      "tags": [
+        "development",
+        "game",
+        "tools"
+      ]
+    },
+    {
+      "query": "External Hard Drive Portable Storage",
+      "title": "Portable External Hard Drive",
+      "desc": "Backup storage for game builds, assets, and project files.",
+      "tags": [
+        "development",
+        "game",
+        "production"
+      ]
+    },
+    {
+      "query": "SSD External Fast Storage",
+      "title": "External SSD Fast Storage",
+      "desc": "High-speed storage for game builds and asset libraries.",
+      "tags": [
+        "development",
+        "game",
+        "build"
+      ]
+    },
+    {
+      "query": "Desk Lamp Adjustable LED Task",
+      "title": "Adjustable LED Desk Lamp",
+      "desc": "Reduces eye strain during extended game development sessions.",
+      "tags": [
+        "development",
+        "game",
+        "teams"
+      ]
+    },
+    {
+      "query": "Standing Desk Converter Height Adjustable",
+      "title": "Standing Desk Converter",
+      "desc": "Adjustable workstation for healthy posture during development.",
+      "tags": [
+        "development",
+        "game",
+        "teams"
+      ]
+    },
+    {
+      "query": "Whiteboard Large Planning Collaboration",
+      "title": "Large Magnetic Whiteboard",
+      "desc": "Brainstorming and planning surface for team collaboration.",
+      "tags": [
+        "producer",
+        "teams",
+        "plan"
+      ]
+    },
+    {
+      "query": "Timer Countdown Project Time Management",
+      "title": "Digital Project Timer",
+      "desc": "Tracks sprint durations and task timing in game development.",
+      "tags": [
+        "producer",
+        "project",
+        "management"
+      ]
+    },
+    {
+      "query": "Dice Set Polyhedral Game Design",
+      "title": "Polyhedral Dice Set",
+      "desc": "Physical dice for prototyping game mechanics and randomization.",
+      "tags": [
+        "game",
+        "design",
+        "process"
+      ]
+    },
+    {
+      "query": "Card Deck Blank Prototype Game",
+      "title": "Blank Playing Card Deck",
+      "desc": "Blank cards for rapid prototyping and game mechanics testing.",
+      "tags": [
+        "game",
+        "design",
+        "process"
+      ]
+    },
+    {
+      "query": "Board Game Prototyping Materials Kit",
+      "title": "Board Game Prototyping Kit",
+      "desc": "Components for rapid playtesting tabletop game mechanics.",
+      "tags": [
+        "game",
+        "design",
+        "development"
+      ]
+    }
+  ]
+}
