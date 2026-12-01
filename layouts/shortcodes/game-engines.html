@@ -1,62 +1,139 @@
-{{ $data := site.Data.engines }}
-<div class="ge-wrap">
+{{- /* Steam Wishlist to Sales Estimator */ -}}
+<div class="swse-wrap" style="margin:30px 0;border:1px solid var(--border);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums">
+  <div style="padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem">Steam Wishlist to First-Week Sales Estimator</div>
+  <div style="padding:20px">
+    <p style="margin:0 0 4px;color:var(--muted);font-size:.88rem;font-style:italic">Built on GameDiscoverCo's published conversion benchmarks for recent Steam launches. Not official Valve data, and real results vary by more than 10x between games.</p>
+    <p style="margin:0 0 18px;color:var(--muted);font-size:.95rem">Enter your expected wishlists at launch to project first-week and first-month sales.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:18px">
+      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
+        Wishlists at launch
+        <input id="swse-wl" type="number" min="0" value="10000" placeholder="e.g. 10000" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+      </label>
+      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
+        Launch price ($)
+        <input id="swse-price" type="number" min="0" step="0.01" value="14.99" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+      </label>
+      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
+        Release type
+        <select id="swse-release" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+          <option value="full" selected>Full release</option>
+          <option value="ea">Early Access</option>
+        </select>
+      </label>
+    </div>
+
+    <button id="swse-btn" style="width:100%;padding:14px;background:var(--accent);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.01em">Estimate Sales</button>
+
+    <div id="swse-results" style="display:none;margin-top:20px">
+      <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px">Typical launch (the benchmark median)</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">
+        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Week-one units</span>
+          <span id="swse-r-units" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
+        </div>
+        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Week-one gross</span>
+          <span id="swse-r-gross" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
+        </div>
+        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Your net, week one</span>
+          <span id="swse-r-net" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
+        </div>
+        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Your net, month one</span>
+          <span id="swse-r-month" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
+        </div>
+        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Your net, year one</span>
+          <span id="swse-r-year" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;overflow-x:auto">
+        <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px">Weak, typical and strong launches</div>
+        <table style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr style="background:var(--surface2)">
+              <th style="text-align:left;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Scenario</th>
+              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Sales per wishlist</th>
+              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Week-one units</th>
+              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Net, week one</th>
+              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Net, month one</th>
+            </tr>
+          </thead>
+          <tbody id="swse-scen-body"></tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:20px;overflow-x:auto">
+        <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px">What other wishlist counts would mean at your price (typical launch)</div>
+        <table style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr style="background:var(--surface2)">
+              <th style="text-align:left;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Wishlists</th>
+              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Week-one units</th>
+              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Net, week one</th>
+            </tr>
+          </thead>
+          <tbody id="swse-bench-body"></tbody>
+        </table>
+      </div>
+
+      <p style="margin:16px 0 0;font-size:12px;color:var(--muted);line-height:1.55">Typical uses GameDiscoverCo's median first-week ratio: 0.10 sales per wishlist for games priced above $10, and 0.15 at $10 or less. Weak and strong launches are half and double the median. Early Access is about a third lower. Month one is about 1.25x week one, and year one is the median 2.46x week-one revenue. Net is after Valve's 30% share and an 8% refund allowance, before sales tax, regional pricing and any publisher split. Free-to-play games are not modeled, because wishlists convert to downloads rather than sales.</p>
+    </div>
+  </div>
+</div>
+
 <style>
-.ge-wrap{margin:2rem 0}
-.ge-wrap h2{font-size:1.35rem;font-weight:700;margin-bottom:.5rem}
-.ge-meta{font-size:.82rem;color:#64748b;margin-bottom:1rem}
-.ge-table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.ge-table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:700px}
-.ge-table th{background:#4338ca;color:#fff;padding:10px 12px;text-align:left;font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
-.ge-table td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top}
-.ge-table tr:nth-child(even) td{background:#f8f7ff}
-.ge-table tr:hover td{background:#f0edff}
-.ge-name{font-weight:700;color:#1e1b4b}
-.ge-link{display:inline-block;font-size:.75rem;color:#4338ca;margin-top:2px}
-.ge-license-note{display:block;font-size:.75rem;color:#94a3b8;margin-top:2px}
-.ge-verdict{font-size:.78rem;font-style:italic;color:#475569}
-.ge-badge{display:inline-block;font-size:.7rem;font-weight:600;padding:2px 7px;border-radius:10px;white-space:nowrap}
-.ge-badge.low{background:#dcfce7;color:#16a34a}
-.ge-badge.moderate{background:#fef9c3;color:#ca8a04}
-.ge-badge.steep{background:#fee2e2;color:#dc2626}
-.ge-badge.very-low{background:#dcfce7;color:#16a34a}
-.ge-badge.growing{background:#dbeafe;color:#1d4ed8}
-.ge-badge.very-high{background:#f3e8ff;color:#7c3aed}
-.ge-source{font-size:.75rem;color:#94a3b8;margin-top:.75rem}
-.ge-source a{color:#94a3b8}
+#swse-btn:hover{opacity:.9}
+#swse-wl:focus,#swse-price:focus,#swse-release:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
+#swse-scen-body tr:nth-child(even),#swse-bench-body tr:nth-child(even){background:var(--surface2)}
+#swse-scen-body td,#swse-bench-body td{padding:9px 12px;border-bottom:1px solid var(--border)}
+#swse-scen-body td+td,#swse-bench-body td+td{text-align:right}
+#swse-scen-body small{display:block;color:var(--muted);font-size:11px}
 </style>
-<h2>Game Engine Comparison {{ now.Format "2006" }}</h2>
-<p class="ge-meta">Updated {{ $data.updated }} &middot; {{ $data.source_note }}</p>
-<div class="ge-table-scroll">
-<table class="ge-table">
-  <thead>
-    <tr>
-      <th>Engine</th>
-      <th>License / Cost</th>
-      <th>Language</th>
-      <th>Best For</th>
-      <th>Learning Curve</th>
-      <th>Job Demand</th>
-      <th>Steam Share</th>
-    </tr>
-  </thead>
-  <tbody>
-    {{ range $data.engines }}
-    <tr>
-      <td>
-        <span class="ge-name">{{ .name }}</span><br>
-        <a class="ge-link" href="{{ .url }}" rel="nofollow noopener" target="_blank">Official site ↗</a><br>
-        <span class="ge-verdict">{{ .verdict }}</span>
-      </td>
-      <td>{{ .license }}<span class="ge-license-note">{{ .license_note }}</span></td>
-      <td><code>{{ .language }}</code></td>
-      <td>{{ .best_for }}</td>
-      <td>{{ $lc := .learning_curve }}{{ $cls := "moderate" }}{{ if eq $lc "Low" }}{{ $cls = "low" }}{{ else if eq $lc "Very Low" }}{{ $cls = "very-low" }}{{ else if eq $lc "Steep" }}{{ $cls = "steep" }}{{ end }}<span class="ge-badge {{ $cls }}">{{ .learning_curve }}</span></td>
-      <td>{{ $jd := .job_demand }}{{ $jcls := "moderate" }}{{ if eq $jd "Very High" }}{{ $jcls = "very-high" }}{{ else if eq $jd "Growing fast" }}{{ $jcls = "growing" }}{{ else if eq $jd "Low" }}{{ $jcls = "steep" }}{{ end }}<span class="ge-badge {{ $jcls }}">{{ .job_demand }}</span></td>
-      <td>{{ .steam_share }}</td>
-    </tr>
-    {{ end }}
-  </tbody>
-</table>
-</div>
-<p class="ge-source">Sources: <a href="https://store.steampowered.com/hwsurvey/devtools/" rel="nofollow noopener" target="_blank">Steam Developer Survey 2024</a> &middot; official engine pricing pages. Steam share = percentage of games released using each engine.</p>
-</div>
+
+<script>
+(function(){
+  var SCEN=[
+    {k:'Weak launch',d:'Mixed reviews, little outside visibility',m:0.5},
+    {k:'Typical launch',d:'The benchmark median',m:1},
+    {k:'Strong launch',d:'Very positive reviews, press and creator coverage',m:2}
+  ];
+  var TIERS=[1000,5000,10000,25000,50000,100000];
+  var STEAM_NET=0.70*0.92, MONTH=1.25, YEAR=2.46;
+
+  function fmt(n){return'$'+Math.round(n).toLocaleString();}
+  function fmtN(n){return Math.round(n).toLocaleString();}
+  function ratio(price,rel){var r=price>10?0.10:0.15;return rel==='ea'?r*0.67:r;}
+
+  document.getElementById('swse-btn').addEventListener('click',function(){
+    var wl=Math.max(0,parseInt(document.getElementById('swse-wl').value)||0);
+    var price=Math.max(0,parseFloat(document.getElementById('swse-price').value)||0);
+    var r=ratio(price,document.getElementById('swse-release').value);
+    var units=wl*r,net=units*price*STEAM_NET;
+
+    document.getElementById('swse-r-units').textContent=fmtN(units);
+    document.getElementById('swse-r-gross').textContent=fmt(units*price);
+    document.getElementById('swse-r-net').textContent=fmt(net);
+    document.getElementById('swse-r-month').textContent=fmt(net*MONTH);
+    document.getElementById('swse-r-year').textContent=fmt(net*YEAR);
+
+    document.getElementById('swse-scen-body').innerHTML=SCEN.map(function(s){
+      var u=wl*r*s.m,n=u*price*STEAM_NET;
+      return '<tr><td><strong>'+s.k+'</strong><small>'+s.d+'</small></td><td>'+(r*s.m).toFixed(3)+'</td><td>'+fmtN(u)+'</td><td>'+fmt(n)+'</td><td>'+fmt(n*MONTH)+'</td></tr>';
+    }).join('');
+    document.getElementById('swse-bench-body').innerHTML=TIERS.map(function(t){
+      var u=t*r;return '<tr><td>'+t.toLocaleString()+'</td><td>'+fmtN(u)+'</td><td>'+fmt(u*price*STEAM_NET)+'</td></tr>';
+    }).join('');
+
+    document.getElementById('swse-results').style.display='block';
+  });
+})();
+</script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .ge-table tr:nth-child(even) td { background: color-mix(in srgb, #f8f7ff 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
