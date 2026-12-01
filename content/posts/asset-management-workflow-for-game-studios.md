@@ -100,11 +100,11 @@ Track this in whatever tool your team already opens daily. If that's Jira, track
 
 ## Sources
 
-- [Perforce Software]: Official documentation for Helix Core, including free tier terms and binary asset workflows at perforce.com
-- [Unity Technologies]: DevOps Version Control (Plastic SCM) documentation and pricing under Unity Gaming Services at unity.com
-- [Autodesk ShotGrid]: Product documentation and pipeline integration guides at autodesk.com/products/shotgrid
-- [Git LFS Project]: Open-source documentation for Git Large File Storage at git-lfs.com
-- [Hacknplan]: Game development-specific project management tool documentation at hacknplan.com
+- [Perforce Software](https://www.perforce.com/): Official site for Perforce DevOps tools including Helix Core version control.
+- [Unity Technologies](https://unity.com/): Official Unity site for the game engine and related services.
+- [Autodesk Flow Production Tracking (formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview): Product overview for production tracking and pipeline management.
+- [Git LFS](https://git-lfs.com/): Open-source Git Large File Storage, replacing large files with text pointers inside Git.
+- [HacknPlan](https://hacknplan.com/): Project management tool for game developers.
 
 ---
 

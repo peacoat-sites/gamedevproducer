@@ -99,10 +99,9 @@ The most effective preparation is simple: map each standard producer competency 
 
 ## Sources
 
-- Gamasutra / Game Developer Magazine: Industry reporting on production practices, crunch, and studio structures. Multiple years of postmortems available at gamedeveloper.com.
-- *Blood, Sweat, and Pixels* by Jason Schreier (2017): Reported accounts of game development cycles at multiple studios, useful for understanding real production pressures.
-- *The Art of Game Design: A Book of Lenses* by Jesse Schell (3rd ed., 2019): Widely used in producer and designer training for understanding the full scope of game development decisions.
-- Game Producers Guild (gameproducersguild.org): Community resources on producer role definitions, hiring, and professional development as of 2026.
+- [Game Developer](https://www.gamedeveloper.com/): Game industry news, deep dives and interviews (formerly Gamasutra), including postmortems and coverage of production practices.
+- [Schreier, Blood, Sweat, and Pixels (HarperCollins, 2017)](https://books.google.com/books/about/Blood_Sweat_and_Pixels.html?id=-bK-DQAAQBAJ): Accounts of game development at multiple studios.
+- [Schell, The Art of Game Design: A Book of Lenses, 3rd ed. (CRC Press, 2019)](https://books.google.com/books/about/The_Art_of_Game_Design.html?id=gXumDwAAQBAJ): Game design book covering the breadth of design decisions.
 
 ---
 

@@ -90,10 +90,8 @@ For producers who want to go deeper on the craft side, "[The Art of Game Design]
 ## Sources
 
 - [GDC Talks on Art Outsourcing (various years)](https://gdcvault.com): Multiple sessions on outsource pipeline management, brief writing, and vendor selection from working AAA and indie producers.
-- Keywords Studios Annual Report (2025): Publicly available; covers scope and volume of outsourced game production services, useful for understanding vendor market scale.
-- Autodesk Flow Production Tracking (formerly ShotGrid) product documentation: asset tracking and review workflows.
-- Ftrack product documentation: Pricing and feature set for mid-size outsource pipeline management.
-- Clinton Keith, "Agile Game Development" (3rd ed., 2020): Covers cross-functional and cross-vendor production coordination in game development contexts.
+- [Autodesk Flow Production Tracking (formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview): Product overview for production tracking and review workflows.
+- [ftrack](https://www.ftrack.com): Product site for ftrack production and pipeline management software.
 
 ---
 

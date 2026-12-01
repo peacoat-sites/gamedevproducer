@@ -127,9 +127,8 @@ If you want to go deeper on production methodology, *[The Game Production Handbo
 
 ## Sources
 
-- Heather Maxwell Chandler, *Game Production Roadmap* (2020): Industry-standard reference on milestone structures and production pipelines for game development.
-- Game Developers Conference (GDC) Vault: Archive of production sessions covering milestone planning, publisher relations, and agile adaptation in game dev contexts.
-- Raph Koster, *A Theory of Fun for Game Design* (2004, revised 2014): Foundational text on game mechanics and what makes a play loop worth evaluating.
+- [GDC Vault](https://gdcvault.com/): Archive of Game Developers Conference sessions on game development and production.
+- [Raph Koster, A Theory of Fun for Game Design (2nd ed., O'Reilly, 2014)](https://www.oreilly.com/library/view/theory-of-fun/9781449363208/index.html): Book on game design and what makes play engaging.
 
 ---
 

@@ -110,11 +110,10 @@ If you want to go deeper on the underlying methodology, Steve McConnell's *Softw
 
 ## Sources
 
-- PMBOK Guide, 7th Edition (Project Management Institute): Authoritative framework for risk identification, scoring, and response planning methodology.
-- Clinton Keith, *Agile Game Development: Build, Play, Repeat* (2nd ed., 2020): game-specific production practices, including iterative risk review in sprint cycles.
-- Standish Group CHAOS Report (ongoing): Software project failure rate data and root cause analysis; consistently shows scope and estimation risk as top failure drivers.
-- Game Developers Conference (GDC) Vault, multiple postmortems (2019-2025): First-party accounts of shipped and cancelled titles with documented risk and production failures.
-- Steve McConnell, *Software Estimation: Demystifying the Black Art*: foundational reference on estimation error and how to reduce it.
+- [PMI, A Guide to the Project Management Body of Knowledge (PMBOK Guide), 7th Edition (2021)](https://www.ipgbook.com/a-guide-to-the-project-management-body-of-knowledge--pmbok---guide------seventh-edition-and-the-standard-for-project-management--english--products-9781628256642.php): Distributor page for the principles-based PMI guide.
+- [Keith, Agile Game Development: Build, Play, Repeat, 2nd ed. (Addison-Wesley, 2020)](https://www.pearson.com/en-us/subject-catalog/p/agile-game-development-build-play-repeat/P200000000362/9780136527817): Publisher page for a game-specific agile production book.
+- [Standish Group, CHAOS Report on IT Project Outcomes (summary page)](https://opencommons.org/CHAOS_Report_on_IT_Project_Outcomes): Secondary summary of the Standish Group's periodic CHAOS reports on IT project outcomes
+- [Steve McConnell, Software Estimation: Demystifying the Black Art (Microsoft Press, 2006)](https://www.oreilly.com/library/view/software-estimation-demystifying/0735605351/index.html): reference book on software estimation.
 
 ---
 

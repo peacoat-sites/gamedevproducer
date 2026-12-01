@@ -95,9 +95,9 @@ Budget for it honestly. A first Perforce server for a small team can take days o
 
 ## Sources
 
-- Perforce Helix Core documentation (current): Official guidance on typemaps, workspace configuration, and binary file handling at perforce.com
-- Git LFS documentation (current): GitHub's official specification for large file storage behavior and limitations, including known constraints on file locking
-- Epic Games Unreal Engine Source Control documentation: Epic's current recommendations for version control integration, available at docs.unrealengine.com
+- [P4 Server Administration Documentation](https://help.perforce.com/helix-core/server-apps/p4sag/current/Content/P4SAG/Home-p4sag.html): Official Perforce documentation for administering Helix Core servers.
+- [Git Large File Storage](https://git-lfs.com/): Git LFS project site; replaces large files such as audio, video and graphics with text pointers inside Git.
+- [Epic Games, Source Control in Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/source-control-in-unreal-engine?lang=en-US): Epic's official documentation on version control integration in Unreal Engine.
 - [Perforce: Introducing the P4 Platform (2025 rebrand of Helix Core)](https://perforce.com/blog/vcs/introducing-the-p4-platform)
 
 ---

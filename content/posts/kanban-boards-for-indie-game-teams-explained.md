@@ -92,10 +92,10 @@ One book I recommend here without reservation: *Kanban: Successful Evolutionary 
 
 ## Sources
 
-- Anderson, David J. *Kanban: Successful Evolutionary Change for Your Technology Business* (2010): The foundational text on kanban for software and knowledge work; covers WIP limits and flow metrics in depth.
-- HacknPlan Official Documentation (hacknplan.com): Game-dev-specific project management tool with built-in task categorization for different production disciplines.
-- Atlassian Kanban Guide (atlassian.com/agile/kanban): Well-maintained reference for kanban fundamentals including WIP limits and board setup; Trello and Jira integration guidance.
-- *The Game Production Handbook*, Heather Maxwell Chandler (3rd ed.): Covers production methodologies for game teams, including lightweight agile approaches suited to small studios.
+- [Anderson, Kanban: Successful Evolutionary Change for Your Technology Business (Blue Hole Press, 2010)](https://books.google.com/books/about/Kanban.html?id=RJ0VUkfUWZkC): Book on applying kanban to technology work.
+- [HacknPlan](https://hacknplan.com/): Project management tool built for game developers.
+- [Atlassian: What is Kanban](https://www.atlassian.com/agile/kanban): Atlassian's guide to kanban fundamentals in project management.
+- [Chandler, The Game Production Handbook, 3rd ed.](https://www.oreilly.com/library/view/the-game-production/9781449688097/part005.xhtml): Book on game production methods for development teams.
 
 ---
 

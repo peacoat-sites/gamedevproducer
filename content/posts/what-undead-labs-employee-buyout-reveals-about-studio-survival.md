@@ -71,8 +71,8 @@ The industry will find out in 2027. So will the employees who took on that risk.
 ## Sources
 
 - [Undead Labs Splits From Xbox, Keeps Game Pass Deal](https://shattered.io/undead-labs-splits-xbox-268-cuts-2026/) (September 2026)
-- [Undead Labs Goes Independent, Cuts Staff; State of Decay 3 on Game Pass](https://windowsforum.com/news/undead-labs-goes-independent-cuts-staff-state-of-decay-3-on-game-pass.445642/) (September 2026)
-- [Undead Labs Goes Independent as Employee-Owned Studio Amid Xbox's Deep Cuts](https://www.newgamenetwork.com/undead-labs-independence-job-cuts/) (September 24, 2026)
+- [Undead Labs Goes Independent, Cuts Staff; State of Decay 3 on Game Pass, WindowsForum](https://windowsforum.com/news/undead-labs-goes-independent-cuts-staff-state-of-decay-3-on-game-pass.445642/): News on Undead Labs' independence and staff cuts.
+- [Undead Labs Confirms Independence, Job Cuts Amid Xbox Reset, New Game Network](https://www.newgamenetwork.com/undead-labs-independence-job-cuts/): Coverage of Undead Labs going independent and cutting jobs.
 - [Games Industry Reset: 13,077 Layoffs Forecast \[2026\]](https://tech-insider.org/games-industry-reset-2026-layoffs/) (October 2026)
 - [Game Industry Layoffs & Studio Closures Stats 2026](https://www.shanethegamer.com/research/game-industry-layoffs/) (October 2026)
 

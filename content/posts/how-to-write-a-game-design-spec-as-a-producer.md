@@ -89,11 +89,11 @@ One more thing: specs shouldn't require a producer to interpret them. If your te
 
 ## Sources
 
-- [Game Developers Conference (GDC) Vault]: Searchable archive of talks on design documentation, production process, and feature scoping from shipped titles.
-- [Gamasutra / Game Developer Magazine]: Articles and postmortems on production documentation practices across AAA and indie studios.
-- [Jesse Schell, "The Art of Game Design: A Book of Lenses" (3rd edition)]: Covers design communication and documentation as part of the design process.
-- [Atlassian Confluence documentation]: Official guides on structuring team wikis and living documentation, applicable directly to spec management.
-- [Shortcut (formerly Clubhouse) knowledge base]: Practical guidance on linking specs and stories in agile game development workflows.
+- [GDC Vault](https://gdcvault.com/): Searchable archive of Game Developers Conference talks on game design, production and development practices.
+- [Game Developer](https://www.gamedeveloper.com/): Game industry news, deep dives and interviews (formerly Gamasutra), including articles on development practices.
+- [Schell, The Art of Game Design: A Book of Lenses, 3rd ed. (CRC Press, 2019)](https://books.google.com/books/about/The_Art_of_Game_Design.html?id=gXumDwAAQBAJ): Covers the design process, including design communication and documentation.
+- [Atlassian Documentation](https://confluence.atlassian.com/alldoc/atlassian-documentation-32243719.html): Official Atlassian support documentation, including Confluence guides for team wikis and documentation.
+- [Shortcut Help Center: Using Docs](https://www.shortcut.com/help/docs/docs-use-cases/): Shortcut's help docs on attaching Docs to Stories and Epics; general guidance, not game-specific.
 
 ---
 

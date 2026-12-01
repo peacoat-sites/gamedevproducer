@@ -98,10 +98,9 @@ The goal isn't to build a perfect graph. It's to make implicit dependencies expl
 
 ## Sources
 
-- [Project Management Institute (PMI)]: PMBOK Guide, Chapter on Schedule Management covers dependency types and precedence diagramming methods.
-- [Atlassian]: Official documentation on Jira Advanced Roadmaps for dependency management and cross-team planning.
-- [Hacknplan]: Product documentation covering task dependencies and blocking mechanics in game production contexts.
-- [Game Developers Conference (GDC)]: GDC Vault contains multiple postmortems and production talks covering schedule failures caused by undocumented cross-discipline dependencies.
+- [Project Management Institute, PMBOK Guide](https://www.pmi.org/standards/pmbok): PMI standard whose schedule management content covers dependencies and the precedence diagramming method.
+- [Atlassian Support: Jira Advanced Roadmaps](https://support.atlassian.com/jira-software-cloud/docs/plan-and-view-cross-project-work-with-advanced-roadmaps/): Official docs on cross-project planning, dependencies, and cross-team planning.
+- [HacknPlan Docs: Dependencies](https://hacknplan.com/docs/tasks/dependencies): Official docs on task dependencies that block work items until prerequisites are done.
 
 ---
 

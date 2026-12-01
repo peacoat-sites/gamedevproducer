@@ -117,8 +117,8 @@ For producers who want a deeper take on design documentation specifically, **The
 
 ## Sources
 
-- *The Game Production Handbook*, Heather Maxwell Chandler, 3rd edition: Industry-standard reference on production practices including documentation workflows and milestone structures.
-- The Art of Game Design: A Book of Lenses, Jesse Schell: Covers design documentation and communicating intent to cross-discipline teams.
+- [Chandler, The Game Production Handbook, 3rd ed. (Jones & Bartlett)](https://www.biblio.com/9781449688097): Reference on game production practices.
+- [Jesse Schell, The Art of Game Design: A Book of Lenses](https://www.goodreads.com/book/show/3396933-the-art-of-game-design): Book on game design through a set of lenses.
 
 ---
 

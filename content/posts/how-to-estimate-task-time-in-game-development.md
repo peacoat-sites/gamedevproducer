@@ -136,10 +136,8 @@ For learning the discipline more formally, Michigan State University's Game Desi
 
 ## Sources
 
-- Flyvbjerg, B., et al., Oxford Saïd Business School: Research on planning fallacy and optimism bias in project estimation across industries.
-- McConnell, S., "Software Estimation: Demystifying the Black Art" (Microsoft Press, 2006): Quantitative analysis of estimation accuracy by task size and type.
-- Chandler, H.M., "The Game Production Handbook" (Jones & Bartlett Learning, 3rd ed.): Industry-standard reference on game production workflow and milestone planning.
-- NASA/DoD PERT Documentation: Original Program Evaluation and Review Technique methodology and weighted estimation formulas.
+- [McConnell (2006), Microsoft Press: Software Estimation: Demystifying the Black Art](https://www.pearson.com/en-us/subject-catalog/p/software-estimation-demystifying-the-black-art/P200000009047/9780735637030): Book on software project estimation techniques
+- [Chandler, The Game Production Handbook, 3rd ed. (Jones & Bartlett)](https://www.biblio.com/9781449688097): Reference on game production practices.
 
 ---
 

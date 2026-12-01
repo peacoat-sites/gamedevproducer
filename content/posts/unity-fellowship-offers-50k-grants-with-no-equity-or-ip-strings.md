@@ -67,7 +67,7 @@ The industry is in a rough patch. 10,977 layoffs, 35 studios closed, and we're n
 ## Sources
 - [Unity Fellowship Official Page](https://unity.com/unity-fellowship) (published 2026-11-16)
 - [Game Developer – Unity's new fellowship program offers cash and dedicated support for indie devs](https://www.gamedeveloper.com/business/unity-to-support-indies-with-cash-and-dedicated-support-through-new-fellowship-program) (published 2026-11-16)
-- [GameFromScratch – Unity Announce Fellowship + Acquire Synty Studios](https://gamefromscratch.com/unity-fellowship-acquire-synty-studios) (published 2026-11-17)
+- [GameFromScratch: Unity Announce Fellowship + Acquire Synty Studios](https://gamefromscratch.com/unity-announce-fellowship-acquire-synty-studios/): article on Unity's fellowship announcement and Synty Studios acquisition.
 - [Inven Global – Unity Launches Unity Fellowship to Support Indie Developers](https://www.invenglobal.com/articles/28687/unity-launches-unity-fellowship-to-support-indie-developers) (published 2026-11-16)
 - [Drezzed/Clownfish TV – Video game layoffs near 11,000 in 2026, with 35 studios closed](https://drezzed.clownfishtv.com/p/video-game-layoffs-near-11000-in) (published 2026-10-28)
 - [DEV Community – Unity opens $50,000 indie fellowship with no equity, recoup or IP claim](https://dev.to/yanming_liu_e0e17dd6bf1be/unity-opens-50000-indie-fellowship-with-no-equity-recoup-or-ip-claim-picking-10-games-2c0i) (published 2026-11-16)

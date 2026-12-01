@@ -109,8 +109,8 @@ Automation helps here. Build scripts can check your content list against what is
 ## Sources
 
 - [Game Developer postmortems archive](https://www.gamedeveloper.com/): first-person accounts from shipped projects, including how teams defined, and missed, their milestone gates.
-- [Alpha, beta and gold explained](/posts/what-is-a-game-milestone-alpha-beta-gold/): how Content Complete fits with the other milestones.
-- [Game development schedule planner](/game-development-schedule-planner/): turns your milestone definitions into dates, with buffer before code lock.
+- [Alpha, Beta and Gold in Game Development: What Each Milestone Means](https://gamedevproducer.com/posts/what-is-a-game-milestone-alpha-beta-gold/): how Content Complete fits with the other milestones.
+- [Game Development Schedule Planner](https://gamedevproducer.com/game-development-schedule-planner/): free milestone and roadmap tool that turns milestone definitions into dates with protected buffer.
 
 ---
 

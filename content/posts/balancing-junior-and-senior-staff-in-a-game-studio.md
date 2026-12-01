@@ -81,10 +81,9 @@ Don't try to run 10 juniors with 2 seniors. You'll see the problem in your sprin
 
 ## Sources
 
-- International Game Developers Association (IGDA): Workforce surveys and developer satisfaction research covering compensation, roles, and career development
-- Game Developers Conference (GDC) Vault: Talks on team structure, production practices, and hiring; many are free to access
-- Gamasutra / Game Developer Magazine: Producer and studio leadership postmortems covering staffing decisions and their outcomes
-- "Producing Games" by D. Chandler and J. Chandler: Practical game production textbook covering team structures and personnel planning
+- [International Game Developers Association (IGDA)](https://igda.org/): Professional association for game developers, with community resources and research.
+- [GDC Vault](https://gdcvault.com/): Archive of Game Developers Conference talks on game development and production.
+- [Game Developer](https://www.gamedeveloper.com/): Game industry news, deep dives, and interviews, formerly Gamasutra.
 
 ---
 

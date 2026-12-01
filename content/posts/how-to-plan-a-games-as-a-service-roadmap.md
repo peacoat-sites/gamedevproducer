@@ -111,9 +111,7 @@ On the reading side: "[The Art of Game Design](https://www.amazon.com/s?k=the+ar
 ## Sources
 
 - [GameAnalytics](https://gameanalytics.com/): free analytics, including cohort retention, for validating roadmap assumptions.
-- Newzoo Global Games Market Report (2025): Market sizing, player behavior data, and live service revenue trend analysis for PC and console titles.
-- Osterwalder, A. & Pigneur, Y., "Business Model Generation" (2010): Strategic horizon planning frameworks applicable to live game product strategy.
-- Schell, J., "The Art of Game Design: A Book of Lenses" (3rd ed., 2019): Player experience lifecycle frameworks with direct applications to content sequencing.
+- [Schell, The Art of Game Design: A Book of Lenses, 3rd ed. (CRC Press, 2019)](https://books.google.com/books/about/The_Art_of_Game_Design.html?id=gXumDwAAQBAJ): Game design book covering player experience through a set of lenses.
 
 ---
 

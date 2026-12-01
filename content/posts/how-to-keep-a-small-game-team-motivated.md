@@ -100,9 +100,9 @@ For producers who want to go deeper on this stuff, "The Progress Principle" by A
 
 ## Sources
 
-- Amabile, Teresa and Kramer, Steven. "The Progress Principle" (Harvard Business Review Press, 2011): Research on inner work life and daily motivators, finding progress on meaningful work outranks recognition and incentives.
-- Ryan, R.M. and Deci, E.L. "Self-Determination Theory and the Facilitation of Intrinsic Motivation" (American Psychologist, 2000): Foundational research on autonomy, competence, and relatedness as drivers of intrinsic motivation.
-- Schreier, Jason. "Blood, Sweat, and Pixels" (Harper Business, 2017): Detailed production postmortems across nine games, with recurring themes around team cohesion and crunch.
+- [Amabile & Kramer (2011), The Progress Principle (Harvard Business Review Press)](https://store.hbr.org/product/the-progress-principle-using-small-wins-to-ignite-joy-engagement-and-creativity-at-work/10106): Book on how small wins and visible progress affect motivation and performance at work
+- [Ryan and Deci (2000), American Psychologist: Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being](https://doi.org/10.1037/0003-066x.55.1.68): Foundational paper on self-determination theory.
+- [Schreier, Blood, Sweat, and Pixels (Harper, 2017)](https://openlibrary.org/books/OL26934492M/Blood_Sweat_and_Pixels): Book on video game development stories.
 
 ---
 

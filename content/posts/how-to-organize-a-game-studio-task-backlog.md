@@ -98,8 +98,7 @@ The second step, which you do in the following sprint: run a proper grooming pas
 
 ## Sources
 
-- Mike Cohn, *Agile Estimating and Planning* (2005, Mountain Goat Software): Foundation text on backlog sizing, story points, and sprint capacity planning
-- Hacknplan Pricing Page, July 2026 (hacknplan.com): Current pricing tiers for indie and studio plans
+- [HacknPlan](https://hacknplan.com/): Project management tool for game developers
 
 ---
 

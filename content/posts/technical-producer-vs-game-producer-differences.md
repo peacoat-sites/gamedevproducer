@@ -102,7 +102,7 @@ For career switchers: moving from game producer to technical producer is harder 
 ## Sources
 
 - [Game Developers Conference Session Archives](https://gdcvault.com): Production track sessions on producer role definitions and team structures, multiple years through 2025.
-- *The Game Production Handbook*, third edition, by Heather Maxwell Chandler: Heather Maxwell Chandler's foundational text on game production roles and workflow, widely used in academic programs.
+- [Heather Maxwell Chandler, The Game Production Handbook, 3rd ed. (Jones & Bartlett, 2013)](https://www.oreilly.com/library/view/the-game-production/9781449688097/part005.xhtml): text on game production, Part V covers production.
 
 ---
 

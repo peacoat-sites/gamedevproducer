@@ -108,10 +108,10 @@ For paid media management, **Google Ads** and **Meta Ads Manager** are the stand
 
 ## Sources
 
-- GDC Vault (Game Developers Conference): Free-tier access includes talks on indie marketing, production planning, and release strategy. Search for Mike Rose's marketing talks.
-- Steam Developer Documentation (Valve): Official guidance on Steam page setup, Next Fest participation eligibility, and wishlist mechanics. Available at partner.steamgames.com.
-- Game Discoverability Newsletter (Simon Carless / GameDiscoverCo): Ongoing analysis of Steam data, platform trends, and marketing ROI for indie developers.
-- IGDA (International Game Developers Association): Resources on production best practices, including marketing integration within development pipelines.
+- [GDC Vault](https://gdcvault.com/): Archive of Game Developers Conference talks and presentations
+- [Steamworks](https://partner.steamgames.com/): Valve's official partner documentation for Steam developers, covering store page setup and related publishing tools.
+- [The GameDiscoverCo newsletter](https://newsletter.gamediscover.co/): Simon Carless's newsletter analyzing Steam data and game industry trends for developers.
+- [IGDA – International Game Developers Association](https://igda.org/): Professional organization for game developers with resources and community for the industry.
 
 ---
 

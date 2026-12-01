@@ -99,10 +99,9 @@ As of July 2026, most indie teams I work with or talk to are sitting in that 6-1
 
 ## Sources
 
-- Lencioni, Patrick. *The Five Dysfunctions of a Team* (2002): Widely used framework in game dev leadership programs; particularly relevant chapters on conflict avoidance and trust.
-- Fullerton, Tracy. *Game Design Workshop*, 4th edition (2018): Contains practical material on collaborative iteration and feedback culture in game teams.
-- Kim, W. Chan and Mauborgne, Renée. "Fair Process: Managing in the Knowledge Economy," *Harvard Business Review* (1997): Research on why explaining decisions matters as much as making them, directly applicable to creative team management.
-- Valve Corporation. *Handbook for New Employees* (2012): Unusual primary source, but the section on "how decisions actually get made" in flat structures is a useful contrast case for understanding where implicit hierarchies create conflict.
+- [Lencioni, The Five Dysfunctions of a Team (Jossey-Bass, 2002)](https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team): Wikipedia overview of Lencioni's team dysfunction model, including trust and conflict.
+- [Fullerton, Game Design Workshop, 4th ed. (CRC Press, 2018)](https://www.taylorfrancis.com/books/mono/10.1201/b22309/game-design-workshop-tracy-fullerton): Game design textbook covering playcentric design and iteration.
+- [Valve, Handbook for New Employees (2012)](http://media.steampowered.com/apps/valve/Valve_Handbook_LowRes.pdf): Valve's official employee handbook describing its flat company structure.
 
 ---
 
