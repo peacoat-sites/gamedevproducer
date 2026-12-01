@@ -75,13 +75,6 @@ Recommended reading if you want to go deeper: "Game Testing: All In One" by Char
 
 ### FAQ
 
-## Sources
-
-- that says "the game crashed when I was near the forest" is nearly worthless
-- that says "reproducible crash when entering Birchwood Forest from the eastern en
-- doesn't have those five things
-- loss is high severity even if it's low frequency
-
 
 #### How many testers does an indie game actually need?
 

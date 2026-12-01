@@ -104,13 +104,6 @@ Here's a step-by-step approach that works:
 | Definition of Done | Explicit "question answered" criteria written before the experiment starts |
 | Daily standup | Shorter, question-focused check-ins: what's blocking a decision? |
 
-## Sources
-
-- did we reduce uncertainty enough to make the next decision? This
-- did we hit our velocity target? For
-- before she can write a single user story
-- plus writing
-
 
 If you're unsure whether this applies to your current project, look for these signals:
 
