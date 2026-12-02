@@ -1,7 +1,73 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "count": 36,
   "items": [
+    {
+      "source": "Game Developer",
+      "title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
+      "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "Game Developer",
+      "title": "Blizzard establishes a team dedicated to managing older titles",
+      "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "Game Developer",
+      "title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first",
+      "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "Game Developer",
+      "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
+      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "Game Developer",
+      "title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
+      "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" – The industry reacts to Valve cancelling Steam Next Fest",
+      "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026",
+      "url": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring",
+      "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Fenris Creations reduces headcount in Reykjavik, similar plans proposed for London studio",
+      "url": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
+      "url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Valve has canceled the February “Steam Next Fest”",
+      "url": "https://gameworldobserver.com/2026/12/01/valve-has-canceled-the-february-steam-next-fest",
+      "date": "2026-12-01"
+    },
     {
       "source": "Game Developer",
       "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
@@ -12,6 +78,12 @@
       "source": "Game Developer",
       "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
       "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+      "url": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
       "date": "2026-11-30"
     },
     {
@@ -55,42 +127,6 @@
       "title": "Mark Darrah: EA acquired BioWare for the sake of a “World of Warcraft killer,” with the Mass Effect and Dragon Age teams coming along as a bonus",
       "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
       "date": "2026-11-30"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
-      "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
-      "date": "2026-11-27"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
-      "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
-      "date": "2026-11-27"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
-      "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-      "date": "2026-11-27"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-      "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-      "date": "2026-11-27"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Mastered receives funding to support training for games studios in West of England",
-      "url": "https://www.gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england",
-      "date": "2026-11-27"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
-      "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-      "date": "2026-11-27"
     },
     {
       "source": "Game World Observer",
@@ -153,46 +189,16 @@
       "date": "2026-11-20"
     },
     {
-      "source": "Game Developer",
-      "title": "Ubisoft misses forecast and bets big on AI development",
-      "url": "https://www.gamedeveloper.com/business/ubisoft-misses-forecast-and-bets-big-on-ai-development",
-      "date": "2026-11-20"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen",
-      "url": "https://www.gamedeveloper.com/design/is-control-resonant-s-protagonist-a-sad-wet-man-ft-mikael-kasurinen",
-      "date": "2026-11-20"
-    },
-    {
       "source": "Game World Observer",
       "title": "Almost all indicators are in the negative — and more from Ubisoft’s report",
       "url": "https://gameworldobserver.com/2026/11/20/almost-all-indicators-are-in-the-negative-and-more-from-ubisofts-report",
       "date": "2026-11-20"
     },
     {
-      "source": "Game Developer",
-      "title": "Ubisoft lays off 166 in Canada across Montréal and Quebec City",
-      "url": "https://www.gamedeveloper.com/business/ubiosft-lays-off-166-in-canada",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Why greenlighting Dressmaker wasn't an easy decision to make",
-      "url": "https://www.gamedeveloper.com/marketing/why-greenlighting-dressmaker-wasn-t-an-easy-decision-to-make",
-      "date": "2026-11-19"
-    },
-    {
       "source": "Game World Observer",
       "title": "It’s like burying money and people in the ground: the former head of Take-Two explained why developing modern AAA games is not sustainable",
       "url": "https://gameworldobserver.com/2026/11/19/its-like-burying-money-and-people-in-the-ground-the-former-head-of-take-two-explained-why-developing-modern-aaa-games-is-unprofitable",
       "date": "2026-11-19"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Clair Obscur: Expedition 33's narrative lead wants to change game funding",
-      "url": "https://www.gamedeveloper.com/design/clair-obscur-expedition-33-s-narrative-lead-wants-to-change-game-funding",
-      "date": "2026-11-18"
     },
     {
       "source": "Game World Observer",
@@ -211,12 +217,6 @@
       "title": "Coffee Stain acquired the rights to Chronicles: Medieval after the game’s developers went bankrupt",
       "url": "https://gameworldobserver.com/2026/11/16/coffee-stain-acquired-the-rights-to-chronicles-medieval-after-the-games-developers-went-bankrupt",
       "date": "2026-11-16"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "Fewer developers are using Unreal Engine and Unity according to a study",
-      "url": "https://gameworldobserver.com/2026/11/13/fewer-developers-are-using-unreal-engine-and-unity-according-to-a-study",
-      "date": "2026-11-13"
     }
   ]
 }
