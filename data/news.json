@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "count": 36,
   "items": [
+    {
+      "source": "Game Developer",
+      "title": "Developers using Godot Engine can now port to console without going through W4 Games",
+      "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+      "date": "2026-12-04"
+    },
+    {
+      "source": "Game Developer",
+      "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
+      "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+      "date": "2026-12-04"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+      "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+      "date": "2026-12-04"
+    },
     {
       "source": "GamesIndustry.biz",
       "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
@@ -93,12 +111,6 @@
       "date": "2026-12-03"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
-      "url": "https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports",
-      "date": "2026-12-03"
-    },
-    {
       "source": "Game World Observer",
       "title": "The fear of losing bonuses and distrust of activists — Schreier found out why Rockstar Games voted against forming a union",
       "url": "https://gameworldobserver.com/2026/12/03/the-fear-of-losing-bonuses-and-distrust-of-activists-schreier-found-out-why-rockstar-games-voted-against-forming-a-union",
@@ -157,18 +169,6 @@
       "title": "Valve has canceled the February “Steam Next Fest”",
       "url": "https://gameworldobserver.com/2026/12/01/valve-has-canceled-the-february-steam-next-fest",
       "date": "2026-12-01"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
-      "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-      "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-      "date": "2026-11-30"
     },
     {
       "source": "Game World Observer",
