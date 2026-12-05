@@ -46,17 +46,17 @@ One of the most effective habits is a "milestone demo" on a hard six-week cycle,
 
 ## Autonomy vs. Alignment: Getting the Balance Right
 
-Here's where I think a lot of well-meaning producers go wrong. They read that autonomy is good for motivation (which is true, the research on self-determination theory is solid), so they give everyone total freedom over their domains and then wonder why nothing coheres.
+Here's where a lot of well-meaning producers go wrong. They read that autonomy is good for motivation (which is true, the research on self-determination theory is solid), so they give everyone total freedom over their domains and then wonder why nothing coheres.
 
 Small teams need autonomy inside a clear container. Meaning: the designer owns gameplay feel, fully. The artist owns visual style, fully. But those domains have to be anchored to a shared north star that everyone has actually agreed on, not just nodded at in a kickoff doc that lives in a folder nobody opens.
 
-The practical version of this that I use is a single-page "creative brief" that fits on one screen. No more. It has three things: the one sentence that describes the game's feeling (not its mechanics, its feeling), the two or three things we will never compromise on, and the one thing we're explicitly willing to sacrifice if we have to. Everyone signs it, literally or figuratively. I revisit it in any meeting where we're making a significant creative decision.
+The practical version of this is a single-page "creative brief" that fits on one screen. No more. It has three things: the one sentence that describes the game's feeling (not its mechanics, its feeling), the two or three things you will never compromise on, and the one thing you're explicitly willing to sacrifice if you have to. Everyone signs it, literally or figuratively. Revisit it in any meeting where you're making a significant creative decision.
 
 When someone feels ownership of their work AND they can see how it connects to something shared, motivation is mostly self-sustaining. When either piece is missing, you get either chaos or quiet disengagement.
 
 ## Recognizing the Signs Early
 
-Small warning: what I'm about to say is not a foolproof system. Team dynamics are genuinely unpredictable and I don't want to pretend otherwise.
+Small warning: what comes next is not a foolproof system. Team dynamics are genuinely unpredictable, and no process removes that.
 
 That said, here are early signals worth watching for specifically on small teams:
 
@@ -70,11 +70,11 @@ When you catch these early, a good first move is a one-on-one conversation that'
 
 ## What Actually Sustains People Through the Long Middle
 
-I've come to believe that visibility of progress is probably the single highest-leverage lever you have. Not just sprint velocity in your Jira board. Visible, tangible, "look what we made" progress.
+Visibility of progress is probably the single highest-impact lever you have. Not just sprint velocity in your Jira board. Visible, tangible, "look what we made" progress.
 
 One practice worth trying: a short Friday update that everyone contributes one screenshot or one gif to. Doesn't matter how small. A particle effect that's finally looking right. A level section that blocked you for two weeks. You collect these, drop them in a shared channel, and suddenly you have a scroll of what got built this week. It sounds trivial. It is not trivial.
 
-The research on progress and motivation is pretty robust here. Teresa Amabile's work at Harvard (documented in "The Progress Principle," which if you haven't read it, read it) found that making meaningful progress on work was the single biggest day-to-day motivator, even above recognition and incentives. The problem is that progress on a game often doesn't feel like progress because you're living inside it. Making it visible changes that.
+The research on progress and motivation is pretty solid here. Teresa Amabile's work at Harvard (documented in "The Progress Principle," which if you haven't read it, read it) found that making meaningful progress on work was the single biggest day-to-day motivator, even above recognition and incentives. The problem is that progress on a game often doesn't feel like progress because you're living inside it. Making it visible changes that.
 
 The other thing that sustains people: being treated like adults. Transparent budget conversations (within reason), honest timeline discussions, not pretending a slipped milestone didn't happen. People will grind through hard things for a team they trust. They won't do it for a producer who's managing them.
 
@@ -90,11 +90,11 @@ Here is a rough framework for motivation patterns on a typical small-team indie 
 | Content Complete | Weeks 4-8 before ship | Brief spike, then anxiety | Perfectionism paralysis |
 | Polish & Bug Fix | Final 4-6 weeks | Mixed: relief + exhaustion | Shipping fear |
 
-That "Long Middle" is where most small teams either figure out how to sustain themselves or quietly start falling apart. Almost every intervention I described above is aimed at that period specifically.
+That "Long Middle" is where most small teams either figure out how to sustain themselves or quietly start falling apart. Almost every intervention described above is aimed at that period specifically.
 
 ## Tools That Actually Help
 
-For project tracking, I'd recommend Linear over Jira for small teams right now (current as of July 2026). Jira is powerful but the overhead-to-team-size ratio is punishing for six or fewer people. Linear is faster, cleaner, and the backlog doesn't feel like a graveyard of forgotten tasks. Notion or Obsidian for documentation depending on whether you prefer collaborative or local-first. For async video updates (which I find more human than long text), Loom is still the go-to.
+For project tracking, Linear is a better pick than Jira for small teams right now (current as of July 2026). Jira is powerful but the overhead-to-team-size ratio is punishing for six or fewer people. Linear is faster, cleaner, and the backlog doesn't feel like a graveyard of forgotten tasks. Notion or Obsidian for documentation depending on whether you prefer collaborative or local-first. For async video updates (which feel more human than long text), Loom is still the go-to.
 
 For producers who want to go deeper on this stuff, "The Progress Principle" by Amabile and Kramer is genuinely useful, not theoretical fluff. Jason Schreier's "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)" is worth reading not as a how-to but as a motivation autopsy of what happens when teams hold together under pressure (and when they don't).
 

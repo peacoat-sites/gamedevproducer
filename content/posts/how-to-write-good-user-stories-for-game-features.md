@@ -31,7 +31,7 @@ lastmod: 2026-11-26
 ---
 Most user stories written for game features are useless. Not because the format is wrong, but because whoever wrote them forgot that games are fundamentally about *feeling something*, and they wrote requirements instead.
 
-Here's what I mean. I've seen story after story that reads: "As a player, I want a save system so that I can save my game." Does that tell your engineer anything meaningful? Does it tell your designer what matters? Does it tell QA what to test against? No. It tells everyone exactly what they already knew.
+Here's what that looks like. Plenty of teams write stories like this: "As a player, I want a save system so that I can save my game." Does that tell your engineer anything meaningful? Does it tell your designer what matters? Does it tell QA what to test against? No. It tells everyone exactly what they already knew.
 
 The user story format comes from software development, and it works brilliantly for transactional software, the kind where users have tasks they want to complete. Games aren't that. Games are experiences with tasks nested inside them. That distinction is everything, and getting it right is what separates a backlog that actually helps your team ship from one that just makes your Jira board look busy.
 

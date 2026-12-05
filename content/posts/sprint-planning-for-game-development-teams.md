@@ -33,7 +33,7 @@ Sprint planning for a game development team is a short meeting where the team ag
 
 Most Scrum literature was written by and for software engineers building defined systems. The inputs are clear, the outputs are testable, and "done" means the same thing to everyone in the room. Game development has art, design, narrative, engineering, and audio all colliding inside the same sprint. A gameplay feature isn't done when the code ships. It's done when it feels right, and "feels right" is a moving target that shifts every time a creative director looks at it.
 
-I'll be honest: the research here is mixed on exactly how much creative variance adds to schedule overrun. The pattern is still consistent. Teams that apply Scrum verbatim without adapting it to creative work tend to suffer higher [mid-sprint scope change](/posts/scope-creep-prevention-in-game-development/) and more carryover than teams that build their planning sessions around that creative unpredictability upfront.
+The research here is mixed on exactly how much creative variance adds to schedule overrun. The pattern is still consistent. Teams that apply Scrum verbatim without adapting it to creative work tend to suffer higher [mid-sprint scope change](/posts/scope-creep-prevention-in-game-development/) and more carryover than teams that build their planning sessions around that creative unpredictability upfront.
 
 ## What Actually Goes Into a Game Dev Sprint Planning Session
 

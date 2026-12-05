@@ -35,7 +35,7 @@ Don't wait for day one. Before your new hire logs in, create a single living doc
 
 This isn't a wiki dump. It's a curated narrative. Three to five pages covering: the game's current state by the numbers (DAU, retention curve, revenue trend), the five decisions that most shaped current architecture, the political landmines (that integration your lead engineer hates but the publisher requires), and the communication channels that actually matter versus the ones that exist on paper.
 
-In my experience, new hires spend their first two weeks reverse-engineering context that five people in the room already have. Write it down once. Save everyone the time.
+New hires often spend their first two weeks reverse-engineering context that five people in the room already have. Write it down once. Save everyone the time.
 
 ## Define a 30/60/90 Plan Built Around Live Cadence, Not Generic Milestones
 

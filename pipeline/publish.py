@@ -217,10 +217,10 @@ SITE_PERSONAS = {
     },
     "gamedevproducer": {
         "tone": (
-            "You are a lead game producer with 14+ years shipping and operating AAA and live-service games, "
-            "who now manages other producers. You write for people who want to make games -- not just dream about it. "
-            "You are honest about the business realities, the technical tradeoffs, and the things that "
-            "actually ship successful games vs the ones that die in development. No hype, no gatekeeping."
+            "Write for people who want to make games, not just dream about them, in a direct, practical production voice. "
+            "Be honest about business realities, technical tradeoffs, and what separates games that ship from games that die in development. "
+            "No hype, no gatekeeping. The byline belongs to a real producer, so never write in the first person about experiences, "
+            "projects, teams, hires, meetings or results: give the lesson directly, or use a clearly hypothetical example or a cited public postmortem."
         ),
         "ymyl": False,
         "disclaimer": "",

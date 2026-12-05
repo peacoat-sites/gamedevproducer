@@ -25,9 +25,9 @@ faqs:
    a: "Look at what you actually did. Did you run standups? Track tasks? Write a post-mortem? Coordinate with an audio contractor? Any of those is producer work. Retroactively document it clearly and own the contribution. A lot of people have been producing without the title. The portfolio is where you name it."
 lastmod: 2026-10-06
 ---
-Every aspiring game producer I've met has the same question, and almost none of them phrase it right. They ask "what should I put in my portfolio?" when the real question is "what does a hiring producer actually need to see before they'll trust me with a team and a budget?" Those are very different questions, and answering the second one changes everything about how you build your portfolio.
+Almost every aspiring game producer has the same question, and few phrase it right. They ask "what should I put in my portfolio?" when the real question is "what does a hiring producer actually need to see before they'll trust me with a team and a budget?" Those are very different questions, and answering the second one changes everything about how you build your portfolio.
 
-I've sat on both sides of this. I've submitted production portfolios cold to studios I desperately wanted to work at, and I've been the person skimming fifty applications trying to find someone who actually understands what producing is. The portfolios that stopped me were never the flashiest ones. They were the ones where I could see, in five minutes, that the person understood the job.
+Consider both sides of this. Candidates submit production portfolios cold to studios they badly want to work at, while the person reading is skimming fifty applications trying to find someone who actually understands what producing is. The portfolios that stand out are rarely the flashiest ones. They're the ones where a reader can see, in five minutes, that the person understands the job.
 
 ## What Producers Actually Do (and Why Your Portfolio Probably Misses It)
 
@@ -35,13 +35,13 @@ Most aspiring producers come from design or programming backgrounds, and it show
 
 Producing is about getting a team to ship something together, on time, without destroying each other. It's communication, prioritization, risk management, and a hundred small decisions that never make it into patch notes. When a hiring manager looks at your portfolio, they're trying to figure out: has this person actually done that?
 
-So a portfolio with only finished games and GDDs is missing the most important evidence. Show me a sprint board. Show me a post-mortem you wrote. Show me the Slack message you sent when the scope was blowing out and the team needed to cut a feature. Documentation of process beats polished screenshots almost every time.
+So a portfolio with only finished games and GDDs is missing the most important evidence. Show a sprint board. Show a post-mortem you wrote. Show the Slack message you sent when the scope was blowing out and the team needed to cut a feature. Documentation of process beats polished screenshots almost every time.
 
 The concrete stuff that actually works: milestone tracking spreadsheets (anonymized if needed), risk registers, project retrospectives, team communication artifacts, production schedules. If you've been using Jira, Confluence, Notion, or Codecks to manage even a student project, export something meaningful from it and put it in front of people.
 
 ## The Student Project Problem (and How to Work Around It)
 
-Here's where I'll push back on what everyone tells you: most people in this industry will say that student projects "don't count." I think that's wrong, and it's gatekeeping dressed up as standards. What doesn't count is a student project presented without context. A student project where you show exactly what you were responsible for, what broke, how you adapted, and what shipped? That counts.
+Here's where to push back on what everyone tells you: many people in this industry will say that student projects "don't count." That's wrong, and it's gatekeeping dressed up as standards. What doesn't count is a student project presented without context. A student project where you show exactly what you were responsible for, what broke, how you adapted, and what shipped? That counts.
 
 Candidates with no commercial credits get hired when their work shows good judgment under pressure. Picture a one-page "project health report" written midway through a jam game gone sideways: scope has doubled, two team members have dropped out, and the document lays out a clean triage plan. That is two hours of writing, and it says more about a candidate's production thinking than a list of credits.
 
@@ -59,7 +59,7 @@ A short professional statement. Not an objective statement from 2003, but a para
 
 Evidence of communication. This one's weird to explain but easy to show. A screenshot of a team standup summary you sent. A one-pager you wrote to explain a scope cut to stakeholders. Anything that shows you can translate between technical reality and project expectations.
 
-One thing I'd cut: elaborate interactive portfolio websites unless you're genuinely good at web design. I've seen people spend three weeks building a custom portfolio site when they should have been working on the actual content. A clean PDF or a well-organized Notion page (Notion's free tier handles this fine) does the job. The format isn't the portfolio.
+One thing to cut: elaborate interactive portfolio websites unless you're genuinely good at web design. Three weeks spent building a custom portfolio site is three weeks not spent on the actual content. A clean PDF or a well-organized Notion page (Notion's free tier handles this fine) does the job. The format isn't the portfolio.
 
 ## How to structure the portfolio
 
@@ -82,7 +82,7 @@ Your portfolio doesn't get evaluated in a vacuum. It lands in someone's inbox, o
 
 Start showing up where producers talk. The Game Developers Conference is obvious, but it's also expensive. The hallway conversations at smaller regional events like Midwest GameFest or local IGDA chapter meetups are often more accessible and more useful. Discord communities matter too, specifically ones organized around game dev: the Game Dev League server is active, and the Indie Game Developers server has a production-specific channel worth lurking in.
 
-What I'd actually recommend doing right now: find three producers working at studios you respect, look at their LinkedIn or personal sites, and do the work of reading what they've written or said publicly. Then, if you have a genuine reason to reach out (not "can you review my portfolio please"), do it. A specific question about a project they shipped is a reasonable cold message. "Can you mentor me?" to a stranger is not.
+What to do right now: find three producers working at studios you respect, look at their LinkedIn or personal sites, and do the work of reading what they've written or said publicly. Then, if you have a genuine reason to reach out (not "can you review my portfolio please"), do it. A specific question about a project they shipped is a reasonable cold message. "Can you mentor me?" to a stranger is not.
 
 ---
 

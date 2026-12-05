@@ -38,7 +38,7 @@ So let's talk about what a first playable milestone actually is, what should be 
 
 ## What "First Playable" Actually Means (And Doesn't Mean)
 
-First playable is not a demo. It's not a prototype, though it grows out of one. It's the moment your game can be played from a start state through the primary interaction loop, even if it's ugly, buggy, and missing 80% of its content. The functional definition I use: a human being can pick it up, attempt to play the intended game, and give you meaningful feedback on whether the core mechanic feels good.
+First playable is not a demo. It's not a prototype, though it grows out of one. It's the moment your game can be played from a start state through the primary interaction loop, even if it's ugly, buggy, and missing 80% of its content. A useful functional definition: a human being can pick it up, attempt to play the intended game, and give you meaningful feedback on whether the core mechanic feels good.
 
 That's it. Not whether it's fun (though hopefully it is). Not whether it's close to shippable. Just: is there a game here, can a person play it, and can we learn from watching them.
 
@@ -46,7 +46,7 @@ What most people don't realize is that "first playable" has a totally different 
 
 ## The Checklist Itself
 
-I break this into four zones. Not because everything is equally important in each zone, but because they fail in different ways.
+Break this into four zones. Not because everything is equally important in each zone, but because they fail in different ways.
 
 **Zone 1: Core Loop Playable**
 
@@ -92,11 +92,11 @@ This is the one producers forget most often because it feels like admin. It isn'
 - Milestone demo script exists, even if it's two paragraphs
 - Post-milestone retrospective is already scheduled
 
-If you don't have a feature freeze list signed off before you enter the final two weeks before first playable, you will get scope creep that breaks your build. Every time. I'm not exaggerating.
+If you don't have a feature freeze list signed off before you enter the final two weeks before first playable, expect scope creep that breaks your build. It is one of the most predictable failure points.
 
 ## The Timeline Reality
 
-Here's where I want to be blunt, because most articles on this topic are not.
+Here's where to be blunt, because most articles on this topic are not.
 
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style>| Team size | Most common failure mode |

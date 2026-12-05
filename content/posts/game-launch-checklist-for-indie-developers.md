@@ -54,7 +54,7 @@ During the 90-day window, focus on this:
 - **Contact press and creators** with a real press kit and a review key offer, not a desperate "please cover my game" message
 - **Set up community spaces** -- a Discord server, a subreddit, or somewhere consistent where people can ask questions
 
-For managing this runway, I'd recommend **Trello** or **Notion** with a launch calendar board. Notion's game development templates work particularly well because you can link your asset tracker, press contacts, and milestones in one place. If you want something purpose-built, **HackerNoon's GameTrack** spreadsheet templates are solid and free.
+For managing this runway, consider **Trello** or **Notion** with a launch calendar board. Notion's game development templates work particularly well because you can link your asset tracker, press contacts, and milestones in one place. If you want something purpose-built, **HackerNoon's GameTrack** spreadsheet templates are solid and free.
 
 ## The Store Page Checklist That Actually Converts
 
@@ -102,7 +102,7 @@ This section is what developers skip most often and regret loudest. Technical is
 - Have a patch ready to deploy within 2 hours if something critical fails
 - Monitor your Steam discussion page and Discord actively for the first 48 hours
 
-For project tracking, **Jira** is robust if you've got a team of more than two people, but **Linear** is my recommendation for small teams now. It's fast, has solid keyboard shortcuts, and doesn't have Jira's overhead.
+For project tracking, **Jira** is solid if you've got a team of more than two people, but **Linear** is a good pick for small teams. It's fast, has solid keyboard shortcuts, and doesn't have Jira's overhead.
 
 ## Marketing Execution in the Final 30 Days
 
@@ -138,4 +138,4 @@ For post-launch analytics, **Steam's built-in dashboard** covers the basics. For
 
 ---
 
-Your game took months or years to build. The launch window is measured in days and hours. That brutal asymmetry is the reality of how the market works right now. The developers who navigate it successfully aren't necessarily the ones with the biggest budgets, they're the ones who treated launch as a discipline with the same rigor they gave to game design. Start earlier than feels necessary. Be more systematic than feels natural. And test your save files.
+Your game took months or years to build. The launch window is measured in days and hours. That brutal asymmetry is the reality of how the market works right now. The developers who handle it well aren't necessarily the ones with the biggest budgets, they're the ones who treated launch as a discipline with the same rigor they gave to game design. Start earlier than feels necessary. Be more systematic than feels natural. And test your save files.

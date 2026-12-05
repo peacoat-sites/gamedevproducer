@@ -54,11 +54,11 @@ The case for kanban on small teams is practical rather than theoretical: less ce
 
 The default "To Do / Doing / Done" setup will work at first. But games have a production reality that most kanban templates ignore: assets, mechanics, and content have multiple distinct states that matter differently to different people on the team.
 
-Here's the column structure I'd recommend to most small teams:
+Here's the column structure that works for most small teams:
 
 **Backlog / Icebox / Ready to Pull / In Progress / Needs Review / In Integration / Done**
 
-Let me break down the non-obvious ones.
+Let's break down the non-obvious ones.
 
 "Icebox" is separate from Backlog intentionally. Backlog items are prioritized and will get done this month. Icebox is where you park the ideas that are interesting but not committed. This stops your backlog from becoming a graveyard of 200 tasks nobody will touch, which is demoralizing and destroys signal.
 
@@ -66,7 +66,7 @@ Let me break down the non-obvious ones.
 
 "In Integration" is the column most teams skip and then suffer for. It covers the gap between "this asset/feature works in isolation" and "this thing actually works in the current build." On a Unity or Unreal project, integration is real, non-trivial work, and pretending it doesn't exist as its own stage creates invisible crunch.
 
-Tool recommendation: for teams up to about six people, I genuinely like **Trello** (free tier is enough to start) or **Hacknplan**, which was built specifically for game dev and has built-in task types for art, code, design, and audio. HacknPlan has a free tier and paid plans per user, and it is worth it if your team is even slightly serious. For larger indie teams or anyone with a publisher relationship, **Jira** works but you'll spend a week configuring it before it stops fighting you.
+Tool recommendation: for teams up to about six people, **Trello** (free tier is enough to start) and **Hacknplan** are both good choices. Hacknplan was built specifically for game dev and has built-in task types for art, code, design, and audio. HacknPlan has a free tier and paid plans per user, and it is worth it if your team is even slightly serious. For larger indie teams or anyone with a publisher relationship, **Jira** works but expect to spend a week configuring it before it stops fighting you.
 
 ## The WIP Limit Thing (Most Teams Skip This and It Kills Them)
 
@@ -82,13 +82,13 @@ Picture a two-person team (one generalist dev, one artist) building a puzzle gam
 
 ## Where Kanban Breaks Down for Game Dev
 
-I'd be doing you a disservice if I didn't acknowledge this: kanban is a flow tool, not a planning tool. It will not help you figure out your scope. It will not prevent feature creep. It will surface blockers, but only if your tasks are written clearly enough that a blocker is visible.
+One caveat: kanban is a flow tool, not a planning tool. It will not help you figure out your scope. It will not prevent feature creep. It will surface blockers, but only if your tasks are written clearly enough that a blocker is visible.
 
 The most common failure mode is tasks that are too large. "Make the combat system" is not a kanban task. It will sit in "In Progress" for three months, the column will technically not look blocked, and you'll have no idea whether you're making progress. Break it down. "Implement basic melee hitbox detection" is a task. "First pass on combo animation states" is a task. If a card takes more than three or four days for one person, it should probably be two cards.
 
 The second failure mode: teams that update the board religiously during the first month, then let it drift when things get busy. It happens on plenty of projects. The board becomes stale, people stop trusting it, and they go back to Slack threads and memory. The fix is a short, mandatory weekly board review (30 minutes, no longer), where everyone moves their cards and flags blockers. Ship it or skip it. There's no middle ground; a half-maintained board is genuinely worse than no board.
 
-One book I recommend here without reservation: *Kanban: Successful Evolutionary Change for Your Technology Business* by David J. Anderson. It's the closest thing to a canonical text on modern kanban practice. It's written for software teams but translates cleanly.
+One book worth reading here: *Kanban: Successful Evolutionary Change for Your Technology Business* by David J. Anderson. It's the closest thing to a canonical text on modern kanban practice. It's written for software teams but translates cleanly.
 
 ## Sources
 

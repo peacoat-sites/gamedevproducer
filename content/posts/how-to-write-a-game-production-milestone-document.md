@@ -58,11 +58,11 @@ Good milestone documents tend to share the same structure across genres and team
 
 ## How to Write Acceptance Criteria That Actually Work
 
-This is the step-by-step part because it's both the hardest skill to develop and the highest-leverage one.
+This is the step-by-step part because it's both the hardest skill to develop and the highest-impact one.
 
 1. **Start with the goal, not the feature.** What does this milestone need to prove? Write that in one sentence before you touch a single criterion.
 
-2. **Use the Given/When/Then format borrowed from software QA.** "Given a new player with no prior exposure to the game, when they load a fresh save, then they should be able to navigate to the first combat encounter without accessing a help menu." This format forces specificity.
+2. **Use the Given/When/Then format borrowed from software QA.** "Given a new player with no prior exposure to the game, when they load a fresh save, then they should be able to find their way to the first combat encounter without accessing a help menu." This format forces specificity.
 
 3. **Assign a measurable threshold wherever possible.** Frame rates. Load times. Player test session lengths. Bug counts by severity. Numbers beat adjectives every time. "Stable performance" is an adjective. "Maintains 60fps on target hardware under normal gameplay conditions with fewer than 3 crashes per 2-hour session" is a threshold.
 
@@ -82,7 +82,7 @@ This is the step-by-step part because it's both the hardest skill to develop and
 | Beta | Content complete, polish incomplete | Full game is playable; focus shifts to stability and balance |
 | Gold / Release Candidate | Ship-ready | All acceptance criteria met; certification requirements satisfied |
 
-I'll be honest: these definitions are contested. "Alpha" especially means radically different things at different studios. The table reflects common industry usage, but your milestone document should always include a one-paragraph definition of what the term means at your studio, for your project, right now.
+These definitions are contested. "Alpha" especially means radically different things at different studios. The table reflects common industry usage, but your milestone document should always include a one-paragraph definition of what the term means at your studio, for your project, right now.
 
 ## Tools That Make This Easier
 

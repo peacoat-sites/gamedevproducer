@@ -58,7 +58,7 @@ Tax stuff: if you're in the U.S. and you're making any money, you're paying quar
 
 The co-founder conversation that goes worst is the one that never happens until it is too late. Two developers start a studio, never talk about equity, never talk about what "equal partners" means operationally, and then one of them is doing 80% of the production work while the other is "busy with other things." By month six there's resentment. By month twelve there's a lawyer.
 
-Here's what I'd actually do: start with a conversation about contribution rather than ownership. Who's bringing what, when, and for how long? Sweat equity is real but it needs to be defined. Vesting schedules on founder equity (typically four years with a one-year cliff) are standard in tech startups for a reason, they apply to games too.
+Here's a sensible approach: start with a conversation about contribution rather than ownership. Who's bringing what, when, and for how long? Sweat equity is real but it needs to be defined. Vesting schedules on founder equity (typically four years with a one-year cliff) are standard in tech startups for a reason, and they apply to games too.
 
 For solo founders, this is simpler, but you still need to decide whether you're bringing on contractors, revenue-share partners, or employees, and what the paperwork looks like for each. Contractors require 1099s in the U.S. Revenue share agreements need to be in writing with clear definitions of what "revenue" actually means (gross? net? after platform fees? after what costs?).
 
@@ -70,7 +70,7 @@ Scope is the single most reliable predictor of whether an indie studio makes it 
 
 Take your honest estimated timeline and double it. Take your honest estimated budget and add 40%. If you can still say yes to the project at those inflated numbers, you have a shot. If the only way the project makes sense is if everything goes perfectly, you're already in trouble.
 
-Platform choice matters early. PC via Steam is still the most accessible entry point for most indie studios. Steam Direct costs $100 per game, the revenue split is 70/30 until you hit $10M in sales, and the audience is large enough that even a modest game can find buyers if it has a clear identity. Mobile is a different business entirely, closer to performance marketing than game development, and I'd steer most first studios away from it unless you have explicit experience there. Console ports are worth thinking about but they're not a day-one decision.
+Platform choice matters early. PC via Steam is still the most accessible entry point for most indie studios. Steam Direct costs $100 per game, the revenue split is 70/30 until you hit $10M in sales, and the audience is large enough that even a modest game can find buyers if it has a clear identity. Mobile is a different business entirely, closer to performance marketing than game development, and most first studios should steer away from it unless they have explicit experience there. Console ports are worth thinking about but they're not a day-one decision.
 
 Pick a genre with a proven audience and a gap you can fill. This isn't selling out. It's product thinking. "Cozy farming sim with base-building" is specific enough to market. "A unique experience that blends many genres" is not a game description, it's a warning sign.
 

@@ -62,7 +62,7 @@ Be honest about which one you are. Plans tend to fail when founders romanticize 
 | Licensing/ports | N/A | Per deal | Supplementary income |
 | Games as a service | High | Per terms | Large teams only |
 
-There are more ways to make money as a game studio than the "ship a game and hope" model most people default to. Here's how I actually think about them:
+There are more ways to make money as a game studio than the "ship a game and hope" model most people default to. Here are the main options:
 
 **Premium sales** are the simplest to understand and the most brutal to execute. You make a game, you charge $15 to $30 for it on Steam or the eShop, and you hope the marketing math works out. The problem is that the long tail of Steam discovery is genuinely worse today than it was five years ago. A debut title from an unknown studio needs a real marketing budget and plan to get traction, and most indie teams don't budget for marketing at all.
 
@@ -70,7 +70,7 @@ There are more ways to make money as a game studio than the "ship a game and hop
 
 **Publisher funding with an advance** is the path a lot of developers want but few understand the terms of. A typical indie publishing deal gives you an advance that you recoup before seeing backend royalties, anywhere from 70/30 to 80/20 splits post-recoup, and varying degrees of creative control depending on who you're dealing with. Publishers like Devolver, Raw Fury, and Humble Games each have distinct deal structures and relationships. Know what you're signing before you sign it.
 
-**Games as a service or live-ops revenue** works, but it's expensive to operate and it's the wrong fit for most small studios. If you don't have the staff to maintain a content cadence, GaaS will eventually become a liability. I'd only recommend it if your game concept genuinely demands it and you have the resources to staff a live team.
+**Games as a service or live-ops revenue** works, but it's expensive to operate and it's the wrong fit for most small studios. If you don't have the staff to maintain a content cadence, GaaS will eventually become a liability. Only choose it if your game concept genuinely demands it and you have the resources to staff a live team.
 
 **Licensing, ports, and platform deals** are underutilized. Console manufacturers sometimes fund exclusivity windows or pay for ports. The numbers are rarely transformative, but a porting deal can keep the lights on.
 
@@ -82,13 +82,13 @@ A useful game studio business plan is short and practical. It should cover who t
 
 ## Building the Actual Financial Plan
 
-Here's where I'll push back on something you've probably read elsewhere: the business plan document is mostly not what matters. A 40-page PDF with projected revenue curves isn't going to save you. What matters is a working financial model in a spreadsheet that you actually update monthly.
+Here's where to push back on something you've probably read elsewhere: the business plan document is mostly not what matters. A 40-page PDF with projected revenue curves isn't going to save you. What matters is a working financial model in a spreadsheet that you actually update monthly.
 
 Start with your burn rate. Add up every expense: salaries or living costs, software licenses (Unity Pro is $2,310 per seat per year from January 2026, Unreal charges a 5% royalty above $1 million in gross revenue, GameMaker's commercial Professional license is a one-time $99.99), tools like Jira or Shortcut for project management, hardware, contractor costs, and a 15% buffer for things you forgot. That number is your monthly burn.
 
 Then work backwards. If your burn is $20,000 a month and you need 18 months to ship, you need $360,000 in funding, savings, or revenue before you start. If you don't have that, your plan has a gap and you need to address the gap, not ignore it.
 
-The tools I actually recommend for this: Google Sheets for your financial model (keep it simple), Notion or Confluence for your studio documentation, and Shortcut or Linear for sprint tracking once you're in production. A lot of early studios over-invest in project management tooling before they've nailed their financial foundation.
+Tools worth considering: Google Sheets for your financial model (keep it simple), Notion or Confluence for your studio documentation, and Shortcut or Linear for sprint tracking once you're in production. A lot of early studios over-invest in project management tooling before they've nailed their financial foundation.
 
 ## The Question Founders Avoid: What's Your Exit Hypothesis?
 
@@ -96,7 +96,7 @@ This sounds like startup-speak, but stay with me. You need a theory for how this
 
 Are you building a studio to ship one passion project and then see what happens? Building toward acquisition? Trying to grow into a mid-size studio with 20+ staff? Each of those has different implications for how you structure ownership, whether you take investment, and how you price your deals.
 
-I'm not saying you need a rigid five-year plan. Those are mostly fiction anyway. What you need is a working hypothesis about the shape of success so that every major decision you make can be tested against something. "Does this choice get us closer to or further from what we're actually trying to build?" is a question you can only answer if you've named what you're trying to build.
+You don't need a rigid five-year plan. Those are mostly fiction anyway. What you need is a working hypothesis about the shape of success so that every major decision you make can be tested against something. "Does this choice get us closer to or further from what we're actually trying to build?" is a question you can only answer if you've named what you're trying to build.
 
 ---
 

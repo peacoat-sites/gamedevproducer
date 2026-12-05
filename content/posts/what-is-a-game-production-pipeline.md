@@ -37,7 +37,7 @@ Broken pipelines are one of the most common reasons projects stall.
 
 A [game production](/game-production-guide/) pipeline is the end-to-end process through which a game gets made, from the first concept sketches to the build that ships on a storefront. It covers people, tools, workflows, and handoffs. Every discipline in game dev, art, design, audio, engineering, QA, has its own internal pipeline, and those pipelines have to connect to each other in ways that don't create constant bottlenecks.
 
-The word "pipeline" originally comes from the art side of game production. Character art pipelines, environment art pipelines, VFX pipelines. Raw input goes in one end, a game-ready asset comes out the other. That metaphor expanded over time to cover the whole production process, and I think it's actually useful because it keeps you thinking about flow rather than just tasks.
+The word "pipeline" originally comes from the art side of game production. Character art pipelines, environment art pipelines, VFX pipelines. Raw input goes in one end, a game-ready asset comes out the other. That metaphor expanded over time to cover the whole production process, and it's useful because it keeps you thinking about flow rather than just tasks.
 
 Here's what surprises most people new to production: the pipeline exists mainly to manage dependencies, not work. The reason you need a pipeline at all is because 40 people (or 4, or 400) can't each independently decide when to do what. Someone's finished character model needs a rig before an animator can touch it. That rig needs approved topology from art before the rigger starts. That topology decision needs a technical artist and an art director to agree. Without a pipeline, that sequence of handoffs becomes a game of broken telephone that costs you three weeks and a lot of goodwill.
 
@@ -79,6 +79,6 @@ For learning, Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.co
 
 For talks, the GDC Vault's production sessions and postmortems show how real pipelines held up, or didn't, under pressure.
 
-The pipeline conversation is the production conversation. Everything else, the tools you pick, the methodology you use, the way you run standups, is in service of getting work to flow. When I'm assessing a team I've never worked with before, the first thing I try to understand isn't their backlog or their roadmap. It's how a piece of work moves from someone's head to something in the build. That answer tells me almost everything I need to know about whether the project is going to make it.
+The pipeline conversation is the production conversation. Everything else, the tools you pick, the methodology you use, the way you run standups, is in service of getting work to flow. When assessing a team you've never worked with before, start by asking not about their backlog or their roadmap, but how a piece of work moves from someone's head to something in the build. That answer tells you almost everything about whether the project is going to make it.
 
 *Photo: [Adonis Arias](https://www.pexels.com/@adonisariass) via Pexels*

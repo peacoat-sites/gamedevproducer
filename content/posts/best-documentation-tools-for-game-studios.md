@@ -28,17 +28,17 @@ faqs:
 
 Most studios don't fail at making games. They fail at remembering how they made them.
 
-I've watched this happen more times than I'd like to admit. A lead designer leaves six months before ship. A new producer joins mid-production and spends three weeks just trying to figure out what decisions were made and why. A QA team finds a bug that was already fixed, undone, fixed again, and undone again because nobody wrote down the reasoning the first time. The documentation problem in game studios isn't about not having the right tool. It's about not taking documentation seriously until it's already too late.
+This pattern is common in game studios. A lead designer leaves six months before ship. A new producer joins mid-production and spends three weeks just trying to figure out what decisions were made and why. A QA team finds a bug that was already fixed, undone, fixed again, and undone again because nobody wrote down the reasoning the first time. The documentation problem in game studios isn't about not having the right tool. It's about not taking documentation seriously until it's already too late.
 
-That said, the right tool actually does matter. I spent the better part of this past year auditing how several studios (ranging from four-person indie teams to mid-size studios with around 80 staff) handle their internal documentation, and what surprised me was how consistently people are using the wrong tool for the wrong job. Confluence where they need something lightweight. Notion where they need something structured. Google Docs for everything and then wondering why nothing is findable.
+That said, the right tool does matter. Teams often use the wrong tool for the wrong job. Confluence where they need something lightweight. Notion where they need something structured. Google Docs for everything and then wondering why nothing is findable. Before picking a tool, list what you need to document and match the tool to that, whether you are a four-person indie team or a studio of 80.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Notion suits small-to-mid indie teams (under 30 people) best; Confluence scales better above 40+ staff with Jira integration.</li><li style="margin:5px 0">The biggest documentation failure in studios isn't missing pages, it's missing *context*: why a decision was made, not just what it was.</li><li style="margin:5px 0">Free tiers of Notion and Confluence both cap at around 10 seats or limited features; budget $8-$15 per seat/month for real team use.</li><li style="margin:5px 0">Git-based documentation (Markdown in repos) works surprisingly well for technical docs but fails for design and narrative work.</li><li style="margin:5px 0">A wiki no one maintains is worse than no wiki, it actively misleads new team members.</li></ul></div>
 
 
-## The actual landscape of options (as of August 2026)
+## The actual range of options (as of August 2026)
 
-Let me give you the honest lay of the land before I get into opinions.
+Here is the honest overview before the opinions.
 
 | Tool | Best For | Free Tier? | Paid plans | Game Studio Adoption |
 |---|---|---|---|---|
@@ -58,11 +58,11 @@ For a long time Confluence felt like the only serious option at mid-size studios
 
 Then small teams started thriving in Notion, producing documentation that was more organized, more current and more actually used than many far larger Confluence instances.
 
-Here's what I think is actually going on. Confluence rewards teams that already have disciplined documentation habits. The structure helps you maintain what you're already doing well. But for a team that's still building those habits, Confluence's rigidity becomes an excuse not to document at all because "setting it up properly" becomes the blocker. Notion's flexibility lowers the barrier to just writing something down.
+Here's the pattern to watch for. Confluence rewards teams that already have disciplined documentation habits. The structure helps you maintain what you're already doing well. But for a team that's still building those habits, Confluence's rigidity can become an excuse not to document at all because "setting it up properly" becomes the blocker. Notion's flexibility lowers the barrier to just writing something down.
 
 The catch with Notion: that same flexibility becomes a mess without someone actively curating the structure. Six months into a project, an unmanaged Notion workspace can look like a junk drawer. If nobody owns the information architecture, it collapses.
 
-Practical worked example: A 12-person indie studio I consulted with switched from Google Docs to Notion in early production on their current project. They built a simple three-level hierarchy: Game Pillars at the top, System Design pages underneath, and individual feature specs at the bottom. Six months later, onboarding a new contractor took about two hours instead of the two days it had taken on their previous project. Same team, different tool, different habits around the tool.
+Practical worked example: say a 12-person indie studio switches from Google Docs to Notion in early production. They build a simple three-level hierarchy: Game Pillars at the top, System Design pages underneath, and individual feature specs at the bottom. Onboarding a new contractor can then take about two hours instead of two days. Same team, different tool, different habits around the tool.
 
 ## What nobody talks about: decision logs
 
@@ -70,7 +70,7 @@ This is the documentation type that studios almost universally skip, and it's th
 
 A design wiki tells you what the game does. A decision log tells you why it does it that way, what alternatives were considered, and what would need to change to revisit that call. Without that context, every future team member who reads your wiki is reading half the story.
 
-I made this mistake myself on a project years back. We had meticulous feature specs. When a new producer joined six months before our gold date, she was constantly making suggestions that had already been considered and rejected eighteen months earlier, not because she was bad at her job but because there was no record of the conversation. We lost weeks to re-litigating closed debates.
+Meticulous feature specs are not enough. Say a new producer joins six months before gold date and keeps suggesting ideas that were considered and rejected eighteen months earlier. She isn't bad at her job; there is simply no record of the conversation. The team loses weeks re-litigating closed debates. To avoid this, log each major decision with its reasoning and the alternatives rejected, and keep that log where new hires will find it.
 
 The fix isn't complicated. You can do this in a simple Notion database or even a Confluence page template. The fields that matter: the decision, the date, who made it, what alternatives were rejected, and what would trigger revisiting it. That last field is the one people skip, and it's arguably the most useful.
 
@@ -80,7 +80,7 @@ Notion's database view actually handles this better than most tools because you 
 
 For anything code-adjacent, README files and Markdown docs living directly in your version-controlled repository have a real advantage that wikis don't: they change when the code changes (assuming your engineers are disciplined about it, which is a big assumption, but a trainable one).
 
-What surprised me when I started paying more attention to this was how many tools have quietly improved their Markdown support. Obsidian, in particular, has become a legitimate option for small studios that want local-first, offline-capable documentation with robust linking between pages. It's not a collaboration tool in the traditional sense, but with the Obsidian Sync add-on or a shared Git repo as the vault, small teams make it work.
+Many tools have quietly improved their Markdown support. Obsidian, in particular, has become a legitimate option for small studios that want local-first, offline-capable documentation with strong linking between pages. It's not a collaboration tool in the traditional sense, but with the Obsidian Sync add-on or a shared Git repo as the vault, small teams can make it work.
 
 This won't scale past maybe 15 people before it gets unwieldy. But for a solo dev or a two-to-three person team, it's genuinely excellent for design notes and system documentation.
 
@@ -88,7 +88,7 @@ For a solo developer or tiny team, Obsidian with a shared GitHub repo as the vau
 
 ## The tools that support documentation without being documentation tools
 
-Two things I actually recommend to every studio regardless of their wiki choice:
+Two things worth doing at every studio regardless of wiki choice:
 
 Loom (or any async video tool) for decisions and walkthroughs. A three-minute screen recording of a designer walking through a new system design is worth ten pages of written spec for onboarding. These aren't a replacement for written docs, but they're a powerful supplement. Loom has a free tier and paid business plans.
 

@@ -70,7 +70,7 @@ There's a hidden inflection here too: you need to figure out what kind of produc
 
 Say yes to work that develops your weak spots. If you've been doing schedules, take on something creative. If you've been supporting design, learn art production. You won't know which specialization fits until you've tried several things.
 
-## Senior Producer: The Leverage Point
+## Senior Producer: The Pressure Point
 
 By year five or six, you're a Senior Producer running a team of Associate or Coordinator level producers. You might own a major project phase, a large feature, or a critical system that affects everyone.
 

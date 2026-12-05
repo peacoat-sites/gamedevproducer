@@ -31,9 +31,9 @@ You planned for 8 weeks of feature work. Your team delivered 4 weeks worth. The 
 
 Most studios treat capacity planning like a math problem. They count seats, assume eight hours of productive work per person per day, and call it done. What they're actually calculating is *availability*, not *capacity*.
 
-Real capacity is what your team can actually deliver, after accounting for meetings, context switching, bug triage, integration work, sick days, and the cognitive load of creative problem-solving. Research on knowledge worker productivity suggests that three to five hours of deep focused work per day is closer to the realistic ceiling for most people. For game developers doing complex, iterative creative-technical work, I'd argue it's even lower some weeks.
+Real capacity is what your team can actually deliver, after accounting for meetings, context switching, bug triage, integration work, sick days, and the cognitive load of creative problem-solving. Research on knowledge worker productivity suggests that three to five hours of deep focused work per day is closer to the realistic ceiling for most people. For game developers doing complex, iterative creative-technical work, it can be even lower some weeks.
 
-What surprised me when I dug into this was how poorly most studios track the gap between planned and actual capacity. They know they missed dates. They don't always know *why* at a granular level. And without that data, every sprint plan is basically informed guessing.
+Most studios track the gap between planned and actual capacity poorly. They know they missed dates. They don't always know *why* at a granular level. And without that data, every sprint plan is basically informed guessing. To fix it, compare planned and actual hours each sprint and note the cause of every gap.
 
 ## The Capacity Planning Model That Actually Works
 
@@ -83,4 +83,4 @@ Map your decision dependencies the same way you map task dependencies. Know who 
 
 ---
 
-Capacity planning isn't glamorous work. It doesn't show up in game design post-mortems or GDC talks about creative vision. But I've watched more projects fail from poor resource planning than from bad design decisions. Get this right and everything else gets more predictable: your sprints, your milestones, your team's morale. And in game development, predictability is a competitive advantage most studios are leaving on the table.
+Capacity planning isn't glamorous work. It doesn't show up in game design post-mortems or GDC talks about creative vision. But more projects fail from poor resource planning than from bad design decisions. Get this right and everything else gets more predictable: your sprints, your milestones, your team's morale. And in game development, predictability is a competitive advantage most studios are leaving on the table.

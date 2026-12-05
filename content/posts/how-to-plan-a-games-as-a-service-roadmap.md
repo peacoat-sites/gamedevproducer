@@ -42,7 +42,7 @@ The survival math on live games is brutal: most live games lose the large majori
 
 Volume is a trap. You can ship a cosmetic bundle every two weeks indefinitely and watch your DAU erode steadily because cosmetics don't give players a reason to care about tomorrow. What retains players is progression state. If a player has something to work toward, something almost finished, something they're curious about, they log in. Your roadmap's job is to manufacture that state continuously and sequentially.
 
-The second killer is overpromising on timeline. I've watched community managers post roadmap graphics that became anchors around a studio's neck six months later. Players screenshot that stuff. When you miss a milestone, you're not just late on a content drop. You've broken a contract with the portion of your audience most invested in your game's future. Those are the players you can least afford to alienate.
+The second killer is overpromising on timeline. Say a community manager posts a roadmap graphic that becomes an anchor around the studio's neck six months later. Players screenshot that stuff. When you miss a milestone, you're not just late on a content drop. You've broken a contract with the portion of your audience most invested in your game's future. Those are the players you can least afford to alienate.
 
 ## The Three-Horizon Model (And How to Actually Use It)
 
@@ -70,7 +70,7 @@ Players move through recognizable phases: acquisition, activation (that first 1-
 | Late-Game Identity | 90+ | Social detachment, no status | Prestige systems, community events, UGC tools, ranked ladders |
 | Re-engagement | Lapsed | Forgot why they cared | Milestone anniversary events, returning-player catch-up mechanics |
 
-When I first built a live roadmap, I organized it by content type (cosmetics, balance patches, story content). Seemed logical. What I actually needed was to organize it by which lifecycle bucket I was serving. Those are not the same thing, and realizing the difference changed how I staffed and sequenced everything.
+A common first move when building a live roadmap is to organize it by content type (cosmetics, balance patches, story content). It seems logical. What you actually need is to organize it by which lifecycle bucket each item serves. Those are not the same thing, and seeing the difference changes how you staff and sequence everything.
 
 Here is what sequencing for retention looks like. Suppose a game's 90-day retention is weak, and its roadmap for months two and three is three cosmetic drops and a balance patch. Moving a progression system, such as faction reputation, into month two, pushing a cosmetic drop back, and tying the system's launch to a narrative event that teases later content gives mid-game players a reason to stay. The content volume doesn't change. The sequencing does.
 
@@ -78,11 +78,11 @@ Here is what sequencing for retention looks like. Suppose a game's 90-day retent
 
 These are two different documents. Conflating them is a common mistake that creates either broken promises (you published your internal version) or useless communication (you published something so vague it tells players nothing).
 
-Your internal roadmap should have: feature names, owners, confidence levels (I use a simple High/Medium/Low/Spike), estimated dev weeks, dependencies, and the player metric each feature is intended to move. That last column is the one most teams skip. If you can't write down what metric a feature is supposed to affect, it's either unmeasurable or you haven't thought hard enough about why you're building it.
+Your internal roadmap should have: feature names, owners, confidence levels (a simple High/Medium/Low/Spike works), estimated dev weeks, dependencies, and the player metric each feature is intended to move. That last column is the one most teams skip. If you can't write down what metric a feature is supposed to affect, it's either unmeasurable or you haven't thought hard enough about why you're building it.
 
 Your public roadmap should have: themes and player promises, not feature names. "Season 3: The Shattered Coast (Q4 2026) -- New map region, faction questline, gear tier expansion" is better than a detailed feature checklist. Themes give you room to adjust scope without breaking promises. Feature lists make every cut a public failure.
 
-The practical cadence that works, based on what I've seen ship successfully: update your internal roadmap monthly in a producer sync, update your public roadmap quarterly with the next season reveal, and post a "here's what's live this week and why we built it" note every major update. That last one is underrated. Players who understand your intent are more forgiving of imperfect execution.
+A practical cadence: update your internal roadmap monthly in a producer sync, update your public roadmap quarterly with the next season reveal, and post a "here's what's live this week and why we built it" note every major update. That last one is underrated. Players who understand your intent are more forgiving of imperfect execution.
 
 ## Monetization Sequencing on the Roadmap
 
@@ -96,9 +96,9 @@ The reverse mistake is just as common: a store promotion that runs two weeks bef
 
 ## Tools Worth Actually Using
 
-For internal roadmap tracking, Jira is still the industry default and I'd use it even if I find it annoying, because everyone knows it and integration support is unmatched. Its paid plans are per user, which is not expensive for a team of twenty. If you want something lighter, Notion with a custom database template can handle H1-H2 planning well for teams under fifteen, and it's considerably cheaper.
+For internal roadmap tracking, Jira is still the industry default, even if it can feel annoying, because everyone knows it and integration support is unmatched. Its paid plans are per user, which is not expensive for a team of twenty. If you want something lighter, Notion with a custom database template can handle H1-H2 planning well for teams under fifteen, and it's considerably cheaper.
 
-For the player lifecycle and metrics side, GameAnalytics is free at the base tier and gives you the cohort retention curves you need to validate your roadmap assumptions. Amplitude goes further on funnel analysis and behavioral segmentation, which matters for a game with complex progression systems. I'd start with GameAnalytics and move to Amplitude when you have the data volume to justify it.
+For the player lifecycle and metrics side, GameAnalytics is free at the base tier and gives you the cohort retention curves you need to validate your roadmap assumptions. Amplitude goes further on funnel analysis and behavioral segmentation, which matters for a game with complex progression systems. Start with GameAnalytics and move to Amplitude when you have the data volume to justify it.
 
 For stakeholder-facing roadmap communication, ProductPlan produces clean visual roadmaps that look good in pitch decks and executive reviews. It's not a project management tool. It's a communication tool. That distinction matters.
 

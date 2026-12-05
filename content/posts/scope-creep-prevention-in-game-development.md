@@ -33,7 +33,7 @@ Many producers treat scope creep like weather: annoying, inevitable, something y
 
 ## Why Scope Creep Happens Even to Experienced Teams
 
-The research on whether better planning actually prevents scope creep is messy. But one thing shows up consistently across every post-mortem I've read: creep rarely comes from recklessness. It comes from optimism and ambiguity.
+The research on whether better planning actually prevents scope creep is messy. But one pattern shows up consistently in published post-mortems: creep rarely comes from recklessness. It comes from optimism and ambiguity.
 
 Teams add features because they genuinely believe in them. Designers spot a gap in player experience. Engineers find a more elegant solution that requires rearchitecting something adjacent. Stakeholders play a build and want more. Every individual decision looks reasonable in isolation. The problem is nobody's keeping a running total of the weight.
 
@@ -58,7 +58,7 @@ That last point isn't bureaucracy for its own sake. Getting signatures creates p
 
 The worst outcome of scope management is a team that stops bringing ideas. Good ideas show up late in development all the time, and occasionally one is worth incorporating. The goal isn't to freeze the game at concept. It's to make change a conscious decision rather than a reflexive one.
 
-Here's the process I've seen work well for teams of 5 to 30 people:
+Here's a process that works well for teams of 5 to 30 people:
 
 **Step 1: Write it down.** Any proposed change gets a one-paragraph write-up. What is the feature, why is it needed, which systems does it touch?
 
@@ -88,13 +88,13 @@ When a team consistently completes 60% of what they planned, something's wrong. 
 
 [Jira](https://www.atlassian.com/software/jira) handles this well on larger projects, and [HacknPlan](https://hacknplan.com/) on smaller ones. HacknPlan is worth knowing about if you haven't tried it; it's built specifically for game development workflows and makes milestone tracking considerably more intuitive than adapting a generic project management tool.
 
-If you want to go deeper on production fundamentals, Heather Maxwell Chandler's "[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)" is one of the most practical references I've found. For project management methodology with game context, the Game Developer Conference Vault has sessions on agile and scope management from teams that actually shipped.
+If you want to go deeper on production fundamentals, Heather Maxwell Chandler's "[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)" is one of the most practical references available. For project management methodology with game context, the Game Developer Conference Vault has sessions on agile and scope management from teams that actually shipped.
 
 ## The Honest Conversation You Need to Have With Your Director
 
 Here's the real version of a scope problem: sometimes the creep isn't coming from the team. It's coming from above. A creative director who keeps adding features. A publisher who expands requirements after a milestone. A CEO who played a competitor's game and wants that feature in too.
 
-This is harder to manage, and I won't pretend there's a clean process fix for a power dynamic issue. But there are approaches that help.
+This is harder to manage, and there's no clean process fix for a power dynamic issue. But there are approaches that help.
 
 Show the cost in time, not in argument. "Yes, we can add that. Here's what it costs" followed by a concrete schedule impact is more effective than "that's out of scope." You're not refusing, you're informing. The decision is theirs. Most reasonable decision-makers, when shown that adding Feature X pushes the ship date by six weeks, will reconsider.
 

@@ -75,7 +75,7 @@ The terms that matter most:
 - **IP ownership.** Do you keep the IP, and are sequels, ports and adaptations covered?
 - **Revenue split and recoupment.** What does the publisher recoup before royalties start, is it capped, and is it calculated on net receipts after platform fees? Watch for cross-collateralization, where costs from one game are recouped from another.
 - **Term, territory and platforms.** How long the deal lasts, where it applies and on which platforms.
-- **Milestones and acceptance.** How payments are tied to milestones, and who decides that a milestone is accepted. Vague acceptance criteria give the other side unlimited leverage; see [how to plan milestones for a publisher deal](/posts/how-to-plan-milestones-for-a-publisher-deal/).
+- **Milestones and acceptance.** How payments are tied to milestones, and who decides that a milestone is accepted. Vague acceptance criteria give the other side unlimited power over your payments; see [how to plan milestones for a publisher deal](/posts/how-to-plan-milestones-for-a-publisher-deal/).
 - **Marketing commitments.** What the publisher actually commits to, in writing.
 - **Audit rights.** Your right to check the numbers your royalties are based on.
 - **Termination and reversion.** What happens if the publisher stops supporting the game, and whether rights revert to you.

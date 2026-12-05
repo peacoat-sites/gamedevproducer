@@ -69,7 +69,7 @@ The other thing three-point estimation does is surface the worst case explicitly
 
 If a task estimate is longer than three days, break it down. This isn't a style preference, it's a structural reliability issue. Tasks over three days have a statistically higher miss rate because longer tasks hide complexity. You think you understand what "implement inventory system" means until day four when you realize persistence, UI, controller input, and save state are all separate problems.
 
-The research backing this comes from Steve McConnell's "Software Estimation: Demystifying the Black Art" (Microsoft Press, 2006), which remains the best quantitative treatment of estimation I've read despite being 20 years old. Among its most practical lessons: break large tasks into smaller ones, because big estimates hide the most error.
+The research backing this comes from Steve McConnell's "Software Estimation: Demystifying the Black Art" (Microsoft Press, 2006), which remains one of the best quantitative treatments of estimation despite being 20 years old. Among its most practical lessons: break large tasks into smaller ones, because big estimates hide the most error.
 
 Expect pushback from developers when you ask them to break down tasks. "I don't know how to break it down yet, that's why I need to investigate." Fine. Create an investigation task, cap it at two days, and re-estimate after. This is called a spike in Scrum, and it's one of the few Scrum conventions that actually translates well to game dev.
 

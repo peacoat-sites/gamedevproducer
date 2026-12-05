@@ -34,7 +34,7 @@ Here's what actually gets tested when studios interview for producer roles, what
 
 A producer interview isn't really about your answers. It's about watching how you think under mild pressure. Studios are trying to figure out three things: Can you hold a schedule that means something? Can you manage humans who are smarter than you in their specific discipline? And will you tell leadership the truth when the truth is bad?
 
-That last one is underrated. I've interviewed candidates who gave technically competent answers about sprint planning and backlog grooming, then completely froze when I asked them to walk me through a time they had to tell a director that a feature wasn't going to ship. The freeze tells me everything.
+That last one is underrated. A candidate can give technically competent answers about sprint planning and backlog grooming, then freeze when asked to walk through a time they had to tell a director that a feature wasn't going to ship. If you interview producers, ask this question. The freeze tells you a lot.
 
 So before you prep for a producer interview, accept that the preparation has two layers. The surface layer is knowing the language (Agile, Scrum, JIRA, Hansoft, milestone tracking). The deeper layer is having real stories from your career that demonstrate judgment, not just process knowledge.
 
@@ -50,7 +50,7 @@ A strong answer sounds like a real lesson. For example: you trusted a lead's "tw
 
 The wrong answer is blaming the team. The also-wrong answer is blaming yourself for everything, which signals either dishonesty or that you were actually the problem. The right answer is a clear-eyed postmortem: here's what we underestimated, here's how I responded when I saw the signal, here's what I'd do differently.
 
-Worked example: A senior producer candidate I interviewed in early 2025 described an alpha milestone that slipped three weeks. She'd caught the drift four weeks before the deadline, escalated to the studio head, and proposed a scope cut rather than a crunch push. The cut shipped. The team didn't burn out. That answer got her the job offer over a candidate with a longer resume.
+Worked example: Say a senior producer candidate describes an alpha milestone that slipped three weeks. She caught the drift four weeks before the deadline, escalated to the studio head, and proposed a scope cut rather than a crunch push. The cut shipped. The team didn't burn out. That answer should beat a candidate with a longer resume, because it shows early detection, honest escalation, and a real tradeoff.
 
 **"How do you handle a creative disagreement between a director and a lead?"**
 

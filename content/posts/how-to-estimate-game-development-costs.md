@@ -121,7 +121,7 @@ Use ranges, not single numbers. "This will cost $400K" is a commitment. "Our cur
 
 Tie your estimate to a milestone structure. A 24-month estimate is much more credible when you can show a pre-production milestone at month 3, a vertical slice at month 8, alpha at month 16, and beta at month 21. Milestones with defined exit criteria let everyone catch scope drift early, not at launch.
 
-Revisit and reforecast regularly. In my experience, studios that reforecast every sprint or every month catch cost overruns when they're still fixable. Studios that treat the original estimate as sacred discover the problem when there's no money left to fix anything.
+Revisit and reforecast regularly. Studios that reforecast every sprint or every month catch cost overruns while they're still fixable. Studios that treat the original estimate as sacred discover the problem when there's no money left to fix anything.
 
 ---
 

@@ -59,7 +59,7 @@ The [game development schedule planner](/game-development-schedule-planner/) doe
 
 ## Building the Detailed Schedule: A Step-by-Step Approach
 
-Here's the process I actually use, refined over a lot of painful projects:
+Here's a process that holds up across projects:
 
 **Step 1: Break work into features, not tasks.**
 Start at the feature level: "Enemy AI patrol behavior," "main menu and settings flow," "procedural dungeon generation." Don't go to individual tasks yet. This is your feature list, and it should map directly to what makes your game the game.
@@ -97,7 +97,7 @@ Let's talk tools, because producers always want to know what to use.
 
 My honest take: for teams under 8 people, a well-maintained spreadsheet combined with Trello or Notion gets you 80% of the way there. For teams above 15, you need something like Jira or Hansoft because the coordination cost of informal systems starts eating everyone's time.
 
-If you want to go deeper on production methodology, the book I recommend most often is *Game Production Toolbox* by Heather Maxwell Chandler. It's dense and practical, not theoretical. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* is also worth reading if you want to understand how to actually adapt Scrum and Kanban to game teams, which is different from adapting it to software teams in ways that matter.
+If you want to go deeper on production methodology, a book worth starting with is *Game Production Toolbox* by Heather Maxwell Chandler. It's dense and practical, not theoretical. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* is also worth reading if you want to understand how to actually adapt Scrum and Kanban to game teams, which is different from adapting it to software teams in ways that matter.
 
 For talks, the GDC Vault has production-focused sessions and postmortems worth searching, many of them candid about how schedules went wrong.
 
@@ -105,19 +105,19 @@ For talks, the GDC Vault has production-focused sessions and postmortems worth s
 
 Building the schedule is the easy part. Maintaining it is where most producers burn out or give up and let the schedule become a fiction everyone ignores.
 
-The thing that made the biggest difference for me was weekly actuals tracking. Every week, every feature lead tells me what was completed, what's in progress, and what's blocked. Not what percentage done something is, percentage complete is a lie people tell themselves. I want to know: is this feature shippable right now? If yes, it's done. If no, it's not done. Binary.
+Weekly actuals tracking makes the biggest difference. Every week, each feature lead reports what was completed, what's in progress, and what's blocked. Don't ask what percentage done something is, because percentage complete is a lie people tell themselves. Ask one question: is this feature shippable right now? If yes, it's done. If no, it's not done. Binary.
 
-When actuals diverge from plan by more than 10-15% two weeks running, you don't wait. You have three choices: cut scope, add time, or add resources (which often adds time, as Brooks' Law famously points out). There is no fourth option where you "make up the time." In 14 years, I've never seen a game team make up significant time. They almost always make it up with crunch, which costs you quality, team health, and future velocity.
+When actuals diverge from plan by more than 10-15% two weeks running, don't wait. You have three choices: cut scope, add time, or add resources (which often adds time, as Brooks' Law famously points out). There is no fourth option where you "make up the time." Game teams rarely make up significant time. They almost always make it up with crunch, which costs you quality, team health, and future velocity.
 
 The evidence on crunch points the same way. Evan Robinson's widely cited 2005 IGDA paper, "Why Crunch Mode Doesn't Work: Six Lessons," pulls together decades of research showing that extended overtime buys a short burst of output, then productivity and quality fall, often wiping out the gain within weeks. The human cost is real. Sustainable pace isn't a soft concept. It's a schedule integrity concept.
 
-Reschedule early and visibly. The studios I've seen handle this best have a culture where re-estimating is normal and expected, not a sign of failure. The studios with the worst crunch cultures are the ones where acknowledging schedule risk feels career-threatening.
+Reschedule early and visibly. The studios that handle this best have a culture where re-estimating is normal and expected, not a sign of failure. The studios with the worst crunch cultures tend to be the ones where acknowledging schedule risk feels career-threatening.
 
 ## Pre-Production Is Where the Schedule Is Actually Won or Lost
 
 Here's the thing most new producers don't realize: the time you invest in pre-production directly determines how accurate your production schedule can be. You can't schedule what you don't understand. If your core loop isn't locked, if you haven't prototyped your riskiest systems, if your art style isn't defined enough to estimate asset counts, you're not scheduling production, you're scheduling hope.
 
-A good vertical slice solves this. Not a vertical slice as a demo for investors (though it can serve that purpose), but a vertical slice as a production reality check. One level, fully representative of all your art, design, and tech systems. Time how long it actually took. Use that data to extrapolate your full production schedule. This is the most accurate scheduling method I know for games, because it's based on real measured velocity rather than theoretical estimates.
+A good vertical slice solves this. Not a vertical slice as a demo for investors (though it can serve that purpose), but a vertical slice as a production reality check. One level, fully representative of all your art, design, and tech systems. Time how long it actually took. Use that data to extrapolate your full production schedule. This is one of the most accurate scheduling methods for games, because it's based on real measured velocity rather than theoretical estimates.
 
 It is common for a vertical slice to show that the original production estimate was off not by 10 or 20 percent but by much more. Better to know that at month 3 than month 12.
 

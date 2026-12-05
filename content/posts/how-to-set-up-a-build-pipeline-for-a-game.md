@@ -66,7 +66,7 @@ Jenkins is powerful and free, but you're on your own for maintenance. If you alr
 
 ## The Actual Setup: Step by Step
 
-Here's a concrete walkthrough for a Unity project on GitHub Actions with GameCI, which is what I'd recommend for most readers here.
+Here's a concrete walkthrough for a Unity project on GitHub Actions with GameCI, which is a good fit for most readers here.
 
 **Step 1: Activate your Unity license for CI.** GameCI requires a valid Unity license. Run `docker run -it unityci/unity unity -batchmode -quit -createManualActivationFile` to generate a `.alf` file, activate it at license.unity3d.com, and store the resulting `.ulf` as a GitHub Actions secret. This is the step everyone forgets to document, and it bites you when the license expires mid-project.
 
@@ -88,7 +88,7 @@ Here's a concrete walkthrough for a Unity project on GitHub Actions with GameCI,
 
 A common early mistake is producing builds without versioning them systematically. QA files a bug, someone asks "which build?", the answer is "the one from Tuesday," and that answers exactly nothing.
 
-Version your builds from the first pipeline run. A pattern I'd recommend is `MAJOR.MINOR.PATCH.BUILD` where BUILD is an auto-incrementing integer tied to your CI run number. Tie MAJOR.MINOR.PATCH to git tags. Your YAML can read the current git tag and inject it into the game's version string at build time, which means every build in the game's own UI shows the version. QA can screenshot a bug and the version is right there.
+Version your builds from the first pipeline run. A good pattern is `MAJOR.MINOR.PATCH.BUILD` where BUILD is an auto-incrementing integer tied to your CI run number. Tie MAJOR.MINOR.PATCH to git tags. Your YAML can read the current git tag and inject it into the game's version string at build time, which means every build in the game's own UI shows the version. QA can screenshot a bug and the version is right there.
 
 **Illustration:** a six-person PC team where the lead programmer builds by hand, spending most of an hour on each build including packaging and uploading. With GitHub Actions, GameCI and artifact storage, every push to `develop` produces a versioned build with nobody touching it, and a chat notification carries the download link. A couple of days of setup pays for itself within weeks, because the team's most expensive engineer gets hours back every week.
 

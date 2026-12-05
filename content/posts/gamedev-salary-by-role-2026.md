@@ -30,7 +30,7 @@ faqs:
     a: "Programmers sit at the top of most bands, especially gameplay and engine programmers, because deep engine knowledge is rare. Management and operations roles, which include producers, also rank high in survey averages. Visual arts tends to pay less at the same seniority."
 ---
 
-Game dev compensation is catching up with adjacent tech fields, but unevenly. A senior gameplay programmer can pull in $180k+ while a senior environment artist tops out at $145k, even though both bring critical skill. The gap isn't about unfairness, it's about supply and desperation. Understanding where you sit in this landscape matters before you negotiate. For producers specifically, here is [what the role pays across studio tiers](/posts/game-producer-salary-ranges-by-studio-size-and-role/).
+Game dev compensation is catching up with adjacent tech fields, but unevenly. A senior gameplay programmer can pull in $180k+ while a senior environment artist tops out at $145k, even though both bring key skills. The gap isn't about unfairness, it's about supply and desperation. Understanding where you sit in this market matters before you negotiate. For producers specifically, here is [what the role pays across studio tiers](/posts/game-producer-salary-ranges-by-studio-size-and-role/).
 
 {{< gamedev-salaries >}}
 
@@ -46,11 +46,11 @@ Seniority bands matter more than years. A junior is typically 0-2 years in role.
 
 Gameplay and engine programmers sit at the top of nearly every band. A senior gameplay programmer at $180k is not an outlier; it's the market. Why? Engine knowledge is rare. Most programmers never really learn one engine deeply; they cycle through jobs. If you can architect multiplayer systems, optimize rendering, or debug a shipping engine, studios will compete for you.
 
-The "High" market demand tag next to programmers isn't casual. Studios are actively struggling to hire senior engineers. If you're mid-level and capable, you have leverage right now. I'd recommend mid-career programmers test the market every 18-24 months. The window to jump a band closes if you stay put.
+The "High" market demand tag next to programmers isn't casual. Studios are actively struggling to hire senior engineers. If you're mid-level and capable, you have bargaining power right now. Mid-career programmers should test the market every 18-24 months. The window to jump a band closes if you stay put.
 
 ## Technical Artists Are Underrated
 
-I want to call out technical artists specifically because they're chronically undervalued relative to their impact. The salary bands look reasonable on paper, but recruiting tech artists is harder than recruiting gameplay programmers at equivalent seniority, yet they're often paid identically or less. This is partly because the role is still not widely understood. Many studios still don't have a dedicated tech art function.
+Technical artists deserve a specific mention because they're chronically undervalued relative to their impact. The salary bands look reasonable on paper, but recruiting tech artists is harder than recruiting gameplay programmers at equivalent seniority, yet they're often paid identically or less. This is partly because the role is still not widely understood. Many studios still don't have a dedicated tech art function.
 
 If you're a technical artist, your market demand is "High" for a reason. You bridge art and engineering, which is rare. You also have fewer candidates applying because fewer people identify as tech artists early. That's your advantage. When negotiating, reference the fact that you're solving problems both art and programming struggle with alone. The ceiling here should drift upward in the next 2-3 years as studios mature.
 

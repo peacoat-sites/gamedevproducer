@@ -44,7 +44,7 @@ There are four dependency types you'll encounter regularly:
 - **Finish-to-Finish (FF):** Task B can't finish until Task A finishes. QA sign-off on a feature can't close until the fix it was waiting on is marked done.
 - **Start-to-Finish (SF):** Rare in game dev. Almost never the right model. Ignore it unless you have a very specific scheduling reason.
 
-Most production disasters I've seen documented post-mortem involve undeclared Finish-to-Start dependencies. Someone assumed another team was further along than they were. That assumption isn't a people problem, it's a documentation problem.
+Many production disasters traced in post-mortems involve undeclared Finish-to-Start dependencies. Someone assumed another team was further along than they were. That assumption isn't a people problem, it's a documentation problem.
 
 ## Why teams skip it (and why that reasoning fails)
 

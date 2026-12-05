@@ -30,7 +30,7 @@ Plenty of game projects that struggle in production are not short of design idea
 
 It happens at studios with real budgets. A team of twelve people burning through runway, everyone looking busy, and the backlog is basically a graveyard of Slack messages, a Google Sheet that was last updated three sprints ago, and a Confluence page that three different people have "ownership" of and nobody actually opens. The work isn't missing. The organization is.
 
-Here's what I want to give you: a practical, specific way to build and maintain a task backlog that actually supports decision-making, not just documentation. Not the textbook Scrum version, which maps poorly onto most game dev realities, but a system that scales from a team of four to a team of forty.
+Here's what this section offers: a practical, specific way to build and maintain a task backlog that actually supports decision-making, not just documentation. Not the textbook Scrum version, which maps poorly onto most game dev realities, but a system that scales from a team of four to a team of forty.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">A large ungroomed backlog slows planning; cap the Ready Backlog at about three sprints of work.</li><li style="margin:5px 0">Separate "discovery" tasks from "production" tasks in your backlog structure, they need different acceptance criteria.</li><li style="margin:5px 0">Tag every task with a discipline (Art, Code, Design, Audio) and a milestone before it enters the active backlog.</li><li style="margin:5px 0">Spend no more than 10% of your sprint time on backlog grooming; over-grooming kills momentum.</li><li style="margin:5px 0">Tools like Jira ($8.15/user/month) and Hacknplan ($0 to $9.99/month) solve different problems, pick based on team size, not hype.</li></ul></div>
@@ -46,13 +46,13 @@ Moving from effort-described tickets to outcome-described tickets tends to short
 
 ## Structure: The four layers you actually need
 
-Here's how I structure any studio backlog, regardless of whether you're using Jira, Hacknplan, or a well-organized Notion database.
+Here's a simple way to structure any studio backlog, whether you're using Jira, Hacknplan, or a well-organized Notion database.
 
 **Layer 1: The Parking Lot.** Every idea, every "what if," every bug report that isn't yet reproducible. This is intentionally messy. Nothing leaves here without being groomed into a real ticket.
 
 **Layer 2: The Ready Backlog.** Items that have been groomed. They have: a discipline tag, a milestone target, an estimate (even rough), and a "done means" statement. This is your decision queue. Sprint planning pulls exclusively from here.
 
-**Layer 3: Active Sprint.** Whatever is committed to the current sprint. This should be visible to the entire team in one glance. The rule I use: if it's not on the active sprint board, it's not a blocker and it's not this week.
+**Layer 3: Active Sprint.** Whatever is committed to the current sprint. This should be visible to the entire team in one glance. A good rule: if it's not on the active sprint board, it's not a blocker and it's not this week.
 
 **Layer 4: Archive.** Completed, cancelled, or deferred-to-post-launch items. Do not delete them. You'll reference cancelled decisions more than you expect, especially during post-mortems.
 
@@ -66,7 +66,7 @@ The discipline and milestone tags deserve a beat here. Discipline (Art, Code, De
 
 A huge ungroomed backlog is more than clutter. It slows planning, hides the work that matters, and becomes a psychological weight on the team.
 
-The number I use as a ceiling: no more than 3x your sprint capacity in the Ready Backlog at any given time. If your team can do 80 story points per sprint, your Ready Backlog shouldn't have more than 240 points sitting in it. Everything else goes to the Parking Lot or gets cut.
+A useful ceiling: no more than 3x your sprint capacity in the Ready Backlog at any given time. If your team can do 80 story points per sprint, your Ready Backlog shouldn't have more than 240 points sitting in it. Everything else goes to the Parking Lot or gets cut.
 
 Here is a comparison of the most-used backlog tools for game studios:
 

@@ -43,7 +43,7 @@ This is where tech PM muscle memory will genuinely mislead you.
 
 In software, dependencies are mostly technical. Service A needs to ship before Service B can consume it. Clean. Logical. Predictable within reason. In games, dependencies are creative AND technical, and the creative ones are the harder ones to manage. A level can't be fully lit until the art direction is locked. Art direction won't lock until the creative director sees it running in-engine. The creative director is also the studio head and has three publisher calls this week. That level is now a blocker for your audio team who needed to do a mix pass before the build goes to QA on Friday.
 
-I've seen tech PMs handle this by doing what worked before: escalating up, demanding a decision, locking the dependency chain. Sometimes that's exactly right. But in games, creative decisions that get forced often get revisited later anyway, which means you've just moved the rework further down the schedule where it costs more. Part of the adjustment is learning when to push for a decision and when to deliberately build schedule buffer around creative unknowns. That's not weakness. That's reading the project correctly.
+A tech PM often handles this by doing what worked before: escalating up, demanding a decision, locking the dependency chain. Sometimes that's exactly right. But in games, creative decisions that get forced often get revisited later anyway, which means you've just moved the rework further down the schedule where it costs more. Part of the adjustment is learning when to push for a decision and when to deliberately build schedule buffer around creative unknowns. That's not weakness. That's reading the project correctly.
 
 ## Scope Creep Has a Different Shape
 

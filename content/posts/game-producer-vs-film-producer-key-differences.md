@@ -115,7 +115,7 @@ If you're making the transition from film to game production (or just trying to 
 - **Notion** or **Linear** are popular at smaller indie teams where flexibility matters more than enterprise features.
 
 **Books:**
-- "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell gives game producers crucial context on what designers are actually trying to accomplish.
+- "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell gives game producers key context on what designers are actually trying to accomplish.
 - "Producing Games" by D.S. Cohen and Zack Manrique is one of the few books that directly addresses the producer role with practical detail.
 - "[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)" by Clinton Keith is essential if you're working in any Scrum or Kanban environment.
 

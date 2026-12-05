@@ -29,13 +29,13 @@ author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 lastmod: 2026-11-26
 ---
-A game development retrospective is a time-boxed meeting where the team reviews how it worked during a sprint, milestone, or project, picks a few specific problems, and commits to owned action items. To run one well, build psychological safety first, keep it to 60 to 90 minutes, use a format like 4Ls, and track every action item in your project management tool. Too many retros end up as group therapy sessions where the team vents, someone fills a board with [sticky notes](https://www.amazon.com/s?k=sticky+notes+pack&tag=contentportfo-20), and nothing actually changes. The problem usually isn't the format. It's that producers treat retros as a ceremony to complete rather than a tool to use. A good retro can be the single highest-leverage hour of your sprint, and a bad one actively damages trust. Here's how to run one that does real work.
+A game development retrospective is a time-boxed meeting where the team reviews how it worked during a sprint, milestone, or project, picks a few specific problems, and commits to owned action items. To run one well, build psychological safety first, keep it to 60 to 90 minutes, use a format like 4Ls, and track every action item in your project management tool. Too many retros end up as group therapy sessions where the team vents, someone fills a board with [sticky notes](https://www.amazon.com/s?k=sticky+notes+pack&tag=contentportfo-20), and nothing actually changes. The problem usually isn't the format. It's that producers treat retros as a ceremony to complete rather than a tool to use. A good retro can be the single most valuable hour of your sprint, and a bad one actively damages trust. Here's how to run one that does real work.
 
 ## Why Most Game Dev Retros Fail Before They Start
 
 The research on retrospective effectiveness is genuinely mixed. Some [agile literature](/posts/agile-game-development-what-actually-works-in-practice/) swears by them, while post-mortems from shipped games often reveal that teams held regular retros and still walked into the same walls.
 
-What I've found is that the failure almost always comes down to psychological safety, not format. If your team believes that naming a problem will embarrass someone senior, they'll say nothing meaningful. If the lead designer is in the room and everyone knows she hates feedback on the pipeline, the retro becomes theater.
+When retros fail, the cause is almost always psychological safety, not format. If your team believes that naming a problem will embarrass someone senior, they'll say nothing meaningful. Say the lead designer is in the room and everyone knows she hates feedback on the pipeline. The retro becomes theater.
 
 The GDC post-mortem tradition actually exposed this pattern decades ago. Studios would publish "what went wrong" lists that were suspiciously vague, full of phrases like "communication issues" and "[scope creep](/posts/scope-creep-prevention-in-game-development/)" without naming the decisions that caused them. The same happens inside teams that don't feel safe being honest.
 
@@ -71,7 +71,7 @@ Here are common formats and when they work:
 | Timeline Retro | End of milestone or full project | Time-intensive; great for root cause analysis |
 | Sailboat / Speedboat | Quarterly or quarterly goals retro | Works beautifully for strategic reflection |
 
-For most sprint-level game dev retros, I default to **4Ls**. It forces more nuance than Start/Stop/Continue and the "Learned" column is especially valuable for game teams dealing with constant technical unknowns.
+For most sprint-level game dev retros, **4Ls** is a good default. It forces more nuance than Start/Stop/Continue and the "Learned" column is especially valuable for game teams dealing with constant technical unknowns.
 
 ## Running the Session Step by Step
 
@@ -111,7 +111,7 @@ Morale tends to improve quickly when you do this consistently, not because the p
 - **Parabol**: open source, integrates with Jira and GitHub, has good async support
 - **FunRetro**: lightweight, gets out of your way
 
-**Books I actually recommend:**
+**Books worth reading:**
 - *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith is the definitive text for applying agile to game dev specifically
 - *The Retrospective Handbook* by Patrick Kua is short, practical, and worth reading in a single afternoon
 - *The Game Production Handbook* by Heather Maxwell Chandler is dense but comprehensive

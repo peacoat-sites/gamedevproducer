@@ -32,7 +32,7 @@ A technical producer manages the engineering side of production: the build pipel
 
 The split between these two roles is genuinely one of the most misunderstood things in game development, and the confusion doesn't just live in job postings. It lives in studios that don't know which one they need, in candidates who apply for the wrong role, and in teams where both titles exist but nobody's clear on who owns what. If you're trying to figure out which path you're on, or whether you should hire one or the other, you're in the right place.
 
-Here's what I tell people when they ask: the difference isn't really about technical skill level. It's about where you sit relative to the work and who you're primarily accountable to. Let me show you what [that actually](/posts/game-studio-post-mortem-process-that-actually-works/) looks like in practice.
+The difference isn't really about technical skill level. It's about where you sit relative to the work and who you're primarily accountable to. Let's look at [that actually](/posts/game-studio-post-mortem-process-that-actually-works/) in practice.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Technical producers own the pipeline and tools infrastructure; game producers own the schedule and cross-discipline coordination.</li><li style="margin:5px 0">A technical producer answers mainly to engineering leads; a game producer answers mainly to the creative director and studio head.</li><li style="margin:5px 0">Neither role is inherently more senior, at many studios, both cap at the same director level.</li><li style="margin:5px 0">Small teams (under 15 people) rarely need both; studios above 40 people almost always do.</li><li style="margin:5px 0">Switching between the two roles mid-career is common but requires deliberate repositioning, not just a title change.</li></ul></div>
@@ -74,7 +74,7 @@ My honest advice: if your studio has both roles and you haven't written down whe
 
 ## Side by Side
 
-Because I know you're going to want this comparison in one place:
+Because you'll probably want this comparison in one place:
 
 | Dimension | Game Producer | Technical Producer |
 |---|---|---|

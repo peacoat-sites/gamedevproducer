@@ -50,7 +50,7 @@ Perforce has exclusive checkout. Artist A locks character_hero_v001.fbx. Artist 
 
 ## Where Git Actually Wins
 
-I want to be fair here because the "AAA uses Perforce therefore Perforce is better" logic is sloppy.
+It's worth being fair here, because the "AAA uses Perforce therefore Perforce is better" logic is sloppy.
 
 Git is genuinely better for branching workflows. Branching in Perforce exists, but historically it's been heavier and slower to work with compared to Git's lightweight branching model. If your team is doing a lot of feature branches, hotfixes across branches, or code-heavy work (systems programmers, engine teams), Git's branching and merging is noticeably more fluid.
 

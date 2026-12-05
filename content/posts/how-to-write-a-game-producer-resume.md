@@ -56,7 +56,7 @@ A clean, specific shipped-titles section can move a candidate up a shortlist on 
 
 Every bullet in your work history should answer one question: "What changed because you were there?"
 
-"Managed sprint planning for a team of 22 across three disciplines" doesn't answer that. "Reduced average sprint carryover from 34% to 11% over six months by restructuring estimation sessions with engineering leads" does. The second one tells me you understand what was broken, you had a theory about how to fix it, and you executed. That's a producer.
+"Managed sprint planning for a team of 22 across three disciplines" doesn't answer that. "Reduced average sprint carryover from 34% to 11% over six months by restructuring estimation sessions with engineering leads" does. The second one tells a hiring manager you understand what was broken, you had a theory about how to fix it, and you executed. That's a producer.
 
 A rough formula that works: [action verb] + [specific scope or tool] + [measurable outcome]. Not every bullet will have a clean number. That's fine. But if none of them do, that's a problem.
 
@@ -80,7 +80,7 @@ That context changes everything about formatting choices.
 
 One column layouts beat two-column layouts almost always. Two-column formats look clean in a PDF viewer but become a disaster if anyone pastes your resume into an internal tracking tool, which a lot of studios use (Workday, Greenhouse, Lever are common as of 2026). Left-aligned, simple headers, standard fonts (Calibri, Arial, Garamond, not custom fonts that require installation).
 
-Length: one page for 0-4 years experience. Two pages for 5-12 years. Three pages is almost never justified in games; you are not a research scientist. Cut ruthlessly. A single paragraph of "Professional Summary" at the top is optional, but I'd only include it if you're making a cross-discipline move or if context isn't obvious from your title history.
+Length: one page for 0-4 years experience. Two pages for 5-12 years. Three pages is almost never justified in games; you are not a research scientist. Cut ruthlessly. A single paragraph of "Professional Summary" at the top is optional, but only include it if you're making a cross-discipline move or if context isn't obvious from your title history.
 
 No headshots. No "hobbies" section unless the hobby is directly relevant (shipped personal indie games, yes). No references section, that's understood.
 
@@ -104,7 +104,7 @@ Your resume will not travel alone: hiring managers look candidates up. Make your
 
 For building and managing the actual document, nothing fancy is needed. Google Docs or Microsoft Word is fine. If you want clean PDF formatting without thinking too hard about it, Canva's resume templates are actually decent as long as you stick to single-column.
 
-For tracking your job search and tailoring notes per application, Notion or Trello work well (Trello is free and more than sufficient). JobScan is useful if you're applying to large studios that do use ATS, but in my experience the ROI is lower in games than in other industries.
+For tracking your job search and tailoring notes per application, Notion or Trello work well (Trello is free and more than sufficient). JobScan is useful if you're applying to large studios that do use ATS, but the ROI is often lower in games than in other industries.
 
 If you're trying to sharpen your production vocabulary and framing, Jason Schreier's reporting (particularly "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)") gives real texture to how production decisions get made and talked about inside studios, which can help you write about your own experience more precisely. On the formal training side, the Project Management Institute's CAPM is sometimes listed as a "nice to have" on mid-level postings at larger studios.
 

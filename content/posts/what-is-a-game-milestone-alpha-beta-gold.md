@@ -127,7 +127,7 @@ Exit criteria documents also protect you in publisher conversations. If a publis
 
 **Use a purpose-built project management tool.** For game production, [Jira](https://www.atlassian.com/software/jira) remains the most widely used bug and task tracker in mid-to-large studios. For smaller teams, [Hack n Plan](https://hacknplan.com/) was built specifically for game development and has milestone tracking baked in. [Notion](https://www.notion.so/) works well for your production bible and exit criteria docs. Whatever you use, your milestone definitions should live somewhere the whole team can access, not just in the producer's head.
 
-**For producers who want to go deeper on milestone management and production fundamentals,** _The Game Production Handbook_ by Heather Maxwell Chandler is the most thorough reference I've found. _Blood, Sweat, and Pixels_ by Jason Schreier is not a how-to manual, but it shows in painful detail what happens when milestone planning breaks down in the real world. Both belong on your shelf.
+**For producers who want to go deeper on milestone management and production fundamentals,** _The Game Production Handbook_ by Heather Maxwell Chandler is a thorough reference. _Blood, Sweat, and Pixels_ by Jason Schreier is not a how-to manual, but it shows in painful detail what happens when milestone planning breaks down in the real world. Both belong on your shelf.
 
 ---
 

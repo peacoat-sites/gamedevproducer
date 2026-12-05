@@ -96,7 +96,7 @@ Cost: free tier, with paid plans per user.
 
 If you're a studio doing significant outsourcing or running a large art pipeline, Autodesk Flow Production Tracking (formerly ShotGrid) is in a different category from the others. It's built for production pipelines in games and VFX, with native review workflows, asset versioning, and client-facing review tools. It's genuinely powerful for managing external vendors and tracking asset versions through approval stages.
 
-It's also expensive and requires real setup time. I wouldn't recommend it below 20 people or without a dedicated pipeline TD or technical producer to configure it. But for studios doing serious volume, it solves problems the other tools don't even acknowledge.
+It's also expensive and requires real setup time. It's not a good fit below 20 people or without a dedicated pipeline TD or technical producer to configure it. But for studios doing serious volume, it solves problems the other tools don't even acknowledge.
 
 Cost: paid per user; get a quote for your team size.
 

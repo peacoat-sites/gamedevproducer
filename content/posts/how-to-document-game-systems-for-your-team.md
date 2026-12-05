@@ -40,9 +40,9 @@ Here's what good system documentation actually looks like in practice, and how t
 
 There's a common misconception that system documentation is a technical artifact, something a programmer writes for other programmers. That's wrong, and it's why most game docs are useless to half the people who need them.
 
-A game system has at least four audiences: the designer who owns its feel, the programmer who implements it, the QA tester who needs to know what "correct" looks like, and the producer (that's often me) who needs to understand scope and dependencies. Good documentation talks to all of them, not by being longer, but by being structured so each person can find what they need without reading everything.
+A game system has at least four audiences: the designer who owns its feel, the programmer who implements it, the QA tester who needs to know what "correct" looks like, and the producer who needs to understand scope and dependencies. Good documentation talks to all of them, not by being longer, but by being structured so each person can find what they need without reading everything.
 
-The mental model I use: every system doc has three layers.
+A useful mental model: every system doc has three layers.
 
 **Layer 1: Intent.** Why does this system exist? What player experience does it create? This is the layer most teams skip. One paragraph, maybe two. It should answer "if this system disappeared tomorrow, what would the player lose?"
 
@@ -56,7 +56,7 @@ Skip layer 1 and your programmers will implement it correctly but wrong. Skip la
 
 It's tempting to blame the wiki. Teams swap from Confluence to Notion to a Google Drive folder structure, and the documentation quality doesn't budge. The format isn't the issue. The issue is that nobody agreed on what a system doc should contain.
 
-Many mid-sized teams use Notion or Confluence alongside Jira or a similar tracker. The specific tool matters less than having a template that's actually followed. Here's what I've landed on after iteration across several projects:
+Many mid-sized teams use Notion or Confluence alongside Jira or a similar tracker. The specific tool matters less than having a template that's actually followed. Here's a template structure that works well when refined over several projects:
 
 | System Complexity | Recommended Format | Approximate Doc Length | Update Frequency |
 |---|---|---|---|
@@ -81,9 +81,9 @@ My advice to designers: write the intent statement as if you're explaining the s
 
 ## State machines and flow: when to draw instead of write
 
-Some systems resist prose. Combat state machines, dialogue graphs, AI behavior trees: these have branching conditional logic where a paragraph will always be less clear than a diagram. The mistake I see is teams drawing the diagram and then *also* writing a prose description of the same thing, as if one validates the other. Pick the format that fits the information, then be brief in the other format.
+Some systems resist prose. Combat state machines, dialogue graphs, AI behavior trees: these have branching conditional logic where a paragraph will always be less clear than a diagram. A common mistake is drawing the diagram and then *also* writing a prose description of the same thing, as if one validates the other. Pick the format that fits the information, then be brief in the other format.
 
-A quick rule I apply: if you're writing "and then" or "unless" more than three times in a paragraph, draw it instead.
+A quick rule: if you're writing "and then" or "unless" more than three times in a paragraph, draw it instead.
 
 For state machines specifically, the diagram shows transitions, and prose annotates *why* those transitions exist. Take a melee combat system: the diagram shows the full attack chain state transitions in about twelve nodes. A separate paragraph explained why the "recovery" state existed at all (preventing input-buffer abuse, which wasn't obvious from the diagram alone). Neither piece was sufficient without the other.
 
@@ -93,7 +93,7 @@ For state machines specifically, the diagram shows transitions, and prose annota
 
 Nobody wants to do this. That's the honest truth. Programmers rarely wake up excited to write wiki pages, and designers are usually mid-sprint thinking about the next system, not documenting the one they just finished.
 
-The approach I'd recommend is making documentation a definition-of-done condition for each system, not a separate phase at the end of production. You will not get to "documentation sprint" at the end. It doesn't happen. Not at indie scale, not at AAA scale. The project runs long, the team is exhausted, and the docs are three bullet points written under duress.
+The best approach is making documentation a definition-of-done condition for each system, not a separate phase at the end of production. You will not get to a "documentation sprint" at the end. It doesn't happen. Not at indie scale, not at AAA scale. The project runs long, the team is exhausted, and the docs end up as three bullet points written under duress.
 
 **Illustration:** a four-person indie team plans a documentation pass after beta. Instead, each system gets a one-page doc written during design, before implementation, at well under an hour per system. When a fifth team member joins a couple of months later, they can learn any single system from its page in an afternoon instead of needing a walkthrough from its author. A few hours of writing pays off the first time someone new arrives.
 
@@ -109,11 +109,11 @@ A few specific recommendations that are worth the investment, current as of Augu
 
 **Confluence** is better at scale, integrates more tightly with Jira, and has better permission management. The search is genuinely better than Notion's for large doc sets.
 
-For diagrams, **Miro** and **Lucidchart** are the two I'd pick from. Miro is more flexible for collaborative whiteboarding during design; Lucidchart is cleaner for formal state machine diagrams you're embedding in documentation.
+For diagrams, **Miro** and **Lucidchart** are two good picks. Miro is more flexible for collaborative whiteboarding during design; Lucidchart is cleaner for formal state machine diagrams you're embedding in documentation.
 
 *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler (third edition) has a solid chapter on technical documentation practices that's worth reading before you design your team's template. It doesn't over-index on software tools, which is refreshing.
 
-For producers who want a deeper take on design documentation specifically, **The Art of [Game Design](/posts/how-to-write-a-game-design-document/)** by Jesse Schell has an underrated section on communicating design intent to teams, which maps directly to the intent layer I described above.
+For producers who want a deeper take on design documentation specifically, **The Art of [Game Design](/posts/how-to-write-a-game-design-document/)** by Jesse Schell has an underrated section on communicating design intent to teams, which maps directly to the intent layer described above.
 
 ## Sources
 

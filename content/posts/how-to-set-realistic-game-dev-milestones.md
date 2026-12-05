@@ -104,7 +104,7 @@ This is for anyone with external stakeholders. If you're fully self-funded and s
 
 Publishers expect milestone deliverables to match contractual definitions agreed at deal signing. If your internal milestones don't match those contract definitions, you have two different schedules running, and that's a problem. Align them early.
 
-Here's my advice to producers with publisher relationships: under-promise on the milestone and over-deliver on what's inside it. Don't give your publisher a date you're 60% confident in. Give them a date you're 85% confident in, then spend the extra margin making the build better. Publishers talk to each other. Developers who hit milestones get better deals. Developers who miss them get put on tighter reporting cycles and shorter leashes, which makes everything harder.
+Here's the advice for producers with publisher relationships: under-promise on the milestone and over-deliver on what's inside it. Don't give your publisher a date you're 60% confident in. Give them a date you're 85% confident in, then spend the extra margin making the build better. Publishers talk to each other. Developers who hit milestones get better deals. Developers who miss them get put on tighter reporting cycles and shorter leashes, which makes everything harder.
 
 For community communication, apply the same principle. "We're targeting Q3" is almost always better than "we're launching June 14th" until you're inside 60 days and very confident. Specific dates create specific expectations. Specific missed expectations create specific frustration.
 

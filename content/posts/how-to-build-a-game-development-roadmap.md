@@ -49,7 +49,7 @@ Define no more than four or five major milestones for a project under two years.
 
 ## The Vertical Slice is doing a lot of heavy lifting
 
-I want to spend some time here because the Vertical Slice milestone is where most roadmaps silently fail.
+The Vertical Slice milestone deserves extra attention here because it's where most roadmaps silently fail.
 
 The Vertical Slice is supposed to be a representative slice of your finished game: one level, one encounter, one complete loop, built to near-shipping quality. The point is to prove the concept before you commit to full production. What often happens is that the Vertical Slice becomes a showcase artifact built by your best people under crunch, completely disconnected from the production pipeline the rest of the team will use. Then Full Production starts and everything slows to a crawl because nobody built the actual systems during the VS, they built the *impression* of the systems.
 
@@ -59,7 +59,7 @@ When you're plotting this milestone on your roadmap, ask yourself: what are the 
 
 ## Building the actual roadmap document
 
-Okay, practically speaking. Here's how I'd approach this.
+Okay, practically speaking. Here's a sensible way to approach this.
 
 Start in whatever tool your team will actually look at. Notion, Confluence, even a shared Google Doc works better than a beautifully formatted document in a tool nobody opens. Hacknplan is built specifically for game dev and is solid for studios that want game-specific task tracking. Productboard works if you're managing a more complex stakeholder situation. For most indie teams, an honest Notion database with a timeline view is completely sufficient.
 
@@ -67,7 +67,7 @@ Your roadmap document should contain, at minimum:
 
 The major milestones with their concrete definitions. Dates attached to milestones, not to individual tasks (you'll move tasks constantly; you move milestone dates rarely and deliberately). The critical path: which features or systems have to be done before other things can start? A rough capacity map: how many people are on the project, in what disciplines, and for how long? Any known external dependencies: hardware certification windows, platform submission deadlines, convention demo dates that are immovable.
 
-What the roadmap should *not* contain at this level: individual task assignments, daily or weekly granularity, speculative features without a decision made, or a final ship date before you've completed your Vertical Slice. I know that last one is uncomfortable when publishers or bosses want a date. The honest answer is that you can give a target window, but committing to a specific ship date before you know your game works is how you end up in a death march.
+What the roadmap should *not* contain at this level: individual task assignments, daily or weekly granularity, speculative features without a decision made, or a final ship date before you've completed your Vertical Slice. That last one is uncomfortable when publishers or bosses want a date. The honest answer is that you can give a target window, but committing to a specific ship date before you know your game works is how you end up in a death march.
 
 To turn milestones into dates quickly, the [game development schedule planner](/game-development-schedule-planner/) builds phases, milestone gates, buffer and platform deadlines from a target launch date, and exports them to your calendar.
 
@@ -79,7 +79,7 @@ The research on this is genuinely mixed. Some designers argue that constraints b
 
 The roadmap is your tool for making scope decisions visible. When someone wants to add a feature, the question isn't "is this a good idea?" The question is: "which milestone does this fall before, and what does it push out?" Making the tradeoff explicit changes the conversation. Feature requests often evaporate the moment a developer has to say out loud which other thing they're willing to delay.
 
-There are two books I keep recommending on this. "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell covers design decision-making in ways that directly inform scope conversations. For the production and business side, "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)" by Jason Schreier is required reading. Not as a how-to, but because it documents, with brutal specificity, what happens when scope and roadmap discipline break down.
+Two books are worth reading on this. "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell covers design decision-making in ways that directly inform scope conversations. For the production and business side, "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)" by Jason Schreier is required reading. Not as a how-to, but because it documents, with brutal specificity, what happens when scope and roadmap discipline break down.
 
 ## Content roadmaps: planning what ships after launch
 

@@ -29,7 +29,7 @@ Most game timelines don't fail because of bad code or weak art. They fail becaus
 
 That's the whole problem, really. Game dev timelines aren't documents you make. They're systems you tend.
 
-I've spent my career running production on large and live games, where a slipped date isn't a private embarrassment you uncover at a post-mortem, it's a public event the day it lands. That environment teaches you quickly that a schedule is only as good as the discipline wrapped around it. And the striking part is how completely that discipline transfers down to a two-person indie team. What changes when you scale down is the scaffolding around you, the dedicated producers, the milestone gates, the mandated reviews, not the fundamentals. If anything, a small team needs the discipline more, because there is nobody else to catch the drift.
+On large and live games, a slipped date isn't a private embarrassment you uncover at a post-mortem, it's a public event the day it lands. That environment makes one thing clear: a schedule is only as good as the discipline wrapped around it. That discipline transfers down to a two-person indie team completely. What changes when you scale down is the scaffolding around you, the dedicated producers, the milestone gates, the mandated reviews, not the fundamentals. If anything, a small team needs the discipline more, because there is nobody else to catch the drift.
 
 So let's talk about it properly.
 
@@ -49,13 +49,13 @@ The framework that holds up treats your timeline as a living document reviewed a
 
 Start with your milestones, not your tasks.
 
-I know that sounds backwards. Most advice tells you to break down tasks first. But if you start from the task level, you'll spend days building a gorgeous Gantt chart that has zero relationship to your actual constraints. Instead, work top-down: identify [four to six major milestones](/posts/how-to-write-a-game-production-milestone-document/) that your project genuinely needs to hit.
+This may sound backwards, since most advice tells you to break down tasks first. But if you start from the task level, you'll spend days building a gorgeous Gantt chart that has zero relationship to your actual constraints. Instead, work top-down: identify [four to six major milestones](/posts/how-to-write-a-game-production-milestone-document/) that your project genuinely needs to hit.
 
 For a typical indie game, that looks like this: Vertical Slice (one fully-built and polished level or level-equivalent that proves your design), Alpha (all core systems in, rough content complete), Beta (full game playable, major bugs squashed), Gold (ship-ready). Adjust for your production model. A live-service game or a narrative adventure hits different checkpoints. But the principle holds: big milestones first, tasks second.
 
 Once you have your milestones, work backwards from your target ship date. This is where most people flinch, because the math often reveals immediately that the timeline doesn't work. Good. Better to know that in week one than week forty.
 
-Now, for each phase between milestones, build what I call a "feature budget." List every feature, system, and piece of content that needs to be done to reach the next milestone. Estimate the time for each one. Then take your total available person-weeks for that phase and multiply by 0.6. That's your real available capacity. The other 40 percent goes to bugs, iteration, meetings, sick days, and the constant friction of doing creative technical work with humans.
+Now, for each phase between milestones, build what's called a "feature budget." List every feature, system, and piece of content that needs to be done to reach the next milestone. Estimate the time for each one. Then take your total available person-weeks for that phase and multiply by 0.6. That's your real available capacity. The other 40 percent goes to bugs, iteration, meetings, sick days, and the constant friction of doing creative technical work with humans.
 
 If your feature list doesn't fit in the 60 percent, you have a scope problem, not an estimation problem. Cut before you start building, not after you've half-built everything.
 
@@ -97,7 +97,7 @@ Most of the time, cut scope and adjust the milestone. Then figure out why you fe
 
 For lighter-weight sprint tracking without the chaos of a 400-message Discord server, [Linear](https://linear.app) works well for small teams, and the velocity tracking alone earns its keep if you run regular sprint planning.
 
-On the reading side, Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* is the most practical book I know on adapting sprint methodology to games, precisely because Keith is honest about where agile breaks down in a game context and what to do about it. Jesse Schell's *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* isn't a production book, but the lens it gives you on what a game actually is helps you make faster scope calls.
+On the reading side, Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* is one of the most practical books on adapting sprint methodology to games, precisely because Keith is honest about where agile breaks down in a game context and what to do about it. Jesse Schell's *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* isn't a production book, but the lens it gives you on what a game actually is helps you make faster scope calls.
 
 The calendar is going to move whether you're watching it or not. The only question is whether you're driving that movement intentionally, or just finding out about it after the fact.
 

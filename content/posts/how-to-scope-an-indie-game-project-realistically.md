@@ -70,7 +70,7 @@ Anything longer needs to be broken down. "Build the combat system" isn't a task.
 Days are psychologically deceptive. Eight hours sounds reasonable until you subtract meetings, context switching, debugging rabbit holes, and the fact that most developers get four to five hours of actual focused work per day. Solo projects? You're probably looking at ten to fifteen focused hours a week if you have a day job.
 
 **Step 3: Apply a multiplier.**
-Take your total estimated hours and multiply by 2.5. I know that sounds extreme. Do it anyway. That multiplier tends to land closer to reality than the original estimate. Some teams need 3x. Very few experienced teams with tight scope get away with 2x.
+Take your total estimated hours and multiply by 2.5. That sounds extreme, but do it anyway. That multiplier tends to land closer to reality than the original estimate. Some teams need 3x. Very few experienced teams with tight scope get away with 2x.
 
 **Step 4: Map it to a calendar.**
 Take your multiplied hours and map them to weeks based on how many hours per week your team can realistically contribute. Not the hours you wish you could. The hours your actual life allows. A 500-hour project with a team doing 20 hours per week collectively? That's 25 weeks of clean work, which means roughly 8-10 months once you factor in holidays, sick days, and the inevitable two-week motivation crash.
@@ -125,7 +125,7 @@ For project management, **HacknPlan** was built specifically for game developmen
 
 For tracking estimates versus actuals, **Toggl Track** is free and simple, and quickly shows you where estimates are wrong. After two or three sprints of tracking real time, your estimates will improve measurably.
 
-For learning fundamentals, Heather Chandler's *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+chandler&tag=contentportfo-20)* is the most practical field guide I've found. For something shorter, GDC's free talks on YouTube include several on choosing and scoping a game you can actually finish.
+For learning fundamentals, Heather Chandler's *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+chandler&tag=contentportfo-20)* is one of the most practical field guides available. For something shorter, GDC's free talks on YouTube include several on choosing and scoping a game you can actually finish.
 
 If you want hands-on, indie-focused material, **GameDev.tv** courses cover production alongside technical work. To test your scope against a real calendar, run it through the [game development schedule planner](/game-development-schedule-planner/).
 

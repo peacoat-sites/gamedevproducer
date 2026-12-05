@@ -51,7 +51,7 @@ Start by listing the actual production phases your game needs:
 
 **Certification and launch prep** is often underestimated. Platform certification alone (whether that's Sony, Microsoft, Nintendo, or Valve) takes 4-6 weeks minimum, and you'll almost always get notes back that need fixing. Budget another 6-8 weeks for optimization, day-one patch prep, and actually shipping the thing.
 
-Here's a real timeline from a 2D action game I produced that actually shipped on time:
+Here's a sample timeline for a 2D action game that shipped on time:
 
 - **Week 0-12:** Pre-production and tech validation
 - **Week 12-24:** Foundation (systems, core enemy types, two campaign areas playable)
@@ -70,7 +70,7 @@ A publisher advance is usually split across milestones. One simple skeleton: a s
 
 What matters: the milestones tied to payments are your leverage. If you're going to slip, and you will slip, you want that slip to affect when you get paid, not whether you get paid.
 
-I'm not talking about being adversarial. I'm talking about being clear-eyed.
+This isn't about being adversarial. It's about being clear-eyed.
 
 When you negotiate, you're really settling three things:
 
@@ -98,7 +98,7 @@ This is the single most important page you'll negotiate. It should include:
 
 The studios with the easiest publisher relationships are the ones who have this document reviewed by someone who has done it before, not necessarily expensive legal counsel, but someone who knew what language meant what. A lawyer who's never done game deals will write things like "commercially viable quality," which is vague and arguable. A lawyer who knows games writes "maintains frame rate above 30fps at 1080p on target platform."
 
-When we're working through that addendum with a publisher, I actually ask them to show me how they've structured deals with other developers. Not to be creepy, but because it signals what they actually expect vs. what they hope for. Most mature publishers have templates. Those templates show you what they think is reasonable.
+When you're working through that addendum with a publisher, ask them to show you how they've structured deals with other developers. It isn't a rude request. It signals what they actually expect vs. what they hope for. Most mature publishers have templates. Those templates show you what they think is reasonable.
 
 ## Scope creep and the change order you'll need
 
@@ -114,7 +114,7 @@ Here's how a good change order works:
 4. You document it and update the addendum
 5. Everyone signs off before work starts
 
-I've seen studios try to just absorb scope changes and stay on schedule. They all regretted it. The team works nights, people leave, quality tanks, and you still miss the date because you can't engineer your way out of three months of unexpected work.
+Studios that try to just absorb scope changes and stay on schedule usually regret it. The team works nights, people leave, quality tanks, and you still miss the date because you can't engineer your way out of three months of unexpected work.
 
 The change order isn't about being difficult with your publisher. It's about being honest. If they ask for a new feature and the only way to do it is to slip optimization by four weeks, that's the truth. They can decide if that's acceptable. Usually they will, if you give them the option upfront rather than surprising them with the slip later.
 

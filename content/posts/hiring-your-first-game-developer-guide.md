@@ -75,7 +75,7 @@ If you're hiring a programmer and you have any technical chops, give them a smal
 
 ## The Contractor vs. Employee Question
 
-For a first hire at an indie studio, hire a contractor unless you have a really good reason not to. I know that's not the answer some people want, but it's honest.
+For a first hire at an indie studio, hire a contractor unless you have a really good reason not to. That's not the answer some people want, but it's the honest one.
 
 Employees mean payroll taxes, benefits obligations, state compliance headaches, and in some places, strong protections that make ending a bad fit slow and expensive. If you're a two-person LLC with $80,000 in seed money or Kickstarter funds, you cannot afford to get an employment decision wrong.
 

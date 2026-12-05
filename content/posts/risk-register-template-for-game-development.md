@@ -31,7 +31,7 @@ lastmod: 2026-11-26
 ---
 A game risk register is a structured list of the things that could go wrong on your project, each scored for probability and impact and given an owner and a mitigation plan. The free Excel template below works as a risk assessment form for game development, with scoring, a heat map and example risks you can replace with your own. Most game projects don't fail because of bad ideas. They fail because nobody wrote down the thing everyone quietly worried about in week two. A team often knows early that a dependency on a third-party SDK could blow up a milestone, but nobody escalates it, so it lives in someone's head. That's not a communication problem. That's a risk management problem, and a risk register is the tool that solves it.
 
-Here's what surprised me when I started taking risk registers seriously: most game teams either skip them entirely or build one in week one and never open it again. Neither approach works. A risk register isn't a document. It's a living habit.
+Here's the common failure with risk registers: most game teams either skip them entirely or build one in week one and never open it again. Neither approach works. A risk register isn't a document. It's a living habit.
 
 {{< download file="/downloads/game-risk-register-template.xlsx" title="Game risk register template" desc="Excel template with probability and impact scoring, automatic ratings, a risk heat map and six example game-development risks to replace with your own." format="Excel (.xlsx)" >}}
 
@@ -39,13 +39,13 @@ Here's what surprised me when I started taking risk registers seriously: most ga
 
 A risk register is a structured list of potential problems that could affect your project, each assigned a probability, an impact score, an owner, and a mitigation plan. That's it. It's not a complaint box, it's not a bug tracker, and it's not a postmortem. It's forward-looking.
 
-The confusion I see most often is teams conflating risks with issues. An issue is something that's already happening. A risk is something that might happen. Your risk register should only contain the second category. Once a risk becomes reality, it moves to your issue log and gets actively managed there.
+The most common confusion is teams conflating risks with issues. An issue is something that's already happening. A risk is something that might happen. Your risk register should only contain the second category. Once a risk becomes reality, it moves to your issue log and gets actively managed there.
 
 For game development specifically, this distinction matters a lot. "Our lead programmer just quit" is an issue. "Our lead programmer is the only person who understands the save system" is a risk. One's a crisis you're already handling. The other's a crisis you can actually prevent.
 
 ## The Core Columns Your Register Needs
 
-You don't need fancy software to start. A Google Sheet or Notion table works fine. What matters is the structure. Here are the fields I consider non-negotiable:
+You don't need fancy software to start. A Google Sheet or Notion table works fine. What matters is the structure. Here are the fields that are non-negotiable:
 
 | Field | What Goes Here |
 |---|---|
@@ -61,7 +61,7 @@ You don't need fancy software to start. A Google Sheet or Notion table works fin
 | Status | Open / Triggered / Closed |
 | Last Reviewed | Date. This is how you catch stale risks. |
 
-Most templates treat the risk score column like it's the whole story. It isn't. A risk with probability 2 and impact 5 scores 10. A risk with probability 5 and impact 2 also scores 10. Those are completely different situations. I recommend keeping both columns visible and trusting your judgment alongside the numbers.
+Most templates treat the risk score column like it's the whole story. It isn't. A risk with probability 2 and impact 5 scores 10. A risk with probability 5 and impact 2 also scores 10. Those are completely different situations. Keep both columns visible and trust your judgment alongside the numbers.
 
 ## Game-Specific Risk Categories You Can't Ignore
 
@@ -104,9 +104,9 @@ Don't let the register bloat forever. If you're adding risks but never closing t
 
 ## Tools That Actually Help
 
-For the register itself, **Notion** with a filtered database view is my recommendation for indie and mid-size teams. You can link risks directly to sprint tasks, which creates useful traceability. **Airtable** works similarly. For teams already inside Jira, the Confluence marketplace has risk register templates that integrate cleanly.
+For the register itself, **Notion** with a filtered database view is a good fit for indie and mid-size teams. You can link risks directly to sprint tasks, which creates useful traceability. **Airtable** works similarly. For teams already inside Jira, the Confluence marketplace has risk register templates that integrate cleanly.
 
-If you want to go deeper on the production methodology behind all of this, Heather Maxwell Chandler's *[The Game Production Toolbox](https://www.amazon.com/s?k=the+game+production+toolbox+heather+maxwell+chandler&tag=contentportfo-20)* is the most practical book I've found on applied production methods for games specifically. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* also covers risk framing in a way that's actually adapted for creative iteration cycles, not just software engineering contexts.
+If you want to go deeper on the production methodology behind all of this, Heather Maxwell Chandler's *[The Game Production Toolbox](https://www.amazon.com/s?k=the+game+production+toolbox+heather+maxwell+chandler&tag=contentportfo-20)* is a practical book on applied production methods for games specifically. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* also covers risk framing in a way that's actually adapted for creative iteration cycles, not just software engineering contexts.
 
 The best risk registers aren't the most elaborate ones. They're the ones the team actually reads. Start simple, review consistently, and use the postmortem from your last project to seed the register for your next one. The risks that killed your last schedule are almost always lurking in your next one, just wearing different names.
 

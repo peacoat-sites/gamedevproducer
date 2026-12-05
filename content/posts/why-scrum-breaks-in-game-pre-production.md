@@ -37,11 +37,11 @@ Pre-production breaks those assumptions completely. You might spend three days b
 
 ## The Specific Ways Scrum Fails the Phase
 
-Let me be specific about the failure modes, because "Scrum doesn't fit" is easy to say and hard to act on.
+Let's be specific about the failure modes, because "Scrum doesn't fit" is easy to say and hard to act on.
 
 **Sprint velocity becomes meaningless.** In production, velocity is a useful forecasting tool. You track story points over time, smooth out the curve, and get a reasonable estimate of throughput. In pre-production, the work is so heterogeneous that point estimates are almost pure fiction. How many story points is "figure out whether we want a stamina bar"? You could assign three points and close the ticket in a day, or you could assign three points and still be debating it six weeks later. The metric teaches the team nothing.
 
-**Definition of Done creates false confidence.** When you force a DoD onto exploratory work, one of two things happens. Either you write acceptance criteria so vague they're useless ("prototype feels fun"), or you write criteria that are technically completable but don't actually answer the creative question. I've watched teams ship "functional" prototypes that cleared every sprint criterion and still couldn't tell leadership whether the concept was worth pursuing. The checklist got checked. The real question stayed unanswered.
+**Definition of Done creates false confidence.** When you force a DoD onto exploratory work, one of two things happens. Either you write acceptance criteria so vague they're useless ("prototype feels fun"), or you write criteria that are technically completable but don't actually answer the creative question. Picture a team that ships a "functional" prototype that cleared every sprint criterion and still can't tell leadership whether the concept is worth pursuing. The checklist got checked. The real question stayed unanswered. To avoid this, write the creative question the prototype must answer into the Definition of Done.
 
 **Two-week cadence fights against creative iteration.** Some pre-production work runs on a shorter feedback loop. A game feel prototype might need daily or even hourly feedback from the creative director. Some work runs much longer. Writing a tech design document for a procedural generation system might take four weeks of research plus writing. Forcing both into the same two-week box either rushes the slow work or bores people waiting to review the fast work.
 
@@ -53,7 +53,7 @@ Think of pre-production not as a mini-production sprint sequence, but as a serie
 
 This reframe changes everything about how you structure the work. Instead of a backlog of tasks, you maintain a list of open questions ranked by risk and dependency. Instead of sprint goals, you set experiment goals: "By the end of week two, we will know whether physics-based traversal is technically feasible on our target platform." That's a pass/fail question. The team knows what they're running at.
 
-This is closer to how the best pre-production teams I've seen actually operate, even when they're officially "doing Scrum." They're running Scrum on the outside and something closer to [hypothesis-driven development](/posts/agile-game-development-what-actually-works-in-practice/) on the inside. It's worth formalizing that instead of pretending the sprint board captures the real work.
+This is closer to how the best pre-production teams actually operate, even when they're officially "doing Scrum." They run Scrum on the outside and something closer to [hypothesis-driven development](/posts/agile-game-development-what-actually-works-in-practice/) on the inside. It's worth formalizing that instead of pretending the sprint board captures the real work.
 
 ## What to Use Instead (or Alongside)
 
@@ -107,7 +107,7 @@ Here's a step-by-step approach that works:
 
 If you're unsure whether this applies to your current project, look for these signals:
 
-Your sprint board has more than 20% of tickets in "In Progress" at any given time, and they've been there for more than five days. Your team is spending significant time in backlog grooming sessions but nobody's confidence in the schedule has improved. The same creative questions keep coming up in retrospectives without resolution. Your velocity graph is erratic enough that it provides no forecasting value. And the tell that I've seen more than any other: your creative director or lead designer has quietly stopped engaging with the process because they feel like the board doesn't reflect what they're actually doing.
+Your sprint board has more than 20% of tickets in "In Progress" at any given time, and they've been there for more than five days. Your team is spending significant time in backlog grooming sessions but nobody's confidence in the schedule has improved. The same creative questions keep coming up in retrospectives without resolution. Your velocity graph is erratic enough that it provides no forecasting value. And the clearest warning sign of all: your creative director or lead designer has quietly stopped engaging with the process because they feel like the board doesn't reflect what they're actually doing.
 
 That last one is the most dangerous. When your most creative people decouple from the process, you don't lose their productivity immediately. You lose it gradually, and you lose the process's ability to surface creative risk, which is exactly what you need pre-production to do.
 

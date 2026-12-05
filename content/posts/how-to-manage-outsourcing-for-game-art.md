@@ -37,7 +37,7 @@ Most guides on this topic stop at "write a good brief and check the portfolio." 
 
 ## The Brief Is Your Most Important Deliverable
 
-Seriously. I've seen studios spend weeks evaluating vendors and then hand them a three-paragraph Word doc and a Pinterest board. That's not a brief, that's a vibe.
+Seriously. Say a studio spends weeks evaluating vendors and then hands them a three-paragraph Word doc and a Pinterest board. That's not a brief, that's a vibe.
 
 A real art outsource brief includes: the target platform and rendering pipeline (Unreal 5.3, Unity URP, whatever), texture resolution limits and naming conventions, polycount budgets for each asset category, a material and shader breakdown with screenshots from your actual project, an example of an in-game asset that represents your quality bar, and a list of things the asset needs to do at runtime (destructible? animated? multiple LODs?). That last part is where most briefs fail. A vendor building a static prop doesn't think about LOD3 unless you tell them to.
 
@@ -79,7 +79,7 @@ Asset integration is a step that gets underestimated almost universally. Plan fo
 
 ## Pipeline and Tools Worth Using
 
-Autodesk Flow Production Tracking (formerly ShotGrid) is a common choice for mid-to-large outsource operations. It's a paid per-seat subscription, but the asset-tracking and review workflows are genuinely built for this use case. Ftrack is a solid alternative with a slightly friendlier UI for smaller teams. For very small scopes, teams have made Notion or Airtable work, and I don't think there's shame in that, the tool matters less than whether you're actually using it consistently.
+Autodesk Flow Production Tracking (formerly ShotGrid) is a common choice for mid-to-large outsource operations. It's a paid per-seat subscription, but the asset-tracking and review workflows are genuinely built for this use case. Ftrack is a solid alternative with a slightly friendlier UI for smaller teams. For very small scopes, teams have made Notion or Airtable work, and there's no shame in that, the tool matters less than whether you're actually using it consistently.
 
 For brief creation and style documentation, Confluence or Notion pages with embedded images work fine. The format doesn't matter. The completeness does.
 

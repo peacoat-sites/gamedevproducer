@@ -25,7 +25,7 @@ author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 lastmod: 2026-07-08
 ---
-You shipped the game. Or maybe you cancelled it. Either way, the team is exhausted, some people have already moved on to new projects, and someone in leadership is asking for a post-mortem document by end of next week. You open a blank Google Doc and stare at it. You're not sure if you're supposed to write a celebration, a confession, or something in between. Here's what I tell people in that moment: a post-mortem is none of those things. It's a diagnostic tool. And most studios run it wrong, which is why the same mistakes show up project after project.
+You shipped the game. Or maybe you cancelled it. Either way, the team is exhausted, some people have already moved on to new projects, and someone in leadership is asking for a post-mortem document by end of next week. You open a blank Google Doc and stare at it. You're not sure if you're supposed to write a celebration, a confession, or something in between. Here's the answer: a post-mortem is none of those things. It's a diagnostic tool. And most studios run it wrong, which is why the same mistakes show up project after project.
 
 ## Why Most Post-Mortems Fail Before They Start
 
@@ -35,7 +35,7 @@ The real problem is treating the post-mortem as a single event instead of a proc
 
 ## Build the Foundation During the Project
 
-The most effective post-mortems I've run were built on data collected throughout development. Sprint retrospectives, milestone reviews, [incident logs](/posts/what-game-post-mortems-reveal-about-production-failures/), informal Slack messages flagging recurring pain points. When the project ends, you're not trying to reconstruct what happened from memory. You have receipts.
+The most effective post-mortems are built on data collected throughout development. Sprint retrospectives, milestone reviews, [incident logs](/posts/what-game-post-mortems-reveal-about-production-failures/), informal Slack messages flagging recurring pain points. When the project ends, you're not trying to reconstruct what happened from memory. You have receipts.
 
 Here's what to put in place from day one:
 
@@ -73,4 +73,4 @@ This is where almost every studio drops the ball. The document gets written, it'
 
 A few things that actually help: keep post-mortem documents in a centralized, searchable location like Confluence or Notion with consistent tagging. Before any new project kicks off, require the production team to review the post-mortems from the two most recent comparable projects. And in your next project's risk register, explicitly reference post-mortem findings. If you identified that your QA pipeline was undersized last time, that's a risk you're now tracking from day one.
 
-For further reading on building sustainable production processes, I'd recommend Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)* as a grounding read on what shipping actually costs, and Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* for the operational framework. For project management tooling, Jira and Shortcut (formerly Clubhouse) are both used widely in mid-sized studios, and tools like Linear are gaining traction for smaller teams that want less overhead.
+For further reading on building sustainable production processes, try Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)* as a grounding read on what shipping actually costs, and Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* for the operational framework. For project management tooling, Jira and Shortcut (formerly Clubhouse) are both used widely in mid-sized studios, and tools like Linear are gaining traction for smaller teams that want less overhead.

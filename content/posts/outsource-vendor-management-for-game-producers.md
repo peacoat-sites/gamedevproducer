@@ -29,7 +29,7 @@ You've just signed contracts with three vendors: an art outsource studio in East
 
 ## Why Vendor Relationships Break Down (And It's Usually You)
 
-I say that without judgment. When outsource partnerships fail, producers almost always point to the vendor: bad communication, low quality, missed deadlines. But dig into the pre-production documentation, the feedback loops, the handoff materials, and the breakdown usually starts internally.
+That's not a judgment. When outsource partnerships fail, producers almost always point to the vendor: bad communication, low quality, missed deadlines. But look at the pre-production documentation, the feedback loops, and the handoff materials, and the breakdown usually starts internally.
 
 Vendors can only work with what you give them. If your style guide is 12 pages of vague adjectives ("feels polished," "has energy," "reads premium"), if your feedback comes back as "this doesn't feel right," if your point of contact changes three times in six weeks, you're setting partners up to fail. Vendor management is a discipline. Treat it like one.
 

@@ -39,7 +39,7 @@ Here's how to fix it.
 
 Most feedback problems aren't about bad intentions. The creative director above wasn't malicious. They were busy, inarticulate in that moment, and operating without a defined feedback framework. That's a production problem, not a personality problem.
 
-The three structural failures I see most often:
+The three structural failures that show up most often:
 
 **Feedback without criteria.** Your team doesn't know what "good" looks like before they start work, so any criticism lands as arbitrary judgment. You can't hit a target no one drew.
 
@@ -51,7 +51,7 @@ Fix the structure and you fix most of the morale damage.
 
 ## Setting Creative Standards Before the Work Starts
 
-The single highest-leverage move a producer can make for feedback culture costs nothing and takes about two hours per project phase: write a creative brief that defines the target before anyone opens a tool.
+The single highest-impact move a producer can make for feedback culture costs nothing and takes about two hours per project phase: write a creative brief that defines the target before anyone opens a tool.
 
 A useful creative brief for a game asset or system isn't a wall of prose. It answers four questions:
 
@@ -93,7 +93,7 @@ Every feedback session should end with a specific, agreed task. Not "rework the 
 | Directional pivots or scope changes | 1:1 first, then communicated to group |
 | Quick iterative notes | Async tool comments (Shotgrid, Frame.io, etc.) |
 
-I'll be blunt: most group critique sessions in game dev are run badly. They default to senior people talking and junior people nodding. That's not useful for quality and it's actively harmful to psychological safety.
+To be blunt: most group critique sessions in game dev are run badly. They default to senior people talking and junior people nodding. That's not useful for quality and it's actively harmful to psychological safety.
 
 A workable model:
 
@@ -121,7 +121,7 @@ A few things that make a real difference over time:
 
 **Make direction changes legible.** When you pivot, explain the real reason. Not "we're taking a different approach," but "player testing showed that version confused first-time players at a 70% rate, so we're pulling back toward a clearer tutorial pattern." Respect the team enough to give them the actual information.
 
-**Read Liz Wiseman's *Multipliers* and Kim Scott's *[Radical Candor](https://www.amazon.com/s?k=radical+candor+kim+scott+book&tag=contentportfo-20)*.** Neither is specifically about games, but both are among the most practically useful books I've given to studio leads dealing with feedback culture issues. *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell also has useful chapters on teams and playtesting.
+**Read Liz Wiseman's *Multipliers* and Kim Scott's *[Radical Candor](https://www.amazon.com/s?k=radical+candor+kim+scott+book&tag=contentportfo-20)*.** Neither is specifically about games, but both are practical reads for studio leads dealing with feedback culture issues. *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell also has useful chapters on teams and playtesting.
 
 For producers who want a more structured approach to team health, [TeamRetro](https://www.teamretro.com/) integrates with agile workflows and gives you a regular, structured way to surface feedback issues before they compound.
 

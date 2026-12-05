@@ -29,7 +29,7 @@ author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 lastmod: 2026-11-26
 ---
-You just got an offer for an Associate Producer role and the number feels low. Or you are a Senior Producer watching your LinkedIn fill with job posts that never list a salary. Either way, you are trying to find out what this job actually pays, and almost nobody in games likes to say the number out loud. I have sat on both sides of that table, negotiating my own compensation and making offers to producers I wanted to hire. Here is the real picture, built from public salary data and from what actually happens inside studios.
+You just got an offer for an Associate Producer role and the number feels low. Or you are a Senior Producer watching your LinkedIn fill with job posts that never list a salary. Either way, you are trying to find out what this job actually pays, and almost nobody in games likes to say the number out loud. Both sides of the table matter here: the person negotiating their own pay and the hiring manager making offers. Here is the real picture, built from public salary data and from how studios typically handle compensation.
 
 ## The numbers are all over the place, and that tells you something
 
@@ -51,7 +51,7 @@ The business of games has moved under everyone's feet. In Newzoo's PC and consol
 
 That changes who studios pay, and how. A premium, ship-and-done title needs a large production team right up until launch, and then most of that team disperses. A live-service title needs producers permanently. Someone owns the seasonal calendar, the live-ops cadence, the monetization roadmap, and the on-call rotation for when a build breaks in front of millions of players in real time. That is a genuinely different job from steering a game to a gold master, and the people who do it well are scarce.
 
-I run production on a live game, and the shift that surprised me most moving from project work into live service is how much of the job, and the pay, is tied to the game continuing to perform. A senior live-ops producer at a studio with a healthy live title is often compensated closer to a director than to a same-titled producer on a single-player project. A bad call does not surface in a post-mortem a year later; it surfaces in tomorrow's retention and revenue numbers, in public. Studios pay to avoid that, and they pay to keep the people who can prevent it. If you can point to a live game you helped keep healthy, you are not negotiating for a producer salary. You are negotiating for a scarce skill.
+Moving from project work into live service changes how much of the job, and the pay, is tied to the game continuing to perform. A senior live-ops producer at a studio with a healthy live title is often compensated closer to a director than to a same-titled producer on a single-player project. A bad call does not surface in a post-mortem a year later; it surfaces in tomorrow's retention and revenue numbers, in public. Studios pay to avoid that, and they pay to keep the people who can prevent it. If you can point to a live game you helped keep healthy, you are not negotiating for a producer salary. You are negotiating for a scarce skill.
 
 ## Base salary is only part of the paycheck
 
@@ -110,7 +110,7 @@ One piece of context should frame the whole conversation: in the GDC 2025 survey
 
 ## Tools worth using
 
-Documented wins are negotiating leverage, so keep your own production records even when your studio mandates a tool. [Notion](https://www.notion.so) and [Linear](https://linear.app) both work well for a personal log of shipped milestones and outcomes.
+Documented wins are negotiating power, so keep your own production records even when your studio mandates a tool. [Notion](https://www.notion.so) and [Linear](https://linear.app) both work well for a personal log of shipped milestones and outcomes.
 
 For grounding, two books earn their place on a producer's shelf: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell for design fundamentals that make you harder to underpay, and *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)* by Jason Schreier for an honest look at what production really looks like under pressure.
 

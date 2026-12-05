@@ -29,7 +29,7 @@ You're three weeks from alpha, the build is broken, your lead programmer just we
 
 ## Communication Is the Job (Not a Soft Skill)
 
-I've seen brilliantly organized producers fail because they treated communication like a box to check. Daily standups logged, emails sent, status reports filed. The team was still confused about priorities, still making decisions in a vacuum, still building the wrong thing.
+Brilliantly organized producers can still fail when they treat communication like a box to check. Daily standups logged, emails sent, status reports filed. Yet the team stays confused about priorities, keeps making decisions in a vacuum, and keeps building the wrong thing. To test your own setup, ask a few team members what the top priority is this week. If the answers differ, the process is producing paperwork, not communication.
 
 Real communication means creating clarity under pressure. Walk over to that programmer instead of waiting for Slack. Know which conversation needs to happen in person, which one needs to be written down so there's a record, and which one just needs a quick answer so work can continue.
 
@@ -41,7 +41,7 @@ Most failed games don't die from bad ideas. They die from scope creep that nobod
 
 Practically speaking, maintain a living scope document that the whole team can see. Not a locked PDF. A shared, updated list of features with clear status: shipped, in progress, cut, deferred. When a new idea comes up (and it will, every week), the question isn't "is this a good idea?" It's "what does this trade for?"
 
-I've worked with directors who genuinely believed they could add a crafting system in month eight of a twelve-month project. The producer's job in that moment isn't to say yes and quietly die inside. It's to show, with actual data, what that decision costs. Numbers kill bad arguments faster than opinions ever will.
+Say a director believes they can add a crafting system in month eight of a twelve-month project. The producer's job in that moment isn't to say yes and quietly die inside. It's to show, with actual data, what that decision costs. Numbers kill bad arguments faster than opinions ever will.
 
 ## Risk Management Before the Crisis Hits
 
@@ -60,7 +60,7 @@ This table lives in your project management tool, gets reviewed at every milesto
 
 ## Knowing Your Tools Without Being Enslaved to Them
 
-Good producers know their way around **Jira**, **Flow Production Tracking** (formerly ShotGrid), **Notion**, **Confluence**, or whatever system the team uses. They're not religious about any of them. The tool serves the process, not the other way around. I've watched producers spend more time building beautiful dashboards than actually talking to their team. The dashboard can't tell you that your senior designer is burned out.
+Good producers know their way around **Jira**, **Flow Production Tracking** (formerly ShotGrid), **Notion**, **Confluence**, or whatever system the team uses. They're not religious about any of them. The tool serves the process, not the other way around. A producer who spends more time building beautiful dashboards than talking to the team is a common failure pattern. The dashboard can't tell you that your senior designer is burned out.
 
 For book recommendations: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell isn't a producer book, but every producer should read it to understand how designers think. *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith is the most practical production methodology book specific to games. For practice questions on all of these skills, see [game producer interview questions](/posts/interview-questions-for-game-producer-roles/).
 
@@ -72,4 +72,4 @@ This gets underweighted. Good producers spend real time on team health. Not team
 
 Sustainable pace isn't a nice-to-have. It's a retention strategy, a quality strategy, and honestly a schedule strategy. Teams that crunch hard in month four of twelve will be running on empty by month ten, right when you need them most. That's not theory. That's how human bodies work.
 
-The best producers I've worked with share one trait: they make the team feel like the project is under control even when it isn't quite yet. That's not false confidence. It's about being the person who has actually thought through the contingencies, who knows where the bodies are buried, and who shows up prepared. That combination of genuine care for the team and rigorous attention to what's real is harder to develop than any tool skill, and it's what makes a producer genuinely irreplaceable.
+The best producers share one trait: they make the team feel like the project is under control even when it isn't quite yet. That's not false confidence. It's about being the person who has actually thought through the contingencies, who knows where the bodies are buried, and who shows up prepared. That combination of genuine care for the team and rigorous attention to what's real is harder to develop than any tool skill, and it's what makes a producer genuinely irreplaceable.
