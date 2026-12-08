@@ -1,8 +1,8 @@
 ---
-title: "How to Build a Game Development Roadmap (From Concept to Launch)"
+title: "Game Development Roadmap: How to Build One (With Template)"
 date: 2026-06-12T11:58:23.150495+00:00
 draft: false
-description: "How to build a game development roadmap that holds up: milestone gates, the vertical slice, scope decisions, certification windows, and live-service content plans."
+description: "How to build a game development roadmap that holds up, with a milestone template: gates, the vertical slice, scope decisions, certification windows, and live-service content plans."
 image: "/img/heroes/7964147.jpg"
 categories: ["project management"]
 tags: ["build", "game", "development", "roadmap"]
@@ -29,7 +29,7 @@ faqs:
     a: "At minimum: major milestones with written definitions, milestone dates, the critical path, a rough capacity map, and known external dependencies such as platform submission deadlines. Leave out individual task assignments, weekly granularity, and speculative features that have not been decided."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-08
 ---
 A game development roadmap is a milestone-based plan that shows where the project is going and how you will know you have arrived: First Playable, Vertical Slice, Alpha, Beta, and Gold, each with a concrete definition, plus the scope decisions, certification windows, and post-launch content plans around them. Most roadmaps fail because they are either dishonestly optimistic or so vague they're useless.
 
@@ -70,6 +70,23 @@ The major milestones with their concrete definitions. Dates attached to mileston
 What the roadmap should *not* contain at this level: individual task assignments, daily or weekly granularity, speculative features without a decision made, or a final ship date before you've completed your Vertical Slice. That last one is uncomfortable when publishers or bosses want a date. The honest answer is that you can give a target window, but committing to a specific ship date before you know your game works is how you end up in a death march.
 
 To turn milestones into dates quickly, the [game development schedule planner](/game-development-schedule-planner/) builds phases, milestone gates, buffer and platform deadlines from a target launch date, and exports them to your calendar.
+
+## Game development roadmap template
+
+Copy this structure into whatever tool your team uses. Each row is a milestone gate, and the exit criteria are what make it a roadmap rather than a wish list. The order follows the usual path from concept to launch; the right duration for each phase depends on your scope and team, so set dates only after the vertical slice tells you how fast the team really works.
+
+| Milestone | Goal | Exit criteria (done means) | Key decision at the gate |
+| --- | --- | --- | --- |
+| Concept | Agree what the game is | One-page pitch, target platforms, audience, rough budget range | Is this worth prototyping? |
+| Prototype | Prove the core loop is fun | Playable loop tested with people outside the team | Keep, change or kill the core idea |
+| Vertical slice | Prove you can make it at final quality | One short section at shipping quality, measured production speed | Lock scope, team size and target window |
+| Production | Build the content and features | Feature-complete and content-complete builds on schedule | What to cut if the schedule slips |
+| Alpha | Everything in, nothing polished | All features playable end to end | Begin the bug-fixing and balance phase |
+| Beta | Stable and content-locked | No new features; bug count trending down | Is the build ready for certification? |
+| Certification and gold | Pass platform requirements | Platform submissions passed, release build approved | Final launch date |
+| Launch and live | Ship and support | Day-one patch, first post-launch update in production | Content roadmap for the first seasons |
+
+For the certification row, the [console certification checklist](/console-certification-checklist/) lists what platform holders test, and the [schedule planner](/game-development-schedule-planner/) turns these gates into dates.
 
 ## Scope: the conversation nobody wants to have
 

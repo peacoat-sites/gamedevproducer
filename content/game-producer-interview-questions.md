@@ -1,13 +1,13 @@
 ---
-title: "Game Producer Interview Questions: 40 With Answer Guides"
+title: "Game Producer and Game Developer Interview Questions: 50 With Answer Guides"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-11-26
+lastmod: 2026-12-08
 slug: "game-producer-interview-questions"
 categories: ["careers"]
 tool: true
 app_category: "EducationalApplication"
-description: "40 game producer interview questions by level and topic, each with what it tests, what a strong answer covers, red flags and likely follow-ups."
+description: "50 game producer and game developer interview questions by level and topic, each with what it tests, what a strong answer covers, red flags and likely follow-ups."
 image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
@@ -34,7 +34,7 @@ Game producer interviews are mostly scenario questions. The interviewer describe
 
 <!--more-->
 
-This bank collects 40 of the questions that come up most often, grouped by topic and tagged by level. Each one explains what the interviewer is really testing, what a strong answer covers, the red flags that sink candidates, and the follow-up you should expect. Use the filters to focus on your level, or start practice mode and answer out loud against the clock.
+This bank collects 50 of the questions that come up most often, grouped by topic and tagged by level. Most are for producer roles; the game developer section covers programmer, designer and QA interviews, including engine questions for Unity, Unreal, Godot and GameMaker. Each one explains what the interviewer is really testing, what a strong answer covers, the red flags that sink candidates, and the follow-up you should expect. Use the filters to focus on your level, or start practice mode and answer out loud against the clock.
 
 {{< interview-bank >}}
 

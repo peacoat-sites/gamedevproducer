@@ -1,8 +1,8 @@
 ---
-title: "Game Development Grants and Tax Credits (2026): 22 Verified Programs"
+title: "Video Game Grants and Tax Credits (2026): 22 Verified Programs for Game Developers"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-11-26
+lastmod: 2026-12-08
 slug: "game-development-grants"
 categories: ["budgeting"]
 tool: true
@@ -51,9 +51,14 @@ Three questions decide most of it.
 2. **What stage are you at?** Prototype and development funds (such as the CMF Prototyping Program or Ontario's Concept Definition stream) need a different pitch from production funds, and tax credits only pay on money actually spent.
 3. **Is there a cultural or content test?** The UK credit requires certification as British by the BFI, Ireland's requires a cultural certificate, and funds like Creative Europe look for cultural and cross-border value. Engine grants check what you are building with.
 
-## What open right now looks like
+## What is open right now (December 2026)
 
-As of early October 2026: the Canada Media Fund Prototyping Program has a final closing date of November 10, 2026; the UK Games Fund is taking expressions of interest for its Content Fund; and Germany's federal games funding call is open, with about €125 million available in 2026. Epic MegaGrants is between cycles, with 2026's second-cycle decisions due December 7 to 11. Tax credits such as the UK VGEC, Ireland's Section 481A and Australia's DGTO are always available to qualifying studios.
+- **Epic MegaGrants:** decisions on the 2026 second cycle were due December 7 to 11. Since 2025 the program accepts applications in two cycles a year, and Epic has not yet announced the 2027 dates, so watch the official MegaGrants page.
+- **Canada Media Fund Prototyping Program:** the fall 2026 deadline (November 10) has passed. The program runs a spring and a fall deadline, and the CMF usually publishes the next year's guidelines in the spring.
+- **UK Games Fund:** the Content Fund lists expressions of interest as open. The Prototype Fund's 2026 round closed on May 5.
+- **Tax credits:** the UK VGEC, Ireland's Section 481A, Australia's DGTO and the Canadian provincial credits have no application window. Qualifying studios claim them on eligible spending.
+
+Deadlines move every year, so confirm the date on the funder's own page before you plan around it.
 
 ## How to get a game development grant
 

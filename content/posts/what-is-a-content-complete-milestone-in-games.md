@@ -106,6 +106,10 @@ A practical workflow that works: assign a "CC tracker owner" in the final four w
 
 Automation helps here. Build scripts can check your content list against what is actually in the build and flag missing or unreferenced assets; in Unreal, for example, the Asset Registry can be queried for exactly this. Set it up before the final content push, not during it.
 
+## Content complete vs. a content roadmap
+
+The two terms sound alike but mean different things. Content complete is a milestone during development: every planned asset is in the build. A content roadmap is the plan for what a game releases after launch, such as seasons, events and updates, and when. See [content roadmaps](/posts/how-to-build-a-game-development-roadmap/#content-roadmaps-planning-what-ships-after-launch) in the roadmap guide for how to build one.
+
 ## Sources
 
 - [Game Developer postmortems archive](https://www.gamedeveloper.com/): first-person accounts from shipped projects, including how teams defined, and missed, their milestone gates.
