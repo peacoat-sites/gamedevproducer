@@ -1,10 +1,58 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "count": 36,
   "items": [
     {
+      "source": "Game Developer",
+      "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Game Developer",
+      "title": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+      "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
+      "date": "2026-12-08"
+    },
+    {
       "source": "GamesIndustry.biz",
-      "title": "UK Government launches enquiry into the state of the games industry",
+      "title": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
+      "url": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
+      "url": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+      "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+      "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Bonfire Studios will close almost immediately after the release of its debut game",
+      "url": "https://gameworldobserver.com/2026/12/08/bonfire-studios-will-close-almost-immediately-after-the-release-of-its-debut-game",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "UK Parliament launches inquiry into the state of the games industry",
       "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
       "date": "2026-12-07"
     },
@@ -60,36 +108,6 @@
       "source": "GamesIndustry.biz",
       "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
       "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
-      "date": "2026-12-04"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
-      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
-      "date": "2026-12-04"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Activision acquires Methodical Games to lead development on next Halo title",
-      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
-      "date": "2026-12-04"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
-      "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
-      "date": "2026-12-04"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
-      "url": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-      "date": "2026-12-04"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
-      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
       "date": "2026-12-04"
     },
     {
@@ -159,18 +177,6 @@
       "date": "2026-12-01"
     },
     {
-      "source": "Game Developer",
-      "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
-      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
-      "date": "2026-12-01"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
-      "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
-      "date": "2026-12-01"
-    },
-    {
       "source": "Game World Observer",
       "title": "Valve has canceled the February “Steam Next Fest”",
       "url": "https://gameworldobserver.com/2026/12/01/valve-has-canceled-the-february-steam-next-fest",
@@ -211,12 +217,6 @@
       "title": "Epic Games will abandon blueprints right at the launch of Unreal Engine 6",
       "url": "https://gameworldobserver.com/2026/11/23/epic-games-will-abandon-blueprints-right-at-the-launch-of-unreal-engine-6",
       "date": "2026-11-23"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "Almost all indicators are in the negative — and more from Ubisoft’s report",
-      "url": "https://gameworldobserver.com/2026/11/20/almost-all-indicators-are-in-the-negative-and-more-from-ubisofts-report",
-      "date": "2026-11-20"
     }
   ]
 }
