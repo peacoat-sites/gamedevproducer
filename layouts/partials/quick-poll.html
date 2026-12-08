@@ -1,137 +1,59 @@
-{{- /* Steam Wishlist to Sales Estimator */ -}}
-<div class="swse-wrap" style="margin:30px 0;border:1px solid var(--border);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums">
-  <div style="padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem">Steam Wishlist to First-Week Sales Estimator</div>
-  <div style="padding:20px">
-    <p style="margin:0 0 4px;color:var(--muted);font-size:.88rem;font-style:italic">Built on GameDiscoverCo's published conversion benchmarks for recent Steam launches. Not official Valve data, and real results vary by more than 10x between games.</p>
-    <p style="margin:0 0 18px;color:var(--muted);font-size:.95rem">Enter your expected wishlists at launch to project first-week and first-month sales.</p>
-
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:18px">
-      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
-        Wishlists at launch
-        <input id="swse-wl" type="number" min="0" value="10000" placeholder="e.g. 10000" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-      </label>
-      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
-        Launch price ($)
-        <input id="swse-price" type="number" min="0" step="0.01" value="14.99" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-      </label>
-      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
-        Release type
-        <select id="swse-release" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-          <option value="full" selected>Full release</option>
-          <option value="ea">Early Access</option>
-        </select>
-      </label>
-    </div>
-
-    <button id="swse-btn" style="width:100%;padding:14px;background:var(--accent);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.01em">Estimate Sales</button>
-
-    <div id="swse-results" style="display:none;margin-top:20px">
-      <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px">Typical launch (the benchmark median)</div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
-          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Week-one units</span>
-          <span id="swse-r-units" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
-        </div>
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
-          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Week-one gross</span>
-          <span id="swse-r-gross" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
-        </div>
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
-          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Your net, week one</span>
-          <span id="swse-r-net" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
-        </div>
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
-          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Your net, month one</span>
-          <span id="swse-r-month" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
-        </div>
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
-          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Your net, year one</span>
-          <span id="swse-r-year" style="display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
-        </div>
-      </div>
-
-      <div style="margin-top:20px;overflow-x:auto">
-        <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px">Weak, typical and strong launches</div>
-        <table style="width:100%;border-collapse:collapse;font-size:13px">
-          <thead>
-            <tr style="background:var(--surface2)">
-              <th style="text-align:left;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Scenario</th>
-              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Sales per wishlist</th>
-              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Week-one units</th>
-              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Net, week one</th>
-              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Net, month one</th>
-            </tr>
-          </thead>
-          <tbody id="swse-scen-body"></tbody>
-        </table>
-      </div>
-
-      <div style="margin-top:20px;overflow-x:auto">
-        <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px">What other wishlist counts would mean at your price (typical launch)</div>
-        <table style="width:100%;border-collapse:collapse;font-size:13px">
-          <thead>
-            <tr style="background:var(--surface2)">
-              <th style="text-align:left;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Wishlists</th>
-              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Week-one units</th>
-              <th style="text-align:right;padding:10px 12px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border)">Net, week one</th>
-            </tr>
-          </thead>
-          <tbody id="swse-bench-body"></tbody>
-        </table>
-      </div>
-
-      <p style="margin:16px 0 0;font-size:12px;color:var(--muted);line-height:1.55">Typical uses GameDiscoverCo's median first-week ratio: 0.10 sales per wishlist for games priced above $10, and 0.15 at $10 or less. Weak and strong launches are half and double the median. Early Access is about a third lower. Month one is about 1.25x week one, and year one is the median 2.46x week-one revenue. Net is after Valve's 30% share and an 8% refund allowance, before sales tax, regional pricing and any publisher split. Free-to-play games are not modeled, because wishlists convert to downloads rather than sales.</p>
-    </div>
+{{ with .Site.Data.poll }}
+{{ $votes := apply .options "index" "." "votes" }}
+<div class="widget qp" data-qp data-votes="{{ delimit $votes "," }}">
+  <div class="widget-title">Quick Poll</div>
+  <p class="qp-q">{{ .question }}</p>
+  <div class="qp-opts">
+    {{ range $i, $o := .options }}
+    <button type="button" class="qp-opt" data-qp-i="{{ $i }}"><span class="qp-label">{{ $o.label }}</span><span class="qp-bar"><span class="qp-fill"></span></span><span class="qp-pct"></span></button>
+    {{ end }}
   </div>
+  <p class="qp-total" style="display:none"></p>
 </div>
-
 <style>
-#swse-btn:hover{opacity:.9}
-#swse-wl:focus,#swse-price:focus,#swse-release:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
-#swse-scen-body tr:nth-child(even),#swse-bench-body tr:nth-child(even){background:var(--surface2)}
-#swse-scen-body td,#swse-bench-body td{padding:9px 12px;border-bottom:1px solid var(--border)}
-#swse-scen-body td+td,#swse-bench-body td+td{text-align:right}
-#swse-scen-body small{display:block;color:var(--muted);font-size:11px}
+.qp .qp-q{font-weight:600;font-size:.92rem;margin:0 0 10px;line-height:1.45}
+.qp .qp-opts{display:flex;flex-direction:column;gap:7px}
+.qp .qp-opt{display:flex;align-items:center;gap:8px;width:100%;padding:8px 10px;border:1px solid var(--border,#d6d3d1);border-radius:8px;background:#fff;cursor:pointer;font-size:.84rem;color:inherit;text-align:left}
+.qp .qp-opt:hover{border-color:var(--accent,#4338ca)}
+.qp .qp-opt.qp-done{cursor:default}
+.qp .qp-opt.qp-mine{border-color:var(--accent,#4338ca)}
+.qp .qp-label{flex:0 0 46%;line-height:1.3}
+.qp .qp-bar{flex:1;height:8px;border-radius:4px;background:var(--surface2,#f1f5f9);overflow:hidden;display:none}
+.qp .qp-fill{display:block;height:100%;width:0;border-radius:4px;background:var(--accent,#4338ca);transition:width .6s ease}
+.qp .qp-pct{flex:0 0 34px;font-size:.78rem;font-weight:700;text-align:right;display:none}
+.qp .qp-opt.qp-done .qp-bar,.qp .qp-opt.qp-done .qp-pct{display:block}
+.qp .qp-total{margin:9px 0 0;font-size:.78rem;color:var(--muted,#64748b)}
 </style>
-
 <script>
 (function(){
-  var SCEN=[
-    {k:'Weak launch',d:'Mixed reviews, little outside visibility',m:0.5},
-    {k:'Typical launch',d:'The benchmark median',m:1},
-    {k:'Strong launch',d:'Very positive reviews, press and creator coverage',m:2}
-  ];
-  var TIERS=[1000,5000,10000,25000,50000,100000];
-  var STEAM_NET=0.70*0.92, MONTH=1.25, YEAR=2.46;
-
-  function fmt(n){return'$'+Math.round(n).toLocaleString();}
-  function fmtN(n){return Math.round(n).toLocaleString();}
-  function ratio(price,rel){var r=price>10?0.10:0.15;return rel==='ea'?r*0.67:r;}
-
-  document.getElementById('swse-btn').addEventListener('click',function(){
-    var wl=Math.max(0,parseInt(document.getElementById('swse-wl').value)||0);
-    var price=Math.max(0,parseFloat(document.getElementById('swse-price').value)||0);
-    var r=ratio(price,document.getElementById('swse-release').value);
-    var units=wl*r,net=units*price*STEAM_NET;
-
-    document.getElementById('swse-r-units').textContent=fmtN(units);
-    document.getElementById('swse-r-gross').textContent=fmt(units*price);
-    document.getElementById('swse-r-net').textContent=fmt(net);
-    document.getElementById('swse-r-month').textContent=fmt(net*MONTH);
-    document.getElementById('swse-r-year').textContent=fmt(net*YEAR);
-
-    document.getElementById('swse-scen-body').innerHTML=SCEN.map(function(s){
-      var u=wl*r*s.m,n=u*price*STEAM_NET;
-      return '<tr><td><strong>'+s.k+'</strong><small>'+s.d+'</small></td><td>'+(r*s.m).toFixed(3)+'</td><td>'+fmtN(u)+'</td><td>'+fmt(n)+'</td><td>'+fmt(n*MONTH)+'</td></tr>';
-    }).join('');
-    document.getElementById('swse-bench-body').innerHTML=TIERS.map(function(t){
-      var u=t*r;return '<tr><td>'+t.toLocaleString()+'</td><td>'+fmtN(u)+'</td><td>'+fmt(u*price*STEAM_NET)+'</td></tr>';
-    }).join('');
-
-    document.getElementById('swse-results').style.display='block';
-  });
+  var el=document.querySelector('[data-qp]');if(!el)return;
+  var votes=el.getAttribute('data-votes').split(',').map(Number);
+  var key='qp:'+location.hostname;
+  function show(picked){
+    var total=0,v=votes.slice();
+    if(picked>=0&&picked<v.length)v[picked]+=1;
+    v.forEach(function(n){total+=n});
+    el.querySelectorAll('.qp-opt').forEach(function(b,i){
+      b.disabled=true;b.classList.add('qp-done');
+      if(i===picked)b.classList.add('qp-mine');
+      var pct=Math.round(v[i]*100/total);
+      b.querySelector('.qp-pct').textContent=pct+'%';
+      requestAnimationFrame(function(){b.querySelector('.qp-fill').style.width=pct+'%'});
+    });
+    var t=el.querySelector('.qp-total');
+    t.textContent=total.toLocaleString()+' reader votes';
+    t.style.display='block';
+  }
+  var prev=null;try{prev=localStorage.getItem(key)}catch(e){}
+  if(prev!==null&&prev!==''){show(parseInt(prev,10));return;}
+  el.querySelectorAll('.qp-opt').forEach(function(b){b.addEventListener('click',function(){
+    var i=parseInt(b.getAttribute('data-qp-i'),10);
+    try{localStorage.setItem(key,String(i))}catch(e){}
+    show(i);
+  })});
 })();
 </script>
+{{ end }}
 <style>/* dark-mode: light widget boxes re-tinted from the dark surface */
 @media (prefers-color-scheme: dark) {
   :root body .qp .qp-opt { background: color-mix(in srgb, #fff 10%, var(--surface)) !important; border-color: var(--border); }
