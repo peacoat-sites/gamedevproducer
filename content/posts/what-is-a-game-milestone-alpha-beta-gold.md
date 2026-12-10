@@ -27,7 +27,7 @@ faqs:
    a: "Going gold means the game has passed certification and is approved for manufacturing (for physical copies) or store submission (for digital). It does not mean the game is bug-free, only that it meets the minimum quality bar for release on its target platforms. Many games have a day-one patch already queued by this point."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 ---
 You're three months into production on a mid-sized mobile RPG when the publisher emails asking for your Alpha build delivery date. Your lead programmer looks at you. Your art director looks at you. You look at the calendar. Nobody in the room agrees on what "Alpha" actually means, and now you're negotiating a contractual deadline against a definition your team has never formally discussed. This happens constantly, and it costs studios real money.
 
@@ -40,6 +40,10 @@ Milestone gates aren't just vocabulary. They're contractual triggers. Many publi
 Beyond the money, milestone definitions drive sprint planning, staffing decisions, and QA scope. A team that treats Alpha as "all features in, even if broken" will staff and schedule completely differently than a team that treats it as "playable vertical slice." Neither interpretation is universally wrong. The problem is operating without a shared definition.
 
 Get this locked down in your production bible before you sign anything. If you're already signed and this is fuzzy, call a definition meeting this week.
+
+{{< take >}}
+In textbook terms, alpha means feature complete and content complete means all content is in. On real teams, both usually mean "complete except for an agreed list of exceptions." What makes the milestone useful is that the list is written down and each item has an owner. Content complete often still includes placeholder audio, unfinished localization and art that isn't final. That's fine if every discipline knows it. Agree on exit criteria for each discipline with your leads at the start of the phase, so the label means the same thing to engineering, art and QA. On a live game, you run a smaller version of the whole cycle every season.
+{{< /take >}}
 
 ## Pre-Alpha: The Work Nobody Talks About
 

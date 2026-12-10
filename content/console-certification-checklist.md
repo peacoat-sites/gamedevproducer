@@ -2,7 +2,7 @@
 title: "Console Certification Checklist: PlayStation, Xbox, Nintendo"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 slug: "console-certification-checklist"
 categories: ["production"]
 tool: true
@@ -45,6 +45,10 @@ A pre-cert pass is a deliberate internal test of your build against the platform
 4. **Test every hardware model and mode** you list on the store: base and upgraded consoles, digital editions, handheld and docked.
 5. **Log failures against the requirement they break**, with reproduction steps, and verify every fix on a fresh build.
 6. **Submit with complete paperwork.** Missing forms, wrong version numbers and asset errors delay submissions that would otherwise pass.
+
+{{< take >}}
+The late-stage surprise is usually not one big bug. It's the platform edge cases nobody hits in normal playtesting: suspend and resume, a controller disconnecting mid-match, switching accounts, child-account permissions, and losing the network during a session. Run a full pre-cert pass against the TRC, XR or Lotcheck list by alpha, not after content lock. Treat every requirement as a ticket with an owner. Also schedule at least one resubmission as if you know you'll need it. Each failed submission can cost days or weeks in the queue, and that time comes out of your launch window.
+{{< /take >}}
 
 ## How do PlayStation, Xbox and Nintendo certification differ?
 

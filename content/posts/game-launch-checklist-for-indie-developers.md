@@ -27,7 +27,7 @@ faqs:
    a: "Lock your build 24 hours before release and avoid pushing new builds unless something is critically broken. Have a patch ready in case a serious issue appears, and queue your social posts, Discord announcement and any stream in advance. Then monitor your Steam discussion page and community channels closely for the first 48 hours."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 ---
 A game launch checklist for indie developers comes down to four things: a Steam page that is live early, a press kit and outreach to creators, technical testing on clean hardware, and a planned launch day and first 72 hours. The 90-day countdown table below puts each task on a timeline. Most indie games don't fail because they're bad games. They fail because they launched badly. Genuinely good games can sell a handful of copies at launch when the developer treats "upload to Steam and post on social media" as a release strategy. The game sits there, invisible, while the developer refreshes the sales dashboard in quiet despair. The pattern is consistent: the game was fine, sometimes great, but the launch infrastructure was completely missing. A checklist won't save a bad game, but the absence of one has killed plenty of good ones. Knowing your target matters too: the [Steam wishlist calculator](/steam-wishlist-to-sales/) turns a wishlist count into a realistic launch-week sales estimate.
 
@@ -55,6 +55,10 @@ During the 90-day window, focus on this:
 - **Set up community spaces** -- a Discord server, a subreddit, or somewhere consistent where people can ask questions
 
 For managing this runway, consider **Trello** or **Notion** with a launch calendar board. Notion's game development templates work particularly well because you can link your asset tracker, press contacts, and milestones in one place. If you want something purpose-built, **HackerNoon's GameTrack** spreadsheet templates are solid and free.
+
+{{< take >}}
+A good run of show is a minute-by-minute timeline with an owner for every step. It also needs clear go/no-go checkpoints, a communication channel for every group involved and on-call rotations already staffed. The one thing I always include is rollback and abort triggers agreed in advance, with one named person who makes the call. Making that decision at 2 a.m. during an incident is how small problems become outages. I'd also write the player-facing messages ahead of time, for both the good outcome and the bad one.
+{{< /take >}}
 
 ## The Store Page Checklist That Actually Converts
 

@@ -27,7 +27,7 @@ faqs:
    a: "In the estimates above, a Director of Production earns roughly $110K or more at an indie studio, $170K to $220K at a mid-size studio, and $220K to $400K or more in total compensation at a AAA studio. Bonus and equity at large companies account for much of the top end."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 ---
 You just got an offer for an Associate Producer role and the number feels low. Or you are a Senior Producer watching your LinkedIn fill with job posts that never list a salary. Either way, you are trying to find out what this job actually pays, and almost nobody in games likes to say the number out loud. Both sides of the table matter here: the person negotiating their own pay and the hiring manager making offers. Here is the real picture, built from public salary data and from how studios typically handle compensation.
 
@@ -44,6 +44,10 @@ Pull "game producer salary" from three sources and you get three very different 
 That is a spread of more than two to one for the same job title, and self-reported total compensation at large studios runs higher still. It is not measurement noise. It is the single most important thing to understand about producer pay: the word "Producer" means almost nothing on its own. What you earn is set by three things the averages bury: the size of the studio, the level of the role, and whether the game makes money once or makes money every day it stays live.
 
 The last one is the one people miss.
+
+{{< take >}}
+Negotiate the level before the number. Your level sets your pay band and how people see your scope for years, so it matters more than the starting offer inside that band. Bring evidence that you already work at the level you're asking for: work across teams, relationships with outside partners, size of the team. In your first few 1:1s, ask what the next level looks like and what evidence a promotion would need, then get that in writing.
+{{< /take >}}
 
 ## Live service is where the money is, and where producers get paid like directors
 

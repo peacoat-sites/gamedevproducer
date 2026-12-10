@@ -23,7 +23,7 @@ faqs:
    a: "You're hitting milestones. Team morale isn't declining. You're not shipping crunch regularly. You can see what's blocking progress. You can add new features without cascading failures. If those things are true, your process is working. The goal isn't perfect agile. It's shipping better games with sustainable practices. If your process gets you there, it's working. If it doesn't, change it."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-10
 ---
 You're three weeks into sprint planning, and your tech lead just told you that the animation system needs a complete rebuild. Your art director says they can work around it. Your marketing team says you've already committed to a vertical slice demo next month. Your lead producer looks at you like you're supposed to have an answer. This is where agile meets reality in game development, and it's rarely as clean as the textbooks suggest.
 
@@ -52,6 +52,10 @@ Code work in games is also less predictable than in typical software. You're not
 Then there's the external constraint that most game teams can't escape: publisher milestones. You need a playable demo for Gamescom in 14 weeks. You need alpha content lock in 20 weeks. These aren't negotiable. So pure Scrum's "we commit to whatever fits in the sprint" model breaks down when you have hard external deadlines that feed backward into what you can actually commit to.
 
 Finally, game teams are cross-disciplinary in a way that software teams usually aren't. When you try to put artists and engineers in the same sprint with the same velocity tracking, you create friction. Their dependencies aren't linear. Their estimation methods are different. Their definitions of "done" often conflict.
+
+{{< take >}}
+Scrum works well for feature teams whose work splits into small pieces and gets quick feedback, such as gameplay systems, online services and UI. It breaks down with long-lead art and content pipelines, outside dependencies like platform cert or partners, and fixed launch dates. A sprint that meets its "definition of done" still isn't shippable on console. Most healthy studios I've seen run a hybrid. Teams use Scrum internally, content and live work run on Kanban, and a milestone plan sits on top that leadership can actually commit to.
+{{< /take >}}
 
 ## Sprint Length and Structure for Games
 

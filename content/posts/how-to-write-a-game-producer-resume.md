@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Game Producer Resume That Gets Interviews (With Examples)"
 date: 2026-07-19T10:05:45.792249+00:00
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 draft: false
 description: "Learn what game studios want to see on your producer resume, including essential skills, metrics, and formatting tips to land interviews."
 image: "/img/heroes/27559482.jpg"
@@ -51,6 +51,10 @@ Put your shipped titles in a dedicated section near the top, before your full wo
 You're probably thinking "but what if the numbers aren't public?" Use whatever you legitimately know. Internal metrics you have access to are fine. "Shipped to 1.4M installs on iOS/Android" is real. "Contributing to a franchise with $200M lifetime revenue" is real if you can verify it. Don't invent numbers. You'd be surprised how often [hiring managers](/posts/portfolio-tips-for-aspiring-game-producers/) know the actual figures and will notice a discrepancy.
 
 A clean, specific shipped-titles section can move a candidate up a shortlist on its own, because many candidates bury their credits in work history bullets that take digging to find.
+
+{{< take >}}
+I stop on a resume that shows outcomes and scale: what shipped, how many people it reached, how big the team was, and what changed because this person was there. I skip resumes that list duties and tools, like "ran standups" or "managed Jira," with no results. Every producer does those things, so they don't tell me how you think. Typos are a quiet dealbreaker too, because attention to detail is the job.
+{{< /take >}}
 
 ## The Work History: Stop Describing, Start Proving
 

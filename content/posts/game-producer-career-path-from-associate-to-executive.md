@@ -23,7 +23,7 @@ faqs:
     a: "'The Goal' by Goldratt is the classic for understanding constraint theory and project management. 'Radical Candor' by Kim Scott is useful for the people side. 'The Phoenix Project' applies manufacturing concepts to software. For game-specific learning, look for courses on production methodology, and more importantly, spend time in your actual game's pre-production and production phases. Real projects teach you more than any book. Tools like Asana, monday.com and Atlassian (for Jira) have free learning paths for their platforms, which is time well spent."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-10
 ---
 
 You've been promoted to Associate Producer. Your first week, someone asks you to "own" the art schedule. You nod, open a spreadsheet, and realize you have no idea what you're actually supposed to do. Sound familiar?
@@ -55,6 +55,10 @@ Spend time with your team's technical people. Ask an engineer why a feature took
 Find a mentor. Ideally your direct manager or another Senior Producer at your studio. Have real conversations about what you're learning. Ask for feedback on your first risk assessments, your first difficult team conversation, your first missed date. Feedback loops accelerate you way faster than just clocking time.
 
 Here's something practical: [build a production toolkit now](/posts/best-project-management-tools-for-game-studios/). Tools like Jira, Monday.com, or Asana become extensions of your thinking. Whatever your studio uses, get fluent early. Learn the automation. Build templates. It seems boring, but fluency here saves you dozens of hours a month once you're running bigger projects.
+
+{{< take >}}
+What made the jump work was translating my experience into games terms instead of starting over. Client management became stakeholder management, SaaS release cycles became live-ops cadence, and analytics dashboards became player KPIs. Platform and social features were my way in, because studios value that experience and few game-only candidates have it. If you're trying the same move, look at the adjacent roles first: platform, online services, tools and live ops. Talk about player outcomes, not process. And keep playing and shipping small things so you understand the craft.
+{{< /take >}}
 
 ## Senior Associate to Coordinator: The 2-3 Year Inflection
 

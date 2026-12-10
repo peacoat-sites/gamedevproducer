@@ -2,7 +2,7 @@
 title: "Game Producer and Game Developer Interview Questions: 50 With Answer Guides"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-12-08
+lastmod: 2026-12-10
 slug: "game-producer-interview-questions"
 categories: ["careers"]
 tool: true
@@ -37,6 +37,10 @@ Game producer interviews are mostly scenario questions. The interviewer describe
 This bank collects 50 of the questions that come up most often, grouped by topic and tagged by level. Most are for producer roles; the game developer section covers programmer, designer and QA interviews, including engine questions for Unity, Unreal, Godot and GameMaker. Each one explains what the interviewer is really testing, what a strong answer covers, the red flags that sink candidates, and the follow-up you should expect. Use the filters to focus on your level, or start practice mode and answer out loud against the clock.
 
 {{< interview-bank >}}
+
+{{< take >}}
+My favorite question is: "Tell me about a time you had to cut something someone cared about." A great answer is specific. It covers what information they used, whom they talked to first, how they explained the decision and what they'd do differently next time. They own the result and don't make anyone the villain. A weak answer blames someone else or ends with "so we crunched."
+{{< /take >}}
 
 ## How to structure an answer
 

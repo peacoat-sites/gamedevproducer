@@ -33,7 +33,7 @@ description: "1:1 coaching, portfolio reviews, and mock interviews with Stephen 
 <div class="cw">
 
 <div class="cw-hero">
-  <img src="/img/authors/stephen-brenish.jpg" alt="Stephen Brenish">
+  <img src="/img/authors/stephen-brenish-2026.jpg" alt="Stephen Brenish">
   <div>
     <h1>Get straight answers about game production from someone in the room.</h1>
     <p class="lede">Most advice about breaking into game production is written by people who have never shipped a game. I have spent 14+ years doing the job, and I will give you the direct, specific feedback that a generic article can't.</p>

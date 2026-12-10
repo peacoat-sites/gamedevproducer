@@ -23,7 +23,7 @@ faqs:
    a: "Notion is genuinely good for this and costs nothing. It handles documents, embedded spreadsheets, links to build demos, and looks clean enough to share. If you want something more formal, a PDF sent via email still works fine. Don't overthink the tool."
  - q: "How do I show production skills if I've never been officially the producer on a project?"
    a: "Look at what you actually did. Did you run standups? Track tasks? Write a post-mortem? Coordinate with an audio contractor? Any of those is producer work. Retroactively document it clearly and own the contribution. A lot of people have been producing without the title. The portfolio is where you name it."
-lastmod: 2026-10-06
+lastmod: 2026-12-10
 ---
 Almost every aspiring game producer has the same question, and few phrase it right. They ask "what should I put in my portfolio?" when the real question is "what does a hiring producer actually need to see before they'll trust me with a team and a budget?" Those are very different questions, and answering the second one changes everything about how you build your portfolio.
 
@@ -38,6 +38,10 @@ Producing is about getting a team to ship something together, on time, without d
 So a portfolio with only finished games and GDDs is missing the most important evidence. Show a sprint board. Show a post-mortem you wrote. Show the Slack message you sent when the scope was blowing out and the team needed to cut a feature. Documentation of process beats polished screenshots almost every time.
 
 The concrete stuff that actually works: milestone tracking spreadsheets (anonymized if needed), risk registers, project retrospectives, team communication artifacts, production schedules. If you've been using Jira, Confluence, Notion, or Codecks to manage even a student project, export something meaningful from it and put it in front of people.
+
+{{< take >}}
+Finish something small and show how you produced it, not only the game. A game jam entry, a mod, a UEFN island or a small itch.io release all count if you scoped and shipped it. Next to it, show the production work behind it: the schedule, the risk list, what you cut and why, and an honest postmortem. A one-page breakdown of how a live game handles its update cadence also tells me a lot about how you think.
+{{< /take >}}
 
 ## The Student Project Problem (and How to Work Around It)
 

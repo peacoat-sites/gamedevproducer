@@ -27,7 +27,7 @@ faqs:
     a: "After Content Complete, and once the game is also Feature Complete, development moves into Alpha and then Beta, where testing and bug fixing take over. Some studios skip a separate Alpha and go straight to Beta. The final step is Gold, the build that ships."
   - q: "What counts as content in a game?"
     a: "Content is everything that runs on top of the game's systems: levels, maps, cutscenes, characters, enemies, weapons, items, voice-over, music, and UI screens. Systems like combat, saving, and economy logic are features, not content. Content Complete means all of this content is present in the build, even if it is still rough."
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 ---
 
 Content Complete is the milestone at which every piece of content that will ship in the game is in the build, even if it is rough, placeholder, or unpolished. It means "present," not "done." Once a game is also Feature Complete, development moves on to Alpha and then Beta, where testing and bug fixing begin in earnest. Most milestone names in game development are vague enough that five different studios will define them five different ways, and Content Complete is the one that causes the most arguments.
@@ -53,6 +53,10 @@ The distinction that matters: Content Complete does not mean "done." It means "p
 Think of it like a rough cut of a film. Every scene has been shot and dropped into the timeline. The color grade isn't done, the sound mix is rough, some performances might get replaced. But nothing is missing. You can watch the whole thing start to finish. That's Content Complete.
 
 What comes after it is Alpha (internal stability pass), then Beta (bug-fixing focus), then Gold (the build that ships). The specific naming varies by studio. Some teams skip Alpha entirely and go straight to Beta after CC. But the logic of the milestone stays the same: you can't fix and polish content that isn't there yet, so you make sure everything is there first.
+
+{{< take >}}
+In textbook terms, alpha means feature complete and content complete means all content is in. On real teams, both usually mean "complete except for an agreed list of exceptions." What makes the milestone useful is that the list is written down and each item has an owner. Content complete often still includes placeholder audio, unfinished localization and art that isn't final. That's fine if every discipline knows it. Agree on exit criteria for each discipline with your leads at the start of the phase, so the label means the same thing to engineering, art and QA. On a live game, you run a smaller version of the whole cycle every season.
+{{< /take >}}
 
 ## The Part That Trips Everyone Up
 

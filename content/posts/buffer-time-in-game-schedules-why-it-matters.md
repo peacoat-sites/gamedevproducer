@@ -1,7 +1,7 @@
 ---
 title: "Buffer Time in Game Schedules: How Much You Need and Where to Put It"
 date: 2026-07-14T10:16:42.530437+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-10
 draft: false
 description: "Why game schedules need explicit buffer, the difference between task and milestone buffer, how much to plan by phase, and how to defend buffer when leadership wants it cut."
 image: "/img/heroes/760720.jpg"
@@ -33,6 +33,10 @@ Daniel Kahneman and Amos Tversky described the planning fallacy in 1979: people 
 Buffer is not pessimism and it is not padding to hide slow work. It is calibration: the difference between the schedule you hope for and the one you are likely to get.
 
 What buffer is not: a vague fuzzy zone at the end of a milestone that everyone silently expects to be eaten by the same fire drills as last time. Real buffer is intentional, sized, and tracked separately from feature work. The moment it blends invisibly into the task list, it stops working.
+
+{{< take >}}
+I plan roughly 20 to 30% for known types of work, and more for new technology or a first-time platform. Where you put it matters more than the percentage. I put buffer in front of hard external gates like cert submission, content lock and launch, rather than spreading it across every task, where it gets quietly used up. The buffer should be visible, the producer should own it and the team should track how fast it's being used. If you're halfway through the project and most of it is gone, that's your early warning.
+{{< /take >}}
 
 ## Two kinds of buffer, in two places
 

@@ -29,7 +29,7 @@ faqs:
     a: "At minimum: major milestones with written definitions, milestone dates, the critical path, a rough capacity map, and known external dependencies such as platform submission deadlines. Leave out individual task assignments, weekly granularity, and speculative features that have not been decided."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-08
+lastmod: 2026-12-10
 ---
 A game development roadmap is a milestone-based plan that shows where the project is going and how you will know you have arrived: First Playable, Vertical Slice, Alpha, Beta, and Gold, each with a concrete definition, plus the scope decisions, certification windows, and post-launch content plans around them. Most roadmaps fail because they are either dishonestly optimistic or so vague they're useless.
 
@@ -46,6 +46,10 @@ For game development, milestones are the answer. Specific, demonstrable mileston
 The industry has fairly standard milestone gates: First Playable, Vertical Slice, Alpha, Beta, Gold. But the definitions vary wildly between studios, and if you're building a roadmap for an indie project or a smaller team, you probably don't need all of them. What you do need is a shared understanding of what each gate means *for your specific project*. Write that definition down, ideally in a real [milestone document](/posts/how-to-write-a-game-production-milestone-document/), and make it concrete. It's common for two senior developers to hold completely different mental models of what "Alpha" means, and neither is wrong by generic industry standards. They are just building different things in their heads.
 
 Define no more than four or five major milestones for a project under two years. Each one should be something you can put in front of a publisher, investor, or even just a fresh playtest group and have them understand the state of the game without you explaining it. If you need to explain why something counts as a milestone, it probably doesn't.
+
+{{< take >}}
+My rule is that every date comes with a confidence level and a named scope trade-off. I give firm dates for the next quarter, ranges for the two after that, and only themes beyond that. When a stakeholder needs a fixed date, I agree to it and put in writing, at that moment, which scope gives way if things slip. Then the conversation is about what we cut rather than whether the date was a lie.
+{{< /take >}}
 
 ## The Vertical Slice is doing a lot of heavy lifting
 

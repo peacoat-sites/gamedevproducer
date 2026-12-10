@@ -23,7 +23,7 @@ faqs:
    a: "HacknPlan is built for game development and handles milestone-based, non-ticket work better than generic tools. Notion is excellent for decision logs and research documentation. Miro or FigJam work well for visual planning sessions where the team maps dependencies between open questions. For broader production management later in the project, Shotgrid (formerly Ftrack) is the industry standard for larger teams tracking asset pipelines. For learning the underlying skills, the Game Design and Production specialization on Coursera covers phase-specific production planning in detail."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-10
 ---
 Your team just wrapped a killer prototype. The creative director is buzzing, stakeholders are nodding, and someone tapes a sprint board to the wall. Two weeks later, half the tickets are stuck in "In Progress," nobody can agree on what "done" means for a concept exploration task, and the lead designer hasn't touched the board in a week because she's busy writing a 30-page GDD that will probably change three more times before alpha. Sound familiar? That's not a discipline problem. That's Scrum colliding with a phase it was never built for.
 
@@ -34,6 +34,10 @@ Pre-production is a discovery process. You're trying to answer questions you don
 Scrum was designed for something else entirely. It assumes a stable product backlog, a clear definition of "done," and incremental delivery of working software. It works beautifully when a feature team is implementing a login system, adding weapon skins, or fixing a regression in a lighting system. The work has shape. The output is verifiable.
 
 Pre-production breaks those assumptions completely. You might spend three days building a prototype that gets thrown away on purpose. A designer might need two weeks of open-ended play research before she can write a single user story. A technical director might need to spike on three different engine approaches before the team can scope anything at all. None of that maps cleanly to a two-week sprint with defined acceptance criteria.
+
+{{< take >}}
+Scrum works well for feature teams whose work splits into small pieces and gets quick feedback, such as gameplay systems, online services and UI. It breaks down with long-lead art and content pipelines, outside dependencies like platform cert or partners, and fixed launch dates. A sprint that meets its "definition of done" still isn't shippable on console. Most healthy studios I've seen run a hybrid. Teams use Scrum internally, content and live work run on Kanban, and a milestone plan sits on top that leadership can actually commit to.
+{{< /take >}}
 
 ## The Specific Ways Scrum Fails the Phase
 

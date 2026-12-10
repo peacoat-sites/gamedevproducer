@@ -52,3 +52,21 @@ start_here:
     d: "From associate producer to executive, and what changes at each step."
 ---
 Stephen Brenish is a Lead Game Producer at Epic Games, where he oversees Fortnite and Unreal Engine feature development and manages producers and engineers across the Fortnite Gameplay/Online team. Across 14+ years in game production he has shipped and run live titles at scale, previously as a Senior Program Manager at Blizzard Entertainment and in product roles at Facebook. A Certified ScrumMaster, he founded GameDevProducer as a working handbook of the production frameworks, milestone planning, and live-ops practices he uses every day.
+
+## How I work
+
+**Why I started GameDevProducer.** Most producers learn the craft by watching others. The practical parts, like how cert works, what a run of show looks like and how to keep a roadmap honest, are rarely written down anywhere useful. I wanted a place that gives the real working answers I wish I'd had when I made the switch into games.
+
+**A typical week as a lead producer.** Early in the week I set priorities with leads and hold 1:1s with my producers. Midweek is cross-team syncs, risk reviews and calls with platform partners. When there's a release, the week is built around the run of show and on-call coverage. I end the week with a written status update and a look ahead. I protect time for writing, because a lot of the job is turning messy situations into clear decisions.
+
+**A lesson from Blizzard I still use.** Decide what success looks like before you ship. Working on social features across many titles taught me to agree on KPIs and dashboards up front. It also taught me to get teams with different priorities to agree on one definition of "working," so the post-launch discussion is about the data and not opinions.
+
+**What I'd tell myself in my first year as a producer.** You don't have to have the answers. You have to make sure the right people are working on the right question. Learn how the build gets made, write everything down and raise problems early. Your credibility comes from being reliable, not from being the smartest person in the room.
+
+**What I recommend reading.** *Agile Game Development* by Clinton Keith, *The Game Production Toolbox* by Heather Chandler, *Blood, Sweat, and Pixels* by Jason Schreier for an honest look at shipping, and *The Manager's Path* by Camille Fournier for anyone leading people. For talks, I recommend the production and postmortem sessions in the GDC Vault.
+
+## My take, on the site
+
+My own answers appear as "Stephen's take" boxes on the guides where they help most: [console certification](/posts/console-game-certification-process-for-producers/), [roadmaps](/posts/how-to-build-a-game-development-roadmap/), [milestones](/posts/what-is-a-game-milestone-alpha-beta-gold/), [resumes](/posts/how-to-write-a-game-producer-resume/), [portfolios](/posts/portfolio-tips-for-aspiring-game-producers/), [interviews](/game-producer-interview-questions/), [salary and leveling](/posts/game-producer-salary-ranges-by-studio-size-and-role/), [career path](/posts/game-producer-career-path-from-associate-to-executive/), [launch run of show](/posts/game-launch-checklist-for-indie-developers/), [Agile in games](/posts/agile-game-development-what-actually-works-in-practice/), [schedule buffer](/posts/buffer-time-in-game-schedules-why-it-matters/) and [coaching associate producers](/posts/associate-producer-game-industry-responsibilities/).
+
+*Views are my own and don't represent Epic Games.*

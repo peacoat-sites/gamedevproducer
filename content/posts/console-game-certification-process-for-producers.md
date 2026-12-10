@@ -27,7 +27,7 @@ faqs:
    a: "Yes. You need an approved developer account and access to the platform's partner portal before you can submit a build. Registration can take weeks, so start it well before you plan to submit."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 ---
 You've just hit your ship date. The build is stable, the team is exhausted, and someone in the room asks, "So how long does cert actually take?" The honest answer is: longer than you budgeted, almost certainly. Each submission takes time, turnaround varies by platform and by season, and a single failure means another round. If you didn't plan for that buffer, you're already in trouble. Console certification is the mandatory approval process where Sony, Microsoft, or Nintendo tests your game against their technical requirements before it can release on their platform. To get through it, you register as a developer, secure age ratings, build a submission-ready binary, test it against the platform's requirements, submit it through the partner portal, and fix any failures. This article is for producers who want to stop being surprised by that timeline.
 
@@ -38,6 +38,10 @@ Cert isn't a formality. It's a mandatory quality and compliance gate controlled 
 These requirements aren't arbitrary. They're designed to protect the platform experience: consistent network behavior, correct handling of system-level events like low storage or incoming calls, accessibility standards, age rating compliance, and crash-free operation across all supported hardware SKUs. Players expect a certain floor of quality when they buy from a walled-garden storefront. Certification is how the platform holder enforces it.
 
 Each platform runs its own process with its own documentation. The mechanics differ, but the stakes don't: fail, and you don't ship.
+
+{{< take >}}
+The late-stage surprise is usually not one big bug. It's the platform edge cases nobody hits in normal playtesting: suspend and resume, a controller disconnecting mid-match, switching accounts, child-account permissions, and losing the network during a session. Run a full pre-cert pass against the TRC, XR or Lotcheck list by alpha, not after content lock. Treat every requirement as a ticket with an owner. Also schedule at least one resubmission as if you know you'll need it. Each failed submission can cost days or weeks in the queue, and that time comes out of your launch window.
+{{< /take >}}
 
 ## The Cert Requirements Documents You Need to Read Before Your Pre-Alpha
 

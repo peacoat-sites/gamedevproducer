@@ -27,7 +27,7 @@ faqs:
    a: "Start top-down: set your ship date or funding runway, benchmark scope against similar games from teams of similar size, and define phase gates. Then size features, convert them to time ranges, and map them to people to see what your team can actually deliver. Your time estimate and team size together drive the budget, so a vertical slice is useful for checking both before you commit to the full production plan."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-10
 ---
 Most game development schedules are wrong the moment you finish writing them. Not slightly off: games routinely ship well past their original internal estimates, at good studios as well as bad ones. It is easy to mistake this for a discipline problem, a planning problem, or a "we just need better tools" problem. The underlying problem is a fundamental misunderstanding of what a game development schedule is supposed to do. To create one that holds up, start with the big shape of the project (ship date, scope benchmarks, phase gates), break work into features, size them as time ranges, plot them against milestones, and build buffer in at each gate. The sections below walk through each step.
 
@@ -40,6 +40,10 @@ Games don't have well-defined requirements. You're discovering the game as you m
 What a game development schedule actually does: it's a communication tool. It tells your team where they're supposed to focus right now. It tells your publisher or leadership what you've committed to. It's a forcing function that creates accountability. The schedule being "wrong" isn't failure, it's information. What matters is how fast you respond to that information.
 
 Treating schedules as living documents that you expect to change shifts the whole approach to building them.
+
+{{< take >}}
+I plan roughly 20 to 30% for known types of work, and more for new technology or a first-time platform. Where you put it matters more than the percentage. I put buffer in front of hard external gates like cert submission, content lock and launch, rather than spreading it across every task, where it gets quietly used up. The buffer should be visible, the producer should own it and the team should track how fast it's being used. If you're halfway through the project and most of it is gone, that's your early warning.
+{{< /take >}}
 
 ## Start With the Big Shape Before You Touch a Spreadsheet
 
