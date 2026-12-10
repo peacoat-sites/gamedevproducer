@@ -10,7 +10,7 @@
 <div class="ap-wrap">
   <div class="ap-hero">
     <div class="ap-photo-wrap">
-      <img class="ap-photo" src="/img/authors/{{ $slug }}.jpg" alt="{{ $name }}"
+      <img class="ap-photo" src="/img/authors/{{ $slug }}-2026b.jpg" alt="{{ $name }}"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="ap-photo-fallback" aria-hidden="true">{{ substr $name 0 1 | upper }}</div>
     </div>
@@ -18,13 +18,13 @@
       <h1 class="ap-name">{{ $name }}</h1>
       <p class="ap-title-label">{{ $title }}</p>
       {{ with $spec }}<p class="ap-spec">{{ . }}</p>{{ end }}
-      {{ if .Content }}<p class="ap-summary">{{ .Content | plainify }}</p>{{ end }}
+      {{ if .Content }}<div class="ap-summary">{{ .Content }}</div>{{ end }}
       <p class="ap-links">{{ with .Site.Params.author_linkedin }}<a href="{{ . }}" rel="me noopener" target="_blank">LinkedIn &#8599;</a>{{ end }}{{ with .Site.Params.author_mobygames }}<a href="{{ . }}" rel="me noopener" target="_blank">MobyGames credits &#8599;</a>{{ end }}<a href="/about/">Full résumé</a><a href="/contact/">Ask me a question</a></p>
       {{ with .Site.Params.author_views_note }}<p class="ap-note">{{ . }}</p>{{ end }}
     </div>
   </div>
   {{ with .Params.stats }}
-  <div class="ap-stats">{{ range . }}<div class="ap-stat"><div class="ap-stat-n">{{ .n }}</div><div class="ap-stat-l">{{ .l }}</div></div>{{ end }}</div>
+  <div class="ap-stats">{{ range . }}<div class="ap-stat"><div class="ap-stat-n">{{ .num }}</div><div class="ap-stat-l">{{ .label }}</div></div>{{ end }}</div>
   {{ end }}
   {{ with .Params.career }}
   <div class="ap-sec">
@@ -79,12 +79,12 @@
 .ap-name{font-size:2.6rem;font-weight:800;color:var(--heading,#1e293b);margin:0 0 10px;line-height:1.05;letter-spacing:-.025em}
 .ap-title-label{font-size:.8rem;font-weight:700;color:var(--accent,#4338ca);text-transform:uppercase;letter-spacing:.1em;margin:0 0 6px}
 .ap-spec{font-size:.9rem;color:var(--muted,#64748b);margin:0 0 16px}
-.ap-summary{font-size:.95rem;color:var(--text,#334155);line-height:1.7;margin:0;max-width:500px}
+.ap-summary{font-size:.95rem;color:var(--text,#334155);line-height:1.7;margin:0;max-width:620px}
 .ap-links{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:16px}
 .ap-links a{color:var(--primary,#6d28d9);font-weight:700;font-size:.9rem;text-decoration:none}
 .ap-note{margin:10px 0 0;font-size:.75rem;color:var(--muted,#94a3b8)}
 .ap-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:0 0 36px}
-.ap-stat{background:var(--surface,#fff);border:1px solid var(--border,#e7e5e4);border-radius:12px;padding:16px 18px}
+.ap-summary h2{font-size:1.25rem;margin:26px 0 10px}.ap-summary p{margin:0 0 12px}.ap-stat{background:var(--surface,#fff);border:1px solid var(--border,#e7e5e4);border-radius:12px;padding:16px 18px}
 .ap-stat-n{font-size:1.6rem;font-weight:800;color:var(--primary,#6d28d9);line-height:1.1}
 .ap-stat-l{font-size:.8rem;color:var(--muted,#64748b);margin-top:4px;line-height:1.4}
 .ap-sec{padding-top:28px;margin-bottom:28px;border-top:1px solid var(--border,#e7e5e4)}

@@ -11,14 +11,14 @@ alumni_of: "California State University, Fullerton"
 credential: "Certified ScrumMaster (CSM)"
 knows_about: ["Game production", "Live operations", "Milestone and schedule planning", "Agile and Scrum for game teams", "Console certification", "Platform partnerships", "Steam launches", "Production team leadership"]
 stats:
-  - n: "14+"
-    l: "years in production and project management"
-  - n: "6 + 60"
-    l: "producers and engineers led in his current role"
-  - n: "30M+"
-    l: "monthly players on the Battle.net social features he owned"
-  - n: "3"
-    l: "console platform partners: Sony, Microsoft, Nintendo"
+  - num: "14+"
+    label: "years in production and project management"
+  - num: "6 + 60"
+    label: "producers and engineers led in his current role"
+  - num: "30M+"
+    label: "monthly players on the Battle.net social features he owned"
+  - num: "3"
+    label: "console platform partners: Sony, Microsoft, Nintendo"
 career:
   - when: "2019 to present"
     role: "Lead Game Producer"
@@ -67,5 +67,3 @@ Stephen Brenish is a Lead Game Producer who oversees feature development for a m
 ## My take, on the site
 
 My own answers appear as "Stephen's take" boxes on the guides where they help most: [console certification](/posts/console-game-certification-process-for-producers/), [roadmaps](/posts/how-to-build-a-game-development-roadmap/), [milestones](/posts/what-is-a-game-milestone-alpha-beta-gold/), [resumes](/posts/how-to-write-a-game-producer-resume/), [portfolios](/posts/portfolio-tips-for-aspiring-game-producers/), [interviews](/game-producer-interview-questions/), [salary and leveling](/posts/game-producer-salary-ranges-by-studio-size-and-role/), [career path](/posts/game-producer-career-path-from-associate-to-executive/), [launch run of show](/posts/game-launch-checklist-for-indie-developers/), [Agile in games](/posts/agile-game-development-what-actually-works-in-practice/), [schedule buffer](/posts/buffer-time-in-game-schedules-why-it-matters/) and [coaching associate producers](/posts/associate-producer-game-industry-responsibilities/).
-
-*Views are my own and don't represent my employer.*
