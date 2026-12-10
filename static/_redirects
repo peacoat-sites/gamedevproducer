@@ -40,3 +40,8 @@
 /posts/lessons-from-20-years-of-gdc-post-mortems/ /posts/what-game-post-mortems-reveal-about-production-failures/ 301
 /industry-news/ /posts/ 301
 /industry-news /posts/ 301
+# 2026-12-10: removed URLs that search engines still send visitors to
+/itchio-revenue-calculator /posts/revenue-share-calculator/ 301
+/itchio-revenue-calculator/ /posts/revenue-share-calculator/ 301
+/posts/how-to-press-your-game-studio-business-model /posts/how-to-plan-a-game-studio-business-model/ 301
+/posts/how-to-press-your-game-studio-business-model/ /posts/how-to-plan-a-game-studio-business-model/ 301
