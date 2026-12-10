@@ -45,3 +45,35 @@
 /itchio-revenue-calculator/ /posts/revenue-share-calculator/ 301
 /posts/how-to-press-your-game-studio-business-model /posts/how-to-plan-a-game-studio-business-model/ 301
 /posts/how-to-press-your-game-studio-business-model/ /posts/how-to-plan-a-game-studio-business-model/ 301
+# 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
+/waterfall-vs-agile-for-game-development-comparison /posts/ 301
+/posts/waterfall-vs-agile-for-game-development-comparison /posts/ 301
+/author /about/ 301
+/categories/engines-and-tools /categories/production/ 301
+/categories/game-business /categories/budgeting/ 301
+/categories/game-dev-business /categories/publishing/ 301
+/categories/game-engines /categories/production/ 301
+/categories/game-industry /categories/industry-intel/ 301
+/categories/industry /categories/industry-intel/ 301
+/categories/tools /categories/project-management/ 301
+/categories/industry-data /categories/industry-intel/ 301
+/categories/game-marketing /categories/publishing/ 301
+/lessons-from-20-years-of-gdc-post-mortems /posts/what-game-post-mortems-reveal-about-production-failures/ 301
+/posts/lessons-from-20-years-of-gdc-post-mortems /posts/what-game-post-mortems-reveal-about-production-failures/ 301
+# 2026-12-10: old URLs still requested (GA4 404 report)
+/jordan-lee/ / 301
+/jordan-lee / 301
+/mobile-certification-checklist/ /console-certification-checklist/ 301
+/mobile-certification-checklist /console-certification-checklist/ 301
+/posts/game-producer-salary/ /posts/game-producer-salary-ranges-by-studio-size-and-role/ 301
+/posts/game-producer-salary /posts/game-producer-salary-ranges-by-studio-size-and-role/ 301
+/production-health-metrics-for-game-development-teams/ /posts/tracking-production-health-metrics-for-game-projects/ 301
+/production-health-metrics-for-game-development-teams /posts/tracking-production-health-metrics-for-game-projects/ 301
+/risk-management/ /posts/risk-management-in-game-production-explained/ 301
+/risk-management /posts/risk-management-in-game-production-explained/ 301
+/tags/lessons/ / 301
+/tags/lessons / 301
+/tags/years/ / 301
+/tags/years / 301
+/what-is-game-production-pipeline/ /posts/what-is-a-game-production-pipeline/ 301
+/what-is-game-production-pipeline /posts/what-is-a-game-production-pipeline/ 301
