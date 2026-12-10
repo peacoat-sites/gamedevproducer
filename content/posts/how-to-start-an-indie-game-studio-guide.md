@@ -12,7 +12,7 @@ slug: "how-to-start-an-indie-game-studio-guide"
 affiliate_disclosure: true
 faqs:
  - q: "How much money do I need to start an indie studio?"
-   a: "That depends almost entirely on your burn rate and timeline. A solo developer with a day job needs far less than a team going full-time, where living costs dominate: two people full-time for 18 months need 18 months of both people's living costs plus software, assets and legal setup, before any revenue. The [indie game budget calculator](/indie-game-budget-calculator/) helps you build the real number. Know your actual monthly number before you quit anything."
+   a: "That depends almost entirely on your burn rate and timeline. A solo developer with a day job needs far less than a team going full-time, where living costs dominate: two people full-time for 18 months need 18 months of both people's living costs plus software, assets and legal setup, before any revenue. The indie game budget calculator helps you build the real number. Know your actual monthly number before you quit anything."
  - q: "Do I need to incorporate before making my first game?"
    a: "Technically no, but you should do it before signing any contracts, accepting any payments, or working with collaborators. The protection and clarity it provides is worth the filing fee and paperwork. Doing it retroactively when something goes wrong is more expensive and more stressful."
  - q: "Should my indie studio have a publisher?"

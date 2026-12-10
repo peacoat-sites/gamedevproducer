@@ -14,7 +14,7 @@ slug: "how-to-plan-a-game-studio-business-model"
 affiliate_disclosure: true
 faqs:
  - q: "How much money do I need to start a game studio?"
-   a: "It depends entirely on team size and your burn rate, but for a team of two to four full-time developers in North America, plan for 18 months of everyone's living and operating costs before any revenue, which quickly reaches the hundreds of thousands of dollars. The [indie game budget calculator](/indie-game-budget-calculator/) helps you build the real figure. Solo devs with existing savings or part-time income can sometimes operate on much less, but don't underestimate the non-obvious costs like marketing, platform fees, and contractor work."
+   a: "It depends entirely on team size and your burn rate, but for a team of two to four full-time developers in North America, plan for 18 months of everyone's living and operating costs before any revenue, which quickly reaches the hundreds of thousands of dollars. The indie game budget calculator helps you build the real figure. Solo devs with existing savings or part-time income can sometimes operate on much less, but don't underestimate the non-obvious costs like marketing, platform fees, and contractor work."
  - q: "Should I incorporate before I start making money?"
    a: "Yes, and sooner than you think. An LLC (in the US) or equivalent structure in your region protects your personal assets, makes it easier to split equity cleanly with co-founders, and is required by most publishers and platform holders before they'll sign anything. Setting up an LLC typically costs $50 to $500 depending on your state."
  - q: "Do I need a publisher to launch my first game?"

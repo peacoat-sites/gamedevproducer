@@ -5,11 +5,11 @@ draft: false
 description: "Valve unexpectedly cancels Steam Next Fest, forcing indie game developers to rethink promotional strategies and release timelines for their upcoming titles."
 image: "/img/heroes/5474295.jpg"
 categories: ["trending"]
-tags: ["valve", "cancels", "steam", "next", "fest,"]
+tags: ["steam next fest", "valve", "indie marketing"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and the founder of GameDevProducer. Across 14+ years in game production he has shipped and operated live titles at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "valve-cancels-steam-next-fest-leaving-indie-studios-scrambling"
 affiliate_disclosure: true
 ---

@@ -5,11 +5,11 @@ draft: false
 description: "Learn what executive producers do in game development, their responsibilities in managing teams, budgets, and creative vision from concept to launch."
 image: "/img/heroes/6804068.jpg"
 categories: ["careers"]
-tags: ["executive", "producer", "role", "game", "studios"]
+tags: ["executive producer", "game producer roles", "game studios"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and the founder of GameDevProducer. Across 14+ years in game production he has shipped and operated live titles at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "executive-producer-role-in-game-studios-explained"
 affiliate_disclosure: true
 faqs:
