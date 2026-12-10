@@ -7,7 +7,7 @@ image: "/img/heroes/7862519.jpg"
 categories: ["role identity"]
 tags: ["what", "makes", "good", "game", "producer"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "what-makes-a-good-game-producer-essential-skills"
 affiliate_disclosure: true
 faqs:

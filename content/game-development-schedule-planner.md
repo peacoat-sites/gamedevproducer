@@ -11,7 +11,7 @@ image: "/img/heroes/273153.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 faqs:
   - q: "How long does it take to make a video game?"
     a: "It depends almost entirely on scope. A focused prototype or demo can take two to eight months, a small indie game six to fifteen months, a full indie release one to two and a half years, a mid-size AA game around two to three and a half years, and a AAA game three years or more. The planner uses those ranges as defaults and warns you when your total time is short for the scope you picked."

@@ -7,7 +7,7 @@ date: 2026-06-10
 categories: ["industry intel"]
 description: "Estimate a Steam game's sales and revenue before launch from wishlists, or after launch from review count, using GameDiscoverCo and Gamalytic benchmarks and Valve's revenue share."
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 author_title: "Lead Game Producer"
 author_slug: "stephen-brenish"
 lastmod: 2026-10-06

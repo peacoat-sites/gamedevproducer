@@ -12,7 +12,7 @@ image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 faqs:
   - q: "What questions are asked in a game producer interview?"
     a: "Expect a mix of scenario questions (a milestone is slipping, a director wants a late feature, a key engineer resigns), process questions (how you adapt Scrum, run a retro or track risk), communication questions (status reports, publisher updates, delivering bad news) and behavioral questions about real projects you have worked on. Senior roles add questions about scaling production and developing other producers."

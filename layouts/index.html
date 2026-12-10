@@ -14,7 +14,7 @@
       {{ $np := len (where site.RegularPages "Section" "posts") }}<div class="hero-pill"><span class="hero-pill-dot" aria-hidden="true"></span>{{ if ge $np 20 }}{{ mul (div $np 10) 10 }}+ free guides{{ else }}Free guides{{ end }} &middot; Updated {{ site.Lastmod.Format "January 2006" }}</div>
       {{ $tag := .Site.Params.tagline | default .Site.Title }}<h1 class="hero-auth-title{{ if gt (len $tag) 42 }} hero-auth-title-long{{ end }}">{{ $tag }}</h1>
       <p class="hero-auth-sub">{{ .Site.Params.description }}</p>
-      <a href="/stephen-brenish/" class="hero-byline"><img src="/img/authors/stephen-brenish-2026.jpg" alt="" width="34" height="34">Meet the Author</a>
+      <a href="/stephen-brenish/" class="hero-byline"><img src="/img/authors/stephen-brenish-2026b.jpg" alt="" width="34" height="34">Meet the Author</a>
       <style>
       .hero-byline{display:inline-flex;align-items:center;gap:10px;margin:2px 0 20px;color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;opacity:.92}
       .hero-byline img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid rgba(255,255,255,.7)}

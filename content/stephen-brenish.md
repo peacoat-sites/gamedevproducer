@@ -4,10 +4,9 @@ layout: "author-page"
 hide_title: true
 author_name: "Stephen Brenish"
 author_slug: "stephen-brenish"
-author_title: "Lead Game Producer, Epic Games"
+author_title: "Lead Game Producer"
 author_specialty: "Game production, live operations, and shipping at scale"
-description: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine), ex-Blizzard, and the producer behind GameDevProducer: background, career, tools and articles."
-works_for: "Epic Games"
+description: "Stephen Brenish is a Lead Game Producer with 14+ years in live games, ex-Blizzard, and the producer behind GameDevProducer: background, career, tools and articles."
 alumni_of: "California State University, Fullerton"
 credential: "Certified ScrumMaster (CSM)"
 knows_about: ["Game production", "Live operations", "Milestone and schedule planning", "Agile and Scrum for game teams", "Console certification", "Platform partnerships", "Steam launches", "Production team leadership"]
@@ -15,7 +14,7 @@ stats:
   - n: "14+"
     l: "years in production and project management"
   - n: "6 + 60"
-    l: "producers and engineers led on the Fortnite Gameplay/Online team"
+    l: "producers and engineers led in his current role"
   - n: "30M+"
     l: "monthly players on the Battle.net social features he owned"
   - n: "3"
@@ -51,7 +50,7 @@ start_here:
     u: "/posts/game-producer-career-path-from-associate-to-executive/"
     d: "From associate producer to executive, and what changes at each step."
 ---
-Stephen Brenish is a Lead Game Producer at Epic Games, where he oversees Fortnite and Unreal Engine feature development and manages producers and engineers across the Fortnite Gameplay/Online team. Across 14+ years in game production he has shipped and run live titles at scale, previously as a Senior Program Manager at Blizzard Entertainment and in product roles at Facebook. A Certified ScrumMaster, he founded GameDevProducer as a working handbook of the production frameworks, milestone planning, and live-ops practices he uses every day.
+Stephen Brenish is a Lead Game Producer who oversees feature development for a major live game and engine, and manages producers and engineers. Across 14+ years in game production he has shipped and run live titles at scale, previously as a Senior Program Manager at Blizzard Entertainment and in product roles at Facebook. A Certified ScrumMaster, he founded GameDevProducer as a working handbook of the production frameworks, milestone planning, and live-ops practices he uses every day.
 
 ## How I work
 
@@ -69,4 +68,4 @@ Stephen Brenish is a Lead Game Producer at Epic Games, where he oversees Fortnit
 
 My own answers appear as "Stephen's take" boxes on the guides where they help most: [console certification](/posts/console-game-certification-process-for-producers/), [roadmaps](/posts/how-to-build-a-game-development-roadmap/), [milestones](/posts/what-is-a-game-milestone-alpha-beta-gold/), [resumes](/posts/how-to-write-a-game-producer-resume/), [portfolios](/posts/portfolio-tips-for-aspiring-game-producers/), [interviews](/game-producer-interview-questions/), [salary and leveling](/posts/game-producer-salary-ranges-by-studio-size-and-role/), [career path](/posts/game-producer-career-path-from-associate-to-executive/), [launch run of show](/posts/game-launch-checklist-for-indie-developers/), [Agile in games](/posts/agile-game-development-what-actually-works-in-practice/), [schedule buffer](/posts/buffer-time-in-game-schedules-why-it-matters/) and [coaching associate producers](/posts/associate-producer-game-industry-responsibilities/).
 
-*Views are my own and don't represent Epic Games.*
+*Views are my own and don't represent my employer.*

@@ -9,7 +9,7 @@ image: "/img/heroes/106344.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 faqs:
   - q: "Are these tools free?"
     a: "Yes. Every tool and template on this page is free to use, with no sign-up. The calculators run in your browser, and the templates are standard Excel and Word files you can edit and share with your team."

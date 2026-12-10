@@ -9,7 +9,7 @@ tags: ["unity", "fellowship", "offers", "$50k", "grants"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and the founder of GameDevProducer. Across 14+ years in game production he has shipped and operated live titles at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "unity-fellowship-offers-50k-grants-with-no-equity-or-ip-strings"
 affiliate_disclosure: true
 ---

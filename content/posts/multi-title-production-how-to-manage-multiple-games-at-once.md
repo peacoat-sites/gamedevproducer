@@ -7,7 +7,7 @@ image: "/img/heroes/3977908.jpg"
 categories: ["industry intel"]
 tags: ["multi-title", "production", "manage", "multiple", "games"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "multi-title-production-how-to-manage-multiple-games-at-once"
 affiliate_disclosure: true
 faqs:

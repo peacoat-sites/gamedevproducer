@@ -7,7 +7,7 @@ image: "/img/heroes/7054510.jpg"
 categories: ["industry intel"]
 tags: ["outsource", "vendor", "management", "game", "producers"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "outsource-vendor-management-for-game-producers"
 affiliate_disclosure: true
 faqs:

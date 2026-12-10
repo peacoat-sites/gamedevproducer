@@ -4,7 +4,7 @@
 {{ $title    := .Params.author_title }}
 {{ $spec     := .Params.author_specialty }}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","url":{{ .Permalink | jsonify | safeJS }},"mainEntity":{"@type":"Person","@id":{{ (printf "%s#person" .Permalink) | jsonify | safeJS }},"name":{{ $name | jsonify | safeJS }},"jobTitle":{{ $title | jsonify | safeJS }},"image":{{ (printf "%simg/authors/%s.jpg" .Site.BaseURL $slug) | jsonify | safeJS }},"url":{{ .Permalink | jsonify | safeJS }}{{ with .Params.works_for }},"worksFor":{"@type":"Organization","name":{{ . | jsonify | safeJS }}}{{ end }}{{ with .Params.alumni_of }},"alumniOf":{"@type":"CollegeOrUniversity","name":{{ . | jsonify | safeJS }}}{{ end }}{{ with .Params.credential }},"hasCredential":{"@type":"EducationalOccupationalCredential","name":{{ . | jsonify | safeJS }}}{{ end }}{{ with .Params.knows_about }},"knowsAbout":{{ . | jsonify | safeJS }}{{ end }}{{ with .Site.Params.author_linkedin }},"sameAs":[{{ . | jsonify | safeJS }}]{{ end }}{{ with .Content }},"description":{{ . | plainify | jsonify | safeJS }}{{ end }}}}
+{"@context":"https://schema.org","@type":"ProfilePage","url":{{ .Permalink | jsonify | safeJS }},"mainEntity":{"@type":"Person","@id":{{ (printf "%s#person" .Permalink) | jsonify | safeJS }},"name":{{ $name | jsonify | safeJS }},"jobTitle":{{ $title | jsonify | safeJS }},"image":{{ (printf "%simg/authors/%s.jpg" .Site.BaseURL $slug) | jsonify | safeJS }},"url":{{ .Permalink | jsonify | safeJS }}{{ with .Params.works_for }},"worksFor":{"@type":"Organization","name":{{ . | jsonify | safeJS }}}{{ end }}{{ with .Params.alumni_of }},"alumniOf":{"@type":"CollegeOrUniversity","name":{{ . | jsonify | safeJS }}}{{ end }}{{ with .Params.credential }},"hasCredential":{"@type":"EducationalOccupationalCredential","name":{{ . | jsonify | safeJS }}}{{ end }}{{ with .Params.knows_about }},"knowsAbout":{{ . | jsonify | safeJS }}{{ end }}{{ with .Site.Params.author_linkedin }},"sameAs":[{{ . | jsonify | safeJS }}{{ with site.Params.author_mobygames }},{{ . | jsonify | safeJS }}{{ end }}]{{ end }}{{ with .Content }},"description":{{ . | plainify | jsonify | safeJS }}{{ end }}}}
 </script>
 
 <div class="ap-wrap">
@@ -19,7 +19,7 @@
       <p class="ap-title-label">{{ $title }}</p>
       {{ with $spec }}<p class="ap-spec">{{ . }}</p>{{ end }}
       {{ if .Content }}<p class="ap-summary">{{ .Content | plainify }}</p>{{ end }}
-      <p class="ap-links">{{ with .Site.Params.author_linkedin }}<a href="{{ . }}" rel="me noopener" target="_blank">LinkedIn &#8599;</a>{{ end }}<a href="/about/">Full résumé</a><a href="/contact/">Ask me a question</a></p>
+      <p class="ap-links">{{ with .Site.Params.author_linkedin }}<a href="{{ . }}" rel="me noopener" target="_blank">LinkedIn &#8599;</a>{{ end }}{{ with .Site.Params.author_mobygames }}<a href="{{ . }}" rel="me noopener" target="_blank">MobyGames credits &#8599;</a>{{ end }}<a href="/about/">Full résumé</a><a href="/contact/">Ask me a question</a></p>
       {{ with .Site.Params.author_views_note }}<p class="ap-note">{{ . }}</p>{{ end }}
     </div>
   </div>

@@ -7,7 +7,7 @@ image: "/img/heroes/8962688.jpg"
 categories: ["pm frameworks"]
 tags: ["milestone", "deliverable", "documents", "what", "include"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "milestone-deliverable-documents-what-to-include"
 affiliate_disclosure: true
 author_slug: "stephen-brenish"

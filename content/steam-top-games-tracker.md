@@ -7,7 +7,7 @@ description: "Top 15 Steam games ranked by peak concurrent players over the last
 categories: ["industry intel"]
 author: "Stephen Brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 author_slug: "stephen-brenish"
 lastmod: 2026-11-26
 faqs:

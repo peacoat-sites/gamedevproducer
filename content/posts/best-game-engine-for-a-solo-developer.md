@@ -10,7 +10,7 @@ tags: ["best", "game", "engine", "solo", "developer"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "best-game-engine-for-a-solo-developer"
 affiliate_disclosure: true
 faqs:
@@ -32,7 +32,7 @@ faqs:
 
 Most engine comparisons are written as if you are onboarding a twenty-person team with a graphics programmer, a build engineer and a QA department. When you are all of those people at once, the right choice changes. The question is not which engine is most powerful. It is which one lets one person finish this particular game.
 
-> **Disclosure:** I work at Epic Games, which makes Unreal Engine. Engine details on this page come from each engine's published pricing and documentation, and no engine maker pays for placement here.
+> **Disclosure:** I work for the company that makes Unreal Engine. Engine details on this page come from each engine's published pricing and documentation, and no engine maker pays for placement here.
 
 ## What each engine actually costs
 

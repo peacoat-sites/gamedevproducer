@@ -6,7 +6,7 @@ date: 2026-06-10
 categories: ["pm frameworks"]
 description: "Answer 7 questions to find the best game engine for your project, Godot, Unity, Unreal, GameMaker, Construct, Bevy, or Ren'Py, based on your goals and experience."
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 author_title: "Lead Game Producer"
 author_slug: "stephen-brenish"
 lastmod: 2026-11-26
@@ -18,7 +18,7 @@ faqs:
 ---
 Picking the wrong game engine early on is expensive. Not because you can't switch (porting is possible), but because switching costs time, and time is what you actually run out of. A solo developer who spends three months learning Unity, builds 60% of a 2D platformer, realizes the learning curve is crushing them, then restarts in GameMaker has lost those months for good.
 
-> **Disclosure:** I work at Epic Games, which makes Unreal Engine. Engine details on this page come from each engine's published pricing and documentation, and no engine maker pays for placement here.
+> **Disclosure:** I work for the company that makes Unreal Engine. Engine details on this page come from each engine's published pricing and documentation, and no engine maker pays for placement here.
 
 The right engine depends on four things: what you're building, how experienced you are, what you can afford, and where you want to ship it. Answer those honestly and you'll get a recommendation more useful than any "best engine" ranking.
 

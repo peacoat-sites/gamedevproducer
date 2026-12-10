@@ -11,7 +11,7 @@ image: "/img/heroes/4974916.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 faqs:
   - q: "Are there grants for indie game developers?"
     a: "Yes. Most public game funding is aimed at small and mid-size studios: the UK Games Fund, the Canada Media Fund, Ontario Creates, Creative Europe MEDIA, the CNC in France, Germany's federal games funding, and the Norwegian and Danish film institutes all fund independent games. Engine makers run grants too, such as Epic MegaGrants for Unreal Engine projects. Eligibility usually depends on where your company is based."

@@ -11,7 +11,7 @@ image: "/img/heroes/4523032.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 faqs:
   - q: "What is console certification?"
     a: "Certification is the compliance test a platform holder runs before your game can be sold on its store. Sony, Microsoft and Nintendo each test builds against their own technical requirements, covering areas such as stability, save data, account handling, controller behaviour, system events, online features, achievements and store presentation. If the build fails, you fix the issues and resubmit."

@@ -8,7 +8,7 @@ image: "/img/heroes/901e04b3e0fb.jpg"
 categories: ["careers"]
 tags: ["comparison", "2026", "costs", "data"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 slug: "gamedev-salary-by-role-2026"

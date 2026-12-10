@@ -7,7 +7,7 @@ image: "/img/heroes/1181343.jpg"
 categories: ["pm frameworks"]
 tags: ["sprint", "planning", "game", "development", "teams"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "sprint-planning-for-game-development-teams"
 affiliate_disclosure: true
 faqs:

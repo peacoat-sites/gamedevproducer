@@ -9,7 +9,7 @@ tool: true
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 categories: ["production"]
 image: "https://images.pexels.com/photos/4523021/pexels-photo-4523021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 faqs:
@@ -21,7 +21,7 @@ faqs:
 
 Picking a game engine is the first real commitment you make as a developer, and changing it later is expensive. The right choice depends less on which engine is "best" and more on what *you* are building, the language you want to write, and the budget you can live with, including the royalty an engine takes once your game starts earning.
 
-> **Disclosure:** I work at Epic Games, which makes Unreal Engine. Engine details on this page come from each engine's published pricing and documentation, and no engine maker pays for placement here.
+> **Disclosure:** I work for the company that makes Unreal Engine. Engine details on this page come from each engine's published pricing and documentation, and no engine maker pays for placement here.
 
 The interactive table below compares the engines indie and studio teams actually ship with in 2026. **Click any column header to sort** (by difficulty, focus, or open-source status), **use the filters** to narrow to open-source or 2D-only options, or **search** for a language or use case like "Rust" or "visual novels."
 

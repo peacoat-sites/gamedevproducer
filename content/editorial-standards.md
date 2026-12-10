@@ -7,11 +7,11 @@ draft: false
 description: "Who writes Game Dev Producer, how AI is used, what counts as a source, how the calculators are built, and how to report an error."
 ---
 
-Game Dev Producer is written by [Stephen Brenish](/stephen-brenish/), a game producer who currently works at Epic Games. This page explains how the site is put together, so you can judge how much weight to give what you read here.
+Game Dev Producer is written by [Stephen Brenish](/stephen-brenish/), a working lead game producer. This page explains how the site is put together, so you can judge how much weight to give what you read here.
 
 ## Who writes the site
 
-Stephen is the site's only author. He sets the topics, the point of view and the standards below. Views on this site are his own and don't represent Epic Games. Where a page discusses Unreal Engine or compares it with other engines, it says so, because Epic makes Unreal.
+Stephen is the site's only author. He sets the topics, the point of view and the standards below. Views on this site are his own and don't represent his employer. Where a page discusses Unreal Engine or compares it with other engines, it says so, because Epic makes Unreal.
 
 There is no wider editorial staff, and the site doesn't publish guest posts or invented contributor names.
 

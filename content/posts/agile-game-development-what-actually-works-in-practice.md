@@ -7,7 +7,7 @@ image: "/img/heroes/8117407.jpg"
 categories: ["pm frameworks"]
 tags: ["agile", "game", "development", "what", "actually"]
 author: "Stephen Brenish"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "agile-game-development-what-actually-works-in-practice"
 affiliate_disclosure: true
 faqs:

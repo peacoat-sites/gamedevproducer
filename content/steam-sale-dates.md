@@ -11,7 +11,7 @@ image: "/img/heroes/26580905.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-author_bio: "Stephen Brenish is a Lead Game Producer at Epic Games (Fortnite, Unreal Engine) and founder of GameDevProducer, with 14+ years shipping and running live games at scale (previously Senior Program Manager at Blizzard Entertainment). Certified ScrumMaster."
+author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 faqs:
   - q: "When is the next Steam sale?"
     a: "The Steam Autumn Sale 2026 runs October 1 to October 8, 2026, followed by the Winter Sale from December 17, 2026 to January 4, 2027. In 2027 the Spring Sale runs March 18 to 25 and the Summer Sale June 24 to July 8. Valve's events start and end at 10am Pacific."
