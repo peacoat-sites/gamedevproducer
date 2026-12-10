@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "count": 36,
   "items": [
+    {
+      "source": "Game Developer",
+      "title": "The ESA calls for a US video game tax credit",
+      "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Game Developer",
+      "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+      "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+      "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+      "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
+      "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Tencent will invest nearly half a billion euros more in Ubisoft",
+      "url": "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry",
+      "url": "https://gameworldobserver.com/2026/12/10/xsolla-is-preparing-a-new-report-on-azerbaijans-game-industry",
+      "date": "2026-12-10"
+    },
     {
       "source": "Game Developer",
       "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
@@ -99,34 +147,10 @@
       "date": "2026-12-08"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
-      "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
-      "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
-      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-      "date": "2026-12-08"
-    },
-    {
       "source": "Game World Observer",
       "title": "Bonfire Studios will close almost immediately after the release of its debut game",
       "url": "https://gameworldobserver.com/2026/12/08/bonfire-studios-will-close-almost-immediately-after-the-release-of-its-debut-game",
       "date": "2026-12-08"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "UK Parliament launches inquiry into the state of the games industry",
-      "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
-      "date": "2026-12-07"
     },
     {
       "source": "Game World Observer",
@@ -156,18 +180,6 @@
       "source": "Game Developer",
       "title": "Activision acquires Methodical Games to develop next Halo title",
       "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Activision QA testers win a victory with a ratified union contract",
-      "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Google unveils new AI game dev tool called Pillowfort",
-      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
       "date": "2026-12-03"
     },
     {
@@ -205,18 +217,6 @@
       "title": "It was just hyperbole: Ubisoft explained to the court why it called Skull and Bones a AAAA-level game",
       "url": "https://gameworldobserver.com/2026/11/26/it-was-just-hyperbole-ubisoft-explained-to-the-court-why-it-called-skull-and-bones-a-aaaa-level-game",
       "date": "2026-11-26"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "Where to Find Growth Opportunities in Mobile Games and Apps — Google to Discuss Ahead of the WN C-Level Summit",
-      "url": "https://gameworldobserver.com/2026/11/25/where-to-find-growth-opportunities-in-mobile-games-and-apps-google-to-discuss-ahead-of-the-wn-c-level-summit",
-      "date": "2026-11-25"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "39 million unique players and record online attendance: the release of GTA VI became the largest in PlayStation history",
-      "url": "https://gameworldobserver.com/2026/11/24/39-million-unique-players-and-record-online-attendance-the-release-of-gta-vi-became-the-largest-in-playstation-history",
-      "date": "2026-11-24"
     }
   ]
 }
