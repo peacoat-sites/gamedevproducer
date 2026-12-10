@@ -24,11 +24,12 @@
     <h1 class="post-title">{{ .Title }}</h1>
     <div class="post-meta" style="justify-content:space-between;align-items:center">
       <div class="post-meta-main" style="display:flex;align-items:center;flex-wrap:wrap;gap:10px">
-      {{ with .Params.author }}<span class="post-author" style="display:inline-flex;align-items:center;gap:6px">By <a href="/{{ $.Params.author_slug | default (urlize .) }}/" rel="author" style="display:inline-flex;align-items:center;gap:6px;color:inherit;font-weight:600;text-decoration:none"><img src="/img/authors/{{ $.Params.author_slug | default (urlize .) }}.jpg" alt="{{ . }}" style="width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0">{{ . }}</a>{{ with $.Site.Params.author_byline_title }}<span style="color:var(--muted,#64748b);font-weight:500">&middot; {{ . }}</span>{{ end }}</span>{{ end }} {{ partial "reviewed-by.html" . }}
+      {{ with .Params.author }}<span class="post-author" style="display:inline-flex;align-items:center;gap:6px">By <a href="/{{ $.Params.author_slug | default (urlize .) }}/" rel="author" style="display:inline-flex;align-items:center;gap:6px;color:inherit;font-weight:600;text-decoration:none"><img src="/img/authors/{{ $.Params.author_slug | default (urlize .) }}-2026b.jpg" alt="{{ . }}" style="width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0">{{ . }}</a>{{ with $.Site.Params.author_byline_title }}<span style="color:var(--muted,#64748b);font-weight:500">&middot; {{ . }}</span>{{ end }}</span>{{ end }} {{ partial "reviewed-by.html" . }}
       <span>{{ .PublishDate.Format "January 2, 2006" }}</span>
       {{ if .Lastmod }}{{ if gt .Lastmod .PublishDate }}<span style="color:#64748b;font-size:12px">(Updated {{ .Lastmod.Format "Jan 2, 2006" }})</span>{{ end }}{{ end }}
       <span>{{ (int (math.Round (div .WordCount 450.0))) }} min read</span>
       <span class="post-reviewed">&middot; <a href="/editorial-standards/" style="color:inherit;font-weight:600">How this is written</a></span>
+      {{ if in .RawContent "< take >" }}<span class="post-input">&middot; With input from <a href="/stephen-brenish/" style="color:inherit;font-weight:600">Stephen Brenish</a></span>{{ end }}
       </div>
       <div class="post-share" aria-label="Share this article">
         <a class="share-btn sb-x" href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -119,7 +120,7 @@
 <div class="author-bio" style="display:flex;gap:18px;align-items:flex-start;padding:22px 24px;background:var(--surface,#f8fafc);border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--primary,#6d28d9);border-radius:12px;margin:2rem 0">
   {{ $slug := $.Params.author_slug | default (urlize .) }}
   <a href="/{{ $slug }}/" style="flex-shrink:0">
-    <img src="/img/authors/{{ $slug }}.jpg" alt="{{ . }}"
+    <img src="/img/authors/{{ $slug }}-2026b.jpg" alt="{{ . }}"
          style="width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:top">
   </a>
   <div class="author-info">

@@ -2,7 +2,7 @@ name: Publish Articles
 
 on:
   schedule:
-    - cron: '23 8 * * *'
+    - cron: '23 8 * * 1,3,5'
   workflow_dispatch:
     inputs:
       count:
@@ -41,4 +41,4 @@ jobs:
           ANTHROPIC_MONTHLY_BUDGET: ${{ secrets.ANTHROPIC_MONTHLY_BUDGET }}
           SITES_CONFIG:             ${{ secrets.SITES_CONFIG }}
           AMAZON_TRACKING_ID:       ${{ secrets.AMAZON_TRACKING_ID }}
-# schedule re-registered 2026-11-16
+# schedule re-registered 2026-12-10
