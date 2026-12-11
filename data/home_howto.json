@@ -1,0 +1,31 @@
+{
+ "title": "How to run a game dev retrospective",
+ "steps": [
+  {
+   "icon": "shield-check",
+   "title": "Build psychological safety first",
+   "text": "Make sure your team trusts that raising a real problem won't get them labeled a complainer, and fix that before choosing a format."
+  },
+  {
+   "icon": "calendar-check",
+   "title": "Time-box and schedule the session",
+   "text": "Keep it to 60 minutes for a two-week sprint or 90 for a milestone, held within 48 hours of the sprint ending."
+  },
+  {
+   "icon": "list-checks",
+   "title": "Pick a format like 4Ls",
+   "text": "Use 4Ls as a good default for sprint-level retros, since it forces more nuance than Start, Stop, Continue."
+  },
+  {
+   "icon": "messages-square",
+   "title": "Run the session step by step",
+   "text": "Reflect silently, cluster cards, dot vote on themes, discuss the top items in depth, then close with specific appreciations."
+  },
+  {
+   "icon": "clipboard-check",
+   "title": "Track owned action items",
+   "text": "Give each action item one named owner and a deadline, and track it in your project management tool, reviewing it at the next retro."
+  }
+ ],
+ "url": "/posts/how-to-run-a-game-development-retrospective/"
+}
