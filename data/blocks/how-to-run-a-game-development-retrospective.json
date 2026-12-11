@@ -1,0 +1,76 @@
+{
+ "steps": {
+  "title": "Run a retro session",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Reflect and write silently",
+   "Read and cluster cards",
+   "",
+   "Discuss the top items",
+   "Assign action items with owners",
+   ""
+  ],
+  "watch": {
+   "5": "If the same item appears three retros in a row with no progress, that item isn't an action item.",
+   "6": "Track your retro action items inside your actual project management system, not a separate doc."
+  }
+ },
+ "decide": {
+  "title": "Which retro format fits your team?",
+  "intro": "Answer two questions to find a format the article suggests.",
+  "start": "team_state",
+  "nodes": {
+   "team_state": {
+    "q": "What is your team's situation right now?",
+    "hint": "Pick the closest match.",
+    "options": [
+     {
+      "label": "New to retros",
+      "next": "ssc"
+     },
+     {
+      "label": "Just finished a rough sprint",
+      "next": "mad"
+     },
+     {
+      "label": "Closing a milestone or project",
+      "next": "timeline"
+     },
+     {
+      "label": "Mid-project or a normal sprint",
+      "next": "fourl"
+     }
+    ]
+   },
+   "ssc": {
+    "tone": "ok",
+    "tag": "Start / Stop / Continue",
+    "title": "Use Start / Stop / Continue",
+    "text": "It is fine for teams new to retros, especially the first 3-4. It gets stale fast, and \"continue doing good stuff\" is rarely actionable.",
+    "cost": ""
+   },
+   "mad": {
+    "tone": "warn",
+    "tag": "Mad / Sad / Glad",
+    "title": "Try Mad / Sad / Glad",
+    "text": "It suits teams processing a rough sprint. It can get emotional, so it needs a skilled facilitator.",
+    "cost": ""
+   },
+   "timeline": {
+    "tone": "ok",
+    "tag": "Timeline retro",
+    "title": "Use a timeline retro",
+    "text": "It fits the end of a milestone or full project. It is time-intensive but great for root cause analysis.",
+    "cost": ""
+   },
+   "fourl": {
+    "tone": "ok",
+    "tag": "Default: 4Ls",
+    "title": "Use 4Ls",
+    "text": "For most sprint-level game dev retros, 4Ls is a good default. It forces more nuance than Start/Stop/Continue, and the Learned column helps teams facing technical unknowns.",
+    "cost": ""
+   }
+  }
+ }
+}

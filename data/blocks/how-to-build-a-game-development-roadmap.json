@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "What should you do with this roadmap problem?",
+  "intro": "Answer two quick questions to see what the article suggests.",
+  "start": "q_date",
+  "nodes": {
+   "q_date": {
+    "q": "Is someone asking you for a fixed ship date?",
+    "hint": "Think of publishers, investors or bosses.",
+    "options": [
+     {
+      "label": "Yes, and the Vertical Slice is not done",
+      "next": "early_date"
+     },
+     {
+      "label": "Yes, and the Vertical Slice is done",
+      "next": "agree_date"
+     },
+     {
+      "label": "No, but someone wants to add a feature",
+      "next": "q_feature"
+     }
+    ]
+   },
+   "q_feature": {
+    "q": "Can the requester say which other thing they will delay?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No, they cannot",
+      "next": "evaporate"
+     },
+     {
+      "label": "Yes, they can",
+      "next": "place_it"
+     }
+    ]
+   },
+   "early_date": {
+    "tone": "warn",
+    "tag": "Give a window",
+    "title": "Offer a target window",
+    "text": "Do not commit to a specific ship date before you know your game works. Committing early is how you end up in a death march.",
+    "cost": ""
+   },
+   "agree_date": {
+    "tone": "ok",
+    "tag": "Agree, with a trade-off",
+    "title": "Agree the date and name what gives",
+    "text": "Agree to the date and write down, at that moment, which scope gives way if things slip. Then the talk is about what to cut, not whether the date was a lie.",
+    "cost": ""
+   },
+   "evaporate": {
+    "tone": "warn",
+    "tag": "Make it explicit",
+    "title": "Make the trade-off explicit",
+    "text": "Ask which other thing they are willing to delay. Feature requests often evaporate once that has to be said.",
+    "cost": ""
+   },
+   "place_it": {
+    "tone": "ok",
+    "tag": "Place it on the roadmap",
+    "title": "Find the milestone it falls before",
+    "text": "Ask which milestone the feature falls before and what it pushes out. Record that on the roadmap so the trade-off is visible.",
+    "cost": ""
+   }
+  }
+ }
+}

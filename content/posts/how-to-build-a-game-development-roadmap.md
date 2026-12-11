@@ -102,6 +102,8 @@ The roadmap is your tool for making scope decisions visible. When someone wants 
 
 Two books are worth reading on this. "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell covers design decision-making in ways that directly inform scope conversations. For the production and business side, "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)" by Jason Schreier is required reading. Not as a how-to, but because it documents, with brutal specificity, what happens when scope and roadmap discipline break down.
 
+{{< ib "decide" />}}
+
 ## Content roadmaps: planning what ships after launch
 
 A content roadmap is the plan for what new content a game releases after launch, and when: seasons, events, updates, new modes, and the production work behind each one. It is the central planning document for live-service games, and increasingly for premium games that ship post-launch updates or DLC.

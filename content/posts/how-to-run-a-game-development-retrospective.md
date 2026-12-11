@@ -73,8 +73,11 @@ Here are common formats and when they work:
 
 For most sprint-level game dev retros, **4Ls** is a good default. It forces more nuance than Start/Stop/Continue and the "Learned" column is especially valuable for game teams dealing with constant technical unknowns.
 
+{{< ib "decide" />}}
+
 ## Running the Session Step by Step
 
+{{< ib "steps" >}}
 1. **Open with the Prime Directive (2 minutes).** Read it aloud: "Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand." This isn't fluff. It sets tone.
 
 2. **Individual reflection, silent writing (8 minutes).** Everyone adds cards to the board simultaneously. No talking. This prevents groupthink and gives introverts equal voice.
@@ -88,6 +91,7 @@ For most sprint-level game dev retros, **4Ls** is a good default. It forces more
 6. **Action items with owners and due dates (7 minutes).** Every action item needs one named owner and a deadline. "We should improve our bug triage process" is not an action item. "Maria will draft a new bug priority rubric by Tuesday" is.
 
 7. **Close with appreciations (5 minutes).** One specific callout per person if time allows. Specific, not generic. "Thanks for covering the build break at 11pm on Thursday" lands better than "thanks for working hard."
+{{< /ib >}}
 
 ## Turning Retro Output Into Real Change
 
