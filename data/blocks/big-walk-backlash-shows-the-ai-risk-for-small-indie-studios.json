@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "Where does your game stand on AI?",
+  "intro": "Answer these checks to see which pre-launch advice fits your game.",
+  "start": "ai_used",
+  "nodes": {
+   "ai_used": {
+    "q": "Did AI tools touch your game in any way?",
+    "hint": "Include code, art, audio, store copy and contractor tools.",
+    "options": [
+     {
+      "label": "No, and I'm sure",
+      "next": "claim_check"
+     },
+     {
+      "label": "Yes, or I'm not sure",
+      "next": "usage_logged"
+     }
+    ]
+   },
+   "claim_check": {
+    "q": "Have you checked every area and contractor?",
+    "hint": "Code, art, audio, store copy, and contractor tools.",
+    "options": [
+     {
+      "label": "Yes, all of them",
+      "next": "clear_no_ai"
+     },
+     {
+      "label": "Not yet",
+      "next": "verify_claim"
+     }
+    ]
+   },
+   "usage_logged": {
+    "q": "Are you logging AI use per file or asset?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, already",
+      "next": "plain_disclosure"
+     },
+     {
+      "label": "No, not yet",
+      "next": "start_logging"
+     }
+    ]
+   },
+   "clear_no_ai": {
+    "tone": "ok",
+    "tag": "Safe to mark No-AI",
+    "title": "Mark No-AI with confidence",
+    "text": "A tag is a claim. Keep it accurate across code, art, audio, store copy and the tools your contractors use.",
+    "cost": ""
+   },
+   "verify_claim": {
+    "tone": "warn",
+    "tag": "Check before tagging",
+    "title": "Verify before you claim No-AI",
+    "text": "A No-AI tag needs backing. Check code, art, audio, store copy, and the tools your contractors use.",
+    "cost": ""
+   },
+   "plain_disclosure": {
+    "tone": "warn",
+    "tag": "Disclose clearly",
+    "title": "Say what the tools touched",
+    "text": "Say what the tools did and didn't touch, in plain words. Vague wording is how a minor use turns into a scandal.",
+    "cost": ""
+   },
+   "start_logging": {
+    "tone": "warn",
+    "tag": "Start logging now",
+    "title": "Log usage as you go",
+    "text": "Note which files or assets involved AI tools. Reconstructing it later is where inaccurate disclosures come from.",
+    "cost": ""
+   }
+  }
+ }
+}
