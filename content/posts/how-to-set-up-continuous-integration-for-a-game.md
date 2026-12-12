@@ -88,7 +88,7 @@ Flaky tests get ignored, and then real failures get ignored with them. Quarantin
 - [Unity Manual: Command line arguments](https://docs.unity3d.com/Manual/CommandLineArguments.html): Command line arguments and Unity Test Framework manual
 - [Epic Games: Build Operations: Cooking, Packaging, Deploying, and Running Projects in Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine): BuildCookRun and the Automation System
 - [Uploading to Steam (Steamworks Documentation)](https://partner.steamgames.com/doc/sdk/uploading): SteamPipe and SteamCMD uploading
-- [Exporting projects — Godot Engine documentation](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html): Exporting projects from the command line
+- [Exporting projects (Godot Engine documentation)](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html): Exporting projects from the command line
 - [GitHub Docs: Self-hosted runners for GitHub Actions](https://docs.github.com/en/actions/hosting-your-own-runners): Self-hosted runners for GitHub Actions
 
 
