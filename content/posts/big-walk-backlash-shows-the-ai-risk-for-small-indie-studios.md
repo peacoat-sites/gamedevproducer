@@ -1,11 +1,11 @@
 ---
-title: "Big Walk Backlash Shows the AI Risk for Small Indie Studios"
+title: "The Big Walk AI Backlash: Why Small Studios Pay More for Disclosure"
 date: 2026-12-12T01:44:57.196221+00:00
 draft: false
-description: "Big Walk Backlash Shows the AI Risk for Small Indie Studios. Discover how AI tools are creating challenges for independent game developers and what it means for"
+description: "House House used AI for under 0.1% of Big Walk's code and still faced backlash. What that means for small studios, and how to write an AI disclosure policy before launch."
 image: "/img/heroes/36706459.jpg"
 categories: ["trending"]
-tags: ["walk", "backlash", "shows", "risk", "small"]
+tags: ["ai", "indie studios", "disclosure", "house house"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
