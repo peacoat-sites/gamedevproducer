@@ -1,0 +1,80 @@
+{
+ "steps": {
+  "title": "Lock scope for a jam",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Write a one-sentence pitch",
+   "List must-haves, should-haves, nice-to-haves",
+   "Estimate and double must-haves",
+   "Cut a third at halfway"
+  ],
+  "watch": {}
+ },
+ "decide": {
+  "title": "Should you jump in as producer?",
+  "intro": "Check your situation to see whether producing a jam suits you right now.",
+  "start": "crunch",
+  "nodes": {
+   "crunch": {
+    "q": "Are you coming off a crunch period at your day job?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I'm depleted",
+      "next": "crunch_out"
+     },
+     {
+      "label": "No, I'm rested",
+      "next": "team"
+     }
+    ]
+   },
+   "team": {
+    "q": "How are you positioned on the team?",
+    "hint": "",
+    "options": [
+     {
+      "label": "I'm a solo dev",
+      "next": "solo_out"
+     },
+     {
+      "label": "Team of 3 to 5, nobody owns schedule",
+      "next": "team_out"
+     },
+     {
+      "label": "I can only offer opinions",
+      "next": "opinion_out"
+     }
+    ]
+   },
+   "crunch_out": {
+    "tone": "stop",
+    "tag": "Sit this one out",
+    "title": "Don't jam while depleted",
+    "text": "A jam is a sprint you volunteer for. Volunteering while depleted is how people end up hating the event and the team.",
+    "cost": ""
+   },
+   "solo_out": {
+    "tone": "warn",
+    "tag": "Wear every hat",
+    "title": "Producer by default",
+    "text": "As a solo dev you're the producer by default. The advice still applies, and you need to be stricter about sleep.",
+    "cost": ""
+   },
+   "team_out": {
+    "tone": "ok",
+    "tag": "Fill the gap",
+    "title": "Jam as producer",
+    "text": "A producer fills the gap that sinks most jam teams: nobody is deciding what to cut.",
+    "cost": ""
+   },
+   "opinion_out": {
+    "tone": "warn",
+    "tag": "Take a real job",
+    "title": "Build something instead",
+    "text": "Take a real job such as playtesting coordination, build engineer, itch.io page, audio sourcing, level data entry, or QA. Producers who jam well are useful with their hands and strict with the calendar.",
+    "cost": ""
+   }
+  }
+ }
+}
