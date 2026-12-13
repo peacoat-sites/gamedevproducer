@@ -1,0 +1,73 @@
+{
+ "steps": {
+  "title": "Protect your reusable tech",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "List pre-existing code before signing",
+   "Keep reusable code in its own repo",
+   "Make client changes in client repo",
+   "Log who touched what",
+   "Deliver work product source only"
+  ],
+  "watch": {
+   "1": "Language like \"all work product, tools, and derivative works\" can sweep in your internal tech if you built it during the engagement.",
+   "2": "Step 2 is where most studios slip. Once client code and your tech get tangled in one repo, separating them later is expensive and legally murky."
+  }
+ },
+ "decide": {
+  "title": "Which model fits your situation",
+  "intro": "Answer a few questions to see which path the article points you toward.",
+  "start": "runway",
+  "nodes": {
+   "runway": {
+    "q": "How many months of cash runway do you have?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Under six months",
+      "next": "wfh_protect"
+     },
+     {
+      "label": "12 months or more",
+      "next": "client"
+     }
+    ]
+   },
+   "client": {
+    "q": "Does one client dominate your revenue?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "fix_client"
+     },
+     {
+      "label": "No",
+      "next": "push_original"
+     }
+    ]
+   },
+   "wfh_protect": {
+    "tone": "warn",
+    "tag": "Take work for hire",
+    "title": "Take work for hire and protect your tech",
+    "text": "With under six months of cash and no product traction, take work for hire and protect your tech.",
+    "cost": ""
+   },
+   "fix_client": {
+    "tone": "warn",
+    "tag": "Fix client concentration",
+    "title": "Fix the dominant client first",
+    "text": "If one client dominates revenue, fix that before anything else.",
+    "cost": ""
+   },
+   "push_original": {
+    "tone": "ok",
+    "tag": "Push original IP",
+    "title": "Push original IP harder",
+    "text": "With a proven prototype and 12 or more months of runway, push original IP harder.",
+    "cost": ""
+   }
+  }
+ }
+}
