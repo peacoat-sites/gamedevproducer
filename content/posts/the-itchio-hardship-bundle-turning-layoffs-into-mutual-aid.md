@@ -1,5 +1,5 @@
 ---
-title: "The Itch.io Hardship Bundle Turning Layoffs Into Mutual Aid"
+title: "The Itch.io Hardship Bundle Is Turning Layoffs Into Mutual Aid"
 date: 2026-08-05T10:56:57.265845+00:00
 lastmod: 2026-10-06
 draft: false

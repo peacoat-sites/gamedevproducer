@@ -1,5 +1,5 @@
 ---
-title: "How To Hire Your First Game Developer"
+title: "How to Hire Your First Game Developer"
 date: 2026-06-11T12:26:14.180801+00:00
 draft: false
 description: "How to hire your first game developer: match your bottleneck to a role, then judge portfolios, weigh contractor vs. employee, and set pay."

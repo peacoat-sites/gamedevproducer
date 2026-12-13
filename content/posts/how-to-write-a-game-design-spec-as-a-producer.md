@@ -1,5 +1,5 @@
 ---
-title: "Write a Game Design Spec: Producer's Step-by-Step Guide"
+title: "Write a Game Design Spec: A Producer's Step-by-Step Guide"
 date: 2026-11-22T16:26:17.957441+00:00
 draft: false
 description: "Learn how to create a comprehensive game design spec as a producer. Essential structure, templates, and best practices for documenting your game vision."
