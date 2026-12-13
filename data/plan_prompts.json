@@ -1,0 +1,48 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step production plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your situation, written the way a lead producer would lay it out.",
+  "plans": [
+    {
+      "key": "hired",
+      "label": "Break into game production",
+      "fields": [
+        {"k": "role", "l": "Your current role", "ph": "QA tester, PM in tech, associate designer, student"},
+        {"k": "exp", "l": "Relevant experience", "ph": "3 years QA, shipped 2 titles, ran sprint planning"},
+        {"k": "where", "l": "Location or remote", "ph": "Austin, open to remote"},
+        {"k": "when", "l": "Timeframe", "ph": "6 months"}
+      ],
+      "prompt": "Act as a hiring lead producer at a game studio. Build me a plan to land my first game producer or associate producer role.\n\nAbout me:\n- Current role: {role}\n- Relevant experience: {exp}\n- Location: {where}\n- Timeframe: {when}\n\nGive me:\n1. Which entry points fit my background (associate producer, production coordinator, project manager on a game team) and why.\n2. The skills gaps a hiring manager would see in me, and one concrete way to close each.\n3. A week-by-week plan for the timeframe: portfolio pieces (for example running a game jam team as producer), certifications worth it and not worth it, networking, and applications per week.\n4. How to rewrite my experience as production experience on a resume, with 3 example bullets.\n5. The 10 interview questions I am most likely to get and what a strong answer covers.\n\nBefore you write the plan, ask me up to 3 questions if anything important is missing. Do not invent studios, salaries or job openings; tell me where to check instead."
+    },
+    {
+      "key": "jam",
+      "label": "Produce a game jam team",
+      "fields": [
+        {"k": "jam", "l": "Jam and length", "ph": "Global Game Jam, 48 hours"},
+        {"k": "team", "l": "Team", "ph": "2 programmers, 1 artist, 1 audio, me as producer"},
+        {"k": "goal", "l": "What you want out of it", "ph": "a finished game and a producer portfolio piece"}
+      ],
+      "prompt": "Act as an experienced game producer coaching me through producing a game jam team.\n\nJam: {jam}\nTeam: {team}\nMy goal: {goal}\n\nGive me:\n1. A pre-jam checklist (tools, repo, task board, roles, scope rules) I can finish the day before.\n2. An hour-by-hour schedule for the jam with scope checkpoints and a hard feature lock.\n3. How to run the first hour: pitching, picking an idea that fits the team, and cutting scope.\n4. The top 5 risks for this team and what I do when each one happens.\n5. What to capture during the jam (burndown, decisions, cut list) so I can turn it into a portfolio case study afterward, plus an outline for that case study.\n\nKeep it practical and specific to this team. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "ai",
+      "label": "Bring AI into my production work",
+      "fields": [
+        {"k": "tools", "l": "Tools your company uses", "ph": "Jira, Confluence, Slack, Google Workspace"},
+        {"k": "ai", "l": "AI you have access to", "ph": "Claude with connectors, Copilot, not sure"},
+        {"k": "tasks", "l": "Work that eats your week", "ph": "status reports, resource planning, meeting notes"}
+      ],
+      "prompt": "Act as a lead producer who uses AI daily. Help me build a practical plan to use AI in my production work.\n\nTools my company uses: {tools}\nAI I have access to: {ai}\nWork that eats my week: {tasks}\n\nGive me:\n1. Which of my tasks AI can take over, which it can draft for me to review, and which should stay manual.\n2. For each task worth automating, the exact workflow: which connector or data source, the prompt to use, and how I check the output before it goes to anyone.\n3. A first-week rollout: one task per day, starting with the lowest risk.\n4. Data and confidentiality rules to follow (NDA, unannounced titles, people data) and what to ask IT or legal before connecting tools.\n5. How to measure the time saved so I can show my manager.\n\nDo not assume tools or connectors I did not list. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "level",
+      "label": "Level up as a producer",
+      "fields": [
+        {"k": "now", "l": "Your current level", "ph": "associate producer, 2 years"},
+        {"k": "next", "l": "Where you want to be", "ph": "producer owning a feature team"},
+        {"k": "weak", "l": "Where you feel weakest", "ph": "estimating, stakeholder updates, saying no"}
+      ],
+      "prompt": "Act as an executive producer mentoring me.\n\nCurrent level: {now}\nWhere I want to be: {next}\nWhere I feel weakest: {weak}\n\nGive me:\n1. What separates my current level from the next one in how leads judge producers.\n2. A 90-day development plan with one focus area per month and specific things to do on my current project to show growth.\n3. For each weak area, a concrete practice routine and how I will know it is improving.\n4. How to raise this with my manager, with a short script for the conversation.\n5. Two or three books, talks or tools worth my time, and why each.\n\nAsk me up to 3 questions first if something important is missing. Do not invent titles or salary figures."
+    }
+  ]
+}

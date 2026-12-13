@@ -4,6 +4,7 @@ hide_title: true
 date: 2026-12-13
 lastmod: 2026-12-13
 slug: "ai-for-game-producers"
+claude_referral: "https://claude.ai/referral/KdTTKsOcmQ"
 categories: ["production"]
 tags: ["ai in games", "production planning", "dev tools"]
 tool: true
@@ -84,6 +85,12 @@ Each of these is in the prompt kit below, with a version for pasting data and a 
 **4. Risk review before a milestone.** Give it the milestone plan and the open epics and ask what could stop you hitting the date: hidden dependencies, single points of failure, external deliverables, unestimated work. Paste the result straight into the [risk register](/game-production-risk-register/).
 
 **5. Planning a sprint or a feature.** Have it break a feature into discipline tasks and the questions design must answer first, then take the team's three-point estimates into the [estimate calculator](/task-estimate-calculator/) and check the sprint against real [capacity](/sprint-capacity-calculator/).
+
+## Get a full plan in Claude {#plan}
+
+For bigger goals than a single task, this builds a complete planning prompt and opens it in Claude. I use AI with Jira, Confluence and Slack connectors for most of my own production work. Claude is the default here because it opens with the prompt already filled in; the same prompt works in any assistant.
+
+{{< plan-claude >}}
 
 ## The prompt kit {#kit}
 
