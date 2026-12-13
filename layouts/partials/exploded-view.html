@@ -1,0 +1,96 @@
+<div class="xv-wrap">
+<section class="xv" id="xv" data-nodark aria-label="A game project shown as layered production phases with a producer's status, burnup, risks and AI connectors">
+  <div class="xv-stage" aria-hidden="true">
+    <div class="xv-stack">
+      <div class="xv-plate" style="--i:0"><span class="xv-ph">Concept</span><i class="xv-pin" style="left:88%;top:86%"></i><b class="xv-tag" style="left:88%;top:86%">Greenlight</b></div>
+      <div class="xv-plate" style="--i:1"><span class="xv-ph">Pre-production</span><i class="xv-pin" style="left:89%;top:84%"></i><b class="xv-tag" style="left:89%;top:84%">Vertical slice</b></div>
+      <div class="xv-plate xv-now" style="--i:2"><span class="xv-ph">Production</span><i class="xv-pin xv-pin-now" style="left:90%;top:82%"></i><b class="xv-tag xv-tag-now" style="left:90%;top:82%">Sprint 14 &middot; now</b></div>
+      <div class="xv-plate" style="--i:3"><span class="xv-ph">Alpha &amp; beta</span><i class="xv-pin" style="left:91%;top:80%"></i><b class="xv-tag" style="left:91%;top:80%">Content complete</b></div>
+      <div class="xv-plate" style="--i:4"><span class="xv-ph">Launch &amp; live</span><i class="xv-pin" style="left:92%;top:78%"></i><b class="xv-tag" style="left:92%;top:78%">Gold &middot; day one</b></div>
+    </div>
+  </div>
+
+  <div class="xv-cards">
+    <div class="xv-card" style="--d:0">
+      <div class="xv-k">Weekly status &middot; Friday</div>
+      <div class="xv-t">Project Lantern</div>
+      <div class="xv-row"><span class="xv-pill xv-g">Combat</span><span class="xv-pill xv-y">World art</span><span class="xv-pill xv-g">Audio</span><span class="xv-pill xv-r">Online</span></div>
+    </div>
+    <div class="xv-card" style="--d:1">
+      <div class="xv-stats"><div><span>Scope</span><b>412<small> pts</small></b></div><div><span>Done</span><b>63<small>%</small></b></div><div><span>To alpha</span><b>41<small> days</small></b></div></div>
+      <svg class="xv-burn" viewBox="0 0 300 70" preserveAspectRatio="none"><path d="M0 20 L60 18 L120 14 L180 12 L240 10 L300 8" class="xv-scope"/><path d="M0 66 L60 56 L120 47 L180 37 L240 30" class="xv-done"/><circle cx="240" cy="30" r="4" class="xv-dot"/></svg>
+    </div>
+    <div class="xv-card xv-split" style="--d:2">
+      <div><div class="xv-k">Risks</div><div class="xv-heat">
+        <i></i><i></i><i></i><i class="a"></i><i class="a"></i><i></i><i></i><i class="b"></i><i class="a"></i><i class="a b2"></i><i></i><i></i><i></i><i class="b"></i><i class="a"></i><i></i><i></i><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i>
+      </div></div>
+      <div class="xv-rl"><div><b class="r">16</b> Netcode unestimated</div><div><b class="r">15</b> Rig outsourcer late</div><div><b class="y">9</b> Loc starts late</div></div>
+    </div>
+    <div class="xv-card xv-ai" style="--d:3">
+      <div class="xv-k">Claude &middot; connectors on</div>
+      <div class="xv-chips"><span>Jira</span><span>Confluence</span><span>Drive</span><span>Slack</span></div>
+      <p class="xv-prompt">Pull this sprint's epics for Lantern, build a burnup by team, flag anything blocked, and draft Friday's status for the studio head.</p>
+      <div class="xv-res"><span class="xv-spark"></span>Status drafted &middot; burnup sheet created &middot; 3 risks flagged</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.xv-wrap{max-width:1180px;margin:30px auto 0;padding:0 20px}.xv-cap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:10px 4px 0;font-size:.9rem;color:var(--muted,#9eabbc)}.xv-cap span{flex:1 1 420px}.xv-cap a{font-weight:600;color:var(--accent,#818cf8);text-decoration:none}.xv-cap a:hover{text-decoration:underline}
+.xv{--a:#4338ca;--a2:#818cf8;--ink:#e7ecf3;--mut:#9eabbc;--pl:#1b2230;--card:#f4f5fb;--cink:#121826;position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:10px;align-items:center;min-height:520px;padding:30px 28px;border-radius:22px;background:radial-gradient(120% 90% at 20% 10%,#1d2340 0,#121726 55%,#0e1218 100%);border:1px solid rgba(255,255,255,.08);overflow:hidden;font-family:inherit}
+.xv-stage{position:relative;height:470px;perspective:1600px;perspective-origin:50% 20%}
+.xv-stack{position:absolute;left:50%;top:58%;width:400px;height:300px;margin:-150px 0 0 -200px;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-34deg)}
+.xv-plate{position:absolute;inset:0;border-radius:18px;transform-style:preserve-3d;transform:translate3d(calc(var(--i) * 18px),calc(var(--i) * -14px),calc(var(--i) * var(--gap,22px))) scale(calc(1 - var(--i) * .13));transition:transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .9s;background:
+ repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 24px),linear-gradient(135deg,rgba(44,53,82,.82),rgba(26,32,50,.82));
+ border:1px solid rgba(255,255,255,.18);box-shadow:0 0 0 1px rgba(0,0,0,.25),0 30px 40px -20px rgba(0,0,0,.6)}
+.xv-plate:nth-child(1){background-color:#20263a}
+.xv-now{background:repeating-linear-gradient(0deg,rgba(129,140,248,.12) 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,rgba(129,140,248,.12) 0 1px,transparent 1px 24px),linear-gradient(135deg,#2e3770,#1f2650);border-color:rgba(129,140,248,.55);box-shadow:0 0 40px -6px rgba(99,102,241,.55),0 30px 40px -20px rgba(0,0,0,.6)}
+.xv.open .xv-plate{--gap:58px}
+.xv-ph{transform-origin:0 100%;transform:scale(calc(1 / (1 - var(--i) * .13)));position:absolute;left:14px;bottom:8px;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:rgba(231,236,243,.72);text-transform:uppercase}
+.xv-pin{position:absolute;width:12px;height:12px;transform:scale(calc(1 / (1 - var(--i) * .13)));margin:-6px 0 0 -6px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.15)}
+.xv-pin-now{background:#fbbf24;box-shadow:0 0 0 5px rgba(251,191,36,.25),0 0 22px 6px rgba(251,191,36,.55);animation:xvp 2.2s ease-in-out infinite}
+@keyframes xvp{50%{box-shadow:0 0 0 9px rgba(251,191,36,.12),0 0 30px 10px rgba(251,191,36,.35)}}
+.xv-tag{position:absolute;white-space:nowrap;font-size:11.5px;font-weight:600;line-height:1;color:#121826;background:#f4f5fb;padding:6px 9px;border-radius:7px;transform-origin:0 100%;transform:translate(8px,-6px) rotateZ(34deg) rotateX(-58deg) translateY(-100%) scale(calc(1 / (1 - var(--i) * .13)));box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.xv-tag-now{background:#fbbf24}
+.xv-cards{position:relative;z-index:2;display:flex;flex-direction:column;gap:12px;perspective:1200px}
+.xv-card{background:var(--card);color:var(--cink);border-radius:14px;padding:13px 15px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 40px -14px rgba(0,0,0,.65);transform:rotateY(-9deg) rotateX(4deg) translateX(calc(var(--d) * -6px));transform-origin:100% 50%;opacity:0;animation:xvin .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.25s + var(--d) * .14s)}
+@keyframes xvin{from{opacity:0;translate:24px 10px}to{opacity:1;translate:0 0}}
+.xv-k{font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#5b6478}
+.xv-t{font-family:Georgia,serif;font-style:italic;font-size:22px;margin:2px 0 8px}
+.xv-row{display:flex;gap:6px;flex-wrap:wrap}
+.xv-pill{font-size:12px;font-weight:600;padding:4px 9px 4px 20px;border-radius:999px;background:#e6e8f2;position:relative}
+.xv-pill::before{content:"";position:absolute;left:8px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%}
+.xv-g::before{background:#16a34a}.xv-y::before{background:#f59e0b}.xv-r::before{background:#dc2626}
+.xv-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.xv-stats span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5b6478}
+.xv-stats b{font-size:21px}.xv-stats small{font-size:12px;font-weight:500;color:#5b6478}
+.xv-burn{width:100%;height:54px;margin-top:6px;display:block}
+.xv-scope{fill:none;stroke:#9aa3b8;stroke-width:2;stroke-dasharray:5 5;vector-effect:non-scaling-stroke}
+.xv-done{fill:none;stroke:var(--a);stroke-width:3;vector-effect:non-scaling-stroke;stroke-dasharray:400;stroke-dashoffset:400;animation:xvd 1.6s .9s ease-out forwards}
+@keyframes xvd{to{stroke-dashoffset:0}}
+.xv-dot{fill:var(--a)}
+.xv-split{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.xv-heat{display:grid;grid-template-columns:repeat(5,13px);gap:3px;margin-top:6px}
+.xv-heat i{width:13px;height:13px;border-radius:3px;background:#e3e6ef}
+.xv-heat i.a{background:#fcd9a8}.xv-heat i.b{background:#f5b3b3}.xv-heat i.b2{background:#dc2626}
+.xv-rl{font-size:13px;line-height:1.75}.xv-rl b{display:inline-block;min-width:22px;font-weight:800}.xv-rl .r{color:#dc2626}.xv-rl .y{color:#d97706}
+.xv-ai{background:linear-gradient(160deg,#ffffff,#eef0fb);border:1px solid rgba(67,56,202,.25)}
+.xv-chips{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0}
+.xv-chips span{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:7px;background:#e8e9fb;color:#3730a3}
+.xv-chips span::before{content:"\2713  ";color:#16a34a}
+#xv .xv-card,#xv .xv-card :is(p,div,span,b,small){color:#121826!important}#xv .xv-k,#xv .xv-stats span,#xv .xv-stats small{color:#5b6478!important}#xv .xv-res,#xv .xv-chips span{color:#3730a3!important}#xv .xv-rl .r{color:#dc2626!important}#xv .xv-rl .y{color:#d97706!important}.xv-prompt{margin:0;font-size:13.5px;line-height:1.5;padding:9px 11px;border-radius:9px;background:#fff;border:1px solid #dde0ee}
+.xv-res{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;font-weight:600;color:#3730a3}
+.xv-spark{width:16px;height:16px;border-radius:50%;background:conic-gradient(#4338ca,#818cf8,#4338ca);animation:xvs 2.4s linear infinite}
+@keyframes xvs{to{rotate:360deg}}
+@media(max-width:900px){.xv{grid-template-columns:1fr;padding:18px}.xv-stage{height:340px}.xv-stack{transform:rotateX(58deg) rotateZ(-34deg) scale(.78)}.xv-card{transform:none}}
+@media(prefers-reduced-motion:reduce){.xv *{animation:none!important;transition:none!important}.xv-card{opacity:1}.xv-done{stroke-dashoffset:0}}
+</style>
+<script>
+(function(){var x=document.getElementById('xv');if(!x)return;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){x.classList.add('open');return}
+ var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){setTimeout(function(){x.classList.add('open')},350);io.disconnect()}},{threshold:.35});io.observe(x);
+ x.addEventListener('mouseenter',function(){x.classList.add('open')});
+})();
+</script>
+<div class="xv-cap"><span>A project seen the way a producer sees it: every phase, where you are now, and the status, burnup and risks you report on.</span><a href="/game-production-guide/">Walk through every phase &rarr;</a> <a href="/ai-for-game-producers/">Set up the AI side &rarr;</a></div>
+</div>
