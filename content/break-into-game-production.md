@@ -37,6 +37,8 @@ This page is the short version of everything on this site about getting that fir
 
 See the whole ladder in [associate to executive producer](/posts/game-producer-career-path-from-associate-to-executive/) and what each level pays in the [producer salary guide](/posts/game-producer-salary-ranges-by-studio-size-and-role/).
 
+{{< cta-row "/posts/associate-producer-game-industry-responsibilities/" "What an associate producer does" "/posts/game-producer-career-path-from-associate-to-executive/" "See the career ladder" >}}
+
 ## 2. Coming from another discipline
 
 **From QA.** You already know how builds, bugs and release pressure work. Start doing production work where you are: own bug triage, run the test schedule, write the release-readiness summary. Ask your producer for one production task to own, then tell them you want to move across. Internal moves are the most common QA-to-production path.
@@ -45,11 +47,15 @@ See the whole ladder in [associate to executive producer](/posts/game-producer-c
 
 **From design, art or engineering.** You understand how the work is made, which producers value. Show that you can also plan it: estimate a feature with the [task estimate calculator](/task-estimate-calculator/), lay out a schedule in the [schedule planner](/game-development-schedule-planner/), and talk about trade-offs you made, not just what you built.
 
+{{< cta-row "/posts/what-transfers-from-tech-pm-to-game-production/" "What transfers from tech PM" "/task-estimate-calculator/" "Try the task estimator" >}}
+
 ## 3. Build proof that you can produce
 
 Hiring managers want to see you run something with other people. The cheapest way to get that is to produce a team at a game jam: set scope in the first hour, keep a task board, lock features on time, ship, and write it up afterward with the burndown and the cut list. A mod team, a student project or a community event works the same way.
 
 Then package it. [Five steps to a producer portfolio](/posts/portfolio-tips-for-aspiring-game-producers/) covers what to include, and [the skills a good producer needs](/posts/what-makes-a-good-game-producer-essential-skills/) shows what your write-up should demonstrate.
+
+{{< cta-row "/posts/portfolio-tips-for-aspiring-game-producers/" "Build your producer portfolio" "/posts/what-makes-a-good-game-producer-essential-skills/" "Producer skills checklist" >}}
 
 ## 4. Resume and interviews
 
@@ -57,14 +63,13 @@ Rewrite your experience as production outcomes: what you planned, who you coordi
 
 For interviews, practice with the [interview question bank](/game-producer-interview-questions/), which explains what each question tests and what a strong answer covers, and read [15 key producer interview questions](/posts/interview-questions-for-game-producer-roles/).
 
+{{< cta-row "/posts/how-to-write-a-game-producer-resume/" "Fix your resume" "/game-producer-interview-questions/" "Practice interview questions" >}}
+
 ## 5. Who is hiring
 
 Studio career pages post first, so follow the studios you want to work for. To see everything in one place, DevQuest collects production roles straight from studio career pages:
 
-- [All game production jobs](https://devquest.gg/game-production-jobs)
-- [Entry-level production jobs](https://devquest.gg/entry-level-game-production-jobs)
-- [Remote production jobs](https://devquest.gg/remote-game-production-jobs)
-- [Senior production jobs](https://devquest.gg/senior-game-production-jobs), useful for seeing what the next step asks for
+{{< cta-row "https://devquest.gg/entry-level-game-production-jobs" "Entry-level production jobs" "https://devquest.gg/game-production-jobs" "All game production jobs" "https://devquest.gg/remote-game-production-jobs" "Remote production jobs" "https://devquest.gg/senior-game-production-jobs" "Senior production jobs" >}}
 
 We are not affiliated with DevQuest. Searches for producer jobs peak in spring, so the winter months are the time to build your proof and fix your resume.
 

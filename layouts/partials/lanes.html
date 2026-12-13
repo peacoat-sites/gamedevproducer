@@ -2,7 +2,7 @@
 {{- if $l -}}
 {{- if eq .v "footer" -}}
 <nav class="lanes-ft" aria-label="Explore">
-<style>.lanes-ft{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:28px 0 8px;padding:14px 0;border-top:1px solid var(--border,#e2e8f0);border-bottom:1px solid var(--border,#e2e8f0);font-size:.9rem}.lanes-ft span{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#64748b)}.lanes-ft a{color:var(--text,#0f172a);text-decoration:none;font-weight:600}.lanes-ft a:hover{color:var(--accent,#4338ca)}</style>
+<style>.lanes-ft{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:28px 0 8px;padding:16px 0;border-top:1px solid var(--border,#e2e8f0);border-bottom:1px solid var(--border,#e2e8f0)}.lanes-ft span{flex:0 0 100%;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#64748b)}.lanes-ft a{display:inline-flex;align-items:center;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.92rem;text-decoration:none!important;border:1px solid color-mix(in srgb,var(--accent,#4f46e5) 50%,transparent);color:var(--accent,#4f46e5)!important;background:color-mix(in srgb,var(--accent,#4f46e5) 8%,transparent);transition:transform .15s,background .15s}.lanes-ft a:first-of-type{background:var(--accent,#4f46e5);color:#fff!important;border-color:transparent}.lanes-ft a:hover{transform:translateY(-1px)}@media(max-width:600px){.lanes-ft a{flex:1 1 100%;justify-content:center}}</style>
 <span>Explore</span>{{ range $l }}{{ if ne .url $.page.RelPermalink }}<a href="{{ .url }}">{{ .label }} &rarr;</a>{{ end }}{{ end }}
 </nav>
 {{- else -}}
