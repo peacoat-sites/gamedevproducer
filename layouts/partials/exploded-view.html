@@ -36,7 +36,7 @@
 </section>
 
 <style>
-.xv-wrap{max-width:1180px;margin:30px auto 0;padding:0 20px}.xv-cap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:10px 4px 0;font-size:.9rem;color:var(--muted,#9eabbc)}.xv-cap span{flex:1 1 420px}.xv-cap a{font-weight:600;color:var(--accent,#818cf8);text-decoration:none}.xv-cap a:hover{text-decoration:underline}
+.xv-wrap{max-width:1180px;margin:30px auto 0;padding:0 20px}.xv-cap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:10px 4px 0;font-size:.9rem;color:var(--muted,#9eabbc)}.xv-cap span{flex:1 1 420px}.xv-cap{align-items:center}.xv-btns{display:flex;flex-wrap:wrap;gap:10px}.xv-cap a.xv-btn{display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;font-weight:700;font-size:.92rem;text-decoration:none;transition:transform .15s,background .15s,border-color .15s}.xv-cap a.xv-btn:hover{transform:translateY(-1px)}.xv-cap a.xv-btn-p{background:#4f46e5;color:#fff!important;box-shadow:0 8px 20px -8px rgba(79,70,229,.7)}.xv-cap a.xv-btn-p:hover{background:#4338ca}.xv-cap a.xv-btn-s{border:1px solid rgba(129,140,248,.55);color:#c7d2fe!important;background:rgba(79,70,229,.12)}.xv-cap a.xv-btn-s:hover{border-color:#818cf8;background:rgba(79,70,229,.22)}@media(max-width:600px){.xv-btns{width:100%}.xv-cap a.xv-btn{flex:1 1 100%;justify-content:center}}
 .xv{--a:#4338ca;--a2:#818cf8;--ink:#e7ecf3;--mut:#9eabbc;--pl:#1b2230;--card:#f4f5fb;--cink:#121826;position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:10px;align-items:center;min-height:520px;padding:30px 28px;border-radius:22px;background:radial-gradient(120% 90% at 20% 10%,#1d2340 0,#121726 55%,#0e1218 100%);border:1px solid rgba(255,255,255,.08);overflow:hidden;font-family:inherit}
 .xv-stage{position:relative;height:470px;perspective:1600px;perspective-origin:50% 20%}
 .xv-stack{position:absolute;left:50%;top:58%;width:400px;height:300px;margin:-150px 0 0 -200px;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-34deg)}
@@ -92,5 +92,5 @@
  x.addEventListener('mouseenter',function(){x.classList.add('open')});
 })();
 </script>
-<div class="xv-cap"><span>A project seen the way a producer sees it: every phase, where you are now, and the status, burnup and risks you report on.</span><a href="/game-production-guide/">Walk through every phase &rarr;</a> <a href="/ai-for-game-producers/">Set up the AI side &rarr;</a></div>
+<div class="xv-cap"><span>A project seen the way a producer sees it: every phase, where you are now, and the status, burnup and risks you report on.</span><span class="xv-btns"><a class="xv-btn xv-btn-p" href="/game-production-guide/">Walk through every phase &rarr;</a><a class="xv-btn xv-btn-s" href="/ai-for-game-producers/">Set up the AI side &rarr;</a></span></div>
 </div>
