@@ -66,6 +66,8 @@ A connector gives an assistant like Claude or ChatGPT permission to pull data fr
 
 **Setting one up** usually takes a few minutes: open your assistant's settings, find Connectors (or Integrations), pick the tool, sign in and approve the permissions. On company plans an admin may need to enable connectors first. Start read-only; turn on write access (creating tickets, editing pages) once you trust the results.
 
+Step-by-step guides: [Claude connectors for game producers](/posts/claude-connectors-for-game-producers/) covers Jira, Confluence and Slack together, and [Atlassian Rovo MCP with Claude](/posts/atlassian-rovo-mcp-with-claude-for-producers/) covers setup and the automations worth building.
+
 **Ground rules before you connect anything:**
 
 - Use only assistants and connectors your company has approved for project data, and check NDAs and publisher or platform agreements.
