@@ -1,0 +1,236 @@
+[
+ {
+  "key": "jira",
+  "label": "Jira data to progress charts",
+  "desc": "Turn tickets into a progress sheet and charts leads can read at a glance.",
+  "conn": "Use the Jira connector to pull every issue in {scope} updated in the last {period}: key, summary, type, status, assignee, team/component, story points, created, resolved and fix version.",
+  "fields": [
+   {
+    "k": "scope",
+    "l": "Projects, board or JQL",
+    "ph": "e.g. project in (LANT, CMBT) AND fixVersion = Alpha"
+   },
+   {
+    "k": "period",
+    "l": "Period",
+    "ph": "e.g. 2 weeks"
+   },
+   {
+    "k": "notes",
+    "l": "Paste a Jira CSV export",
+    "ph": "Export from Jira search: Key, Summary, Status, Assignee, Points, Created, Resolved...",
+    "big": true
+   }
+  ],
+  "prompt": "You are a game production analyst. Build a progress view for {scope} covering the last {period}.\n\n1. A summary table per team: total issues, done, in progress, not started, % complete by count and by story points.\n2. Charts: a burnup (scope vs completed points over time), status by team (stacked bar), and created vs resolved per week. If you can make files, produce a spreadsheet with one tab of raw data and one tab per chart; otherwise give the chart data as tables I can paste into Sheets.\n3. Flags: teams where scope grew faster than completion, issues in progress longer than 10 days, and unassigned work in the current milestone.\n4. Three sentences a studio head could read: where we are, what changed, what needs a decision.\n\nOnly use the data provided. State the date range and any data you had to exclude.\n\nDATA:\n{notes}"
+ },
+ {
+  "key": "resource",
+  "label": "Resource allocation and cost",
+  "desc": "Map people to projects, catch over-allocation and roll up cost by project.",
+  "conn": "Use the Google Drive connector to open the sheet named \"{sheet}\" for the people, projects and allocation percentages, and the Jira connector to check which projects each person actually logged or resolved work in this month.",
+  "fields": [
+   {
+    "k": "sheet",
+    "l": "Allocation sheet name",
+    "ph": "e.g. Studio Resource Plan 2027"
+   },
+   {
+    "k": "notes",
+    "l": "Paste allocations: person, role, project, %, monthly cost",
+    "ph": "Alex, Engineer, Lantern, 60%, 9000\nAlex, Engineer, Combat Pod, 40%, 9000...",
+    "big": true
+   }
+  ],
+  "prompt": "Act as a resource manager for a multi-project game studio.\n\nFrom the allocation data below:\n1. Build a people x projects matrix with allocation %. Flag anyone above 100% or below 80% in total.\n2. Roll up monthly cost per project (person cost x allocation) and FTE per project and per discipline.\n3. List projects that depend on one person for a whole discipline (single point of failure).\n4. If actual work data is available, compare planned allocation to where people actually worked and list the biggest gaps.\n5. Suggest up to 3 reallocations that fix over-allocation without starving a milestone, with the trade-off of each.\n\nOutput the matrix and cost roll-up as tables (or a spreadsheet if you can create files). Do not invent people, rates or projects.\n\nDATA:\n{notes}"
+ },
+ {
+  "key": "cadence",
+  "label": "Multi-team status rollup",
+  "desc": "Combine several team updates into one portfolio report on your cadence.",
+  "conn": "Use the Jira connector to pull this {cadence}'s completed and in-progress epics for each team in {teams}, and the Confluence (or Google Drive) connector to read each team's latest status page.",
+  "fields": [
+   {
+    "k": "teams",
+    "l": "Teams or projects",
+    "ph": "e.g. Lantern, Combat Pod, Live Ops, Platform"
+   },
+   {
+    "k": "cadence",
+    "l": "Cadence",
+    "ph": "e.g. week, sprint, month"
+   },
+   {
+    "k": "notes",
+    "l": "Paste each team's update",
+    "ph": "Team updates, lead notes, Jira summaries...",
+    "big": true
+   }
+  ],
+  "prompt": "You are preparing the {cadence}ly portfolio status report for a game studio running these teams: {teams}.\n\nProduce:\n1. A one-line headline for the whole portfolio.\n2. A table: Team | Status (Green/Yellow/Red) | Milestone and date | Progress this {cadence} | Top risk | Decision needed.\n3. Cross-team issues: shared dependencies, people or tools needed by more than one team, and conflicts in dates.\n4. Changes since last report: anything that moved from Green to Yellow or Red, and why.\n5. Decisions needed this {cadence}, with owner and deadline.\n\nKeep it to one page. Use each team's own words for status where possible; do not upgrade or downgrade a team's status without evidence, and say where evidence is missing.\n\nUPDATES:\n{notes}"
+ },
+ {
+  "key": "status",
+  "label": "Weekly status report",
+  "desc": "Turn raw notes into a status update leads can read in two minutes.",
+  "fields": [
+   {
+    "k": "project",
+    "l": "Project or team",
+    "ph": "e.g. Project Lantern, combat pod"
+   },
+   {
+    "k": "audience",
+    "l": "Who reads it",
+    "ph": "e.g. studio leadership, publisher"
+   },
+   {
+    "k": "notes",
+    "l": "Paste this week's notes",
+    "ph": "Standup notes, Jira/Codecks export, Slack highlights...",
+    "big": true
+   }
+  ],
+  "prompt": "You are helping a game producer write the weekly status report for {project}. The readers are {audience}; they have two minutes.\n\nUsing ONLY the notes below, write:\n1. Overall status: Green, Yellow or Red, with one sentence on why.\n2. Progress this week: 3 to 5 bullets, outcomes not activity.\n3. Risks and blockers: each with owner, impact on the next milestone, and the decision or help needed.\n4. Next week: the 3 most important goals.\n\nRules: do not invent facts, dates or numbers that are not in the notes. If something important is unclear, list it under \"Questions for the producer\" at the end instead of guessing. Plain language, no hype.\n\nNOTES:\n{notes}",
+  "conn": "Use the Jira connector to pull issues for {project} resolved or moved in the last 7 days, and the Slack connector to read this week's messages in the project's main channel."
+ },
+ {
+  "key": "meeting",
+  "label": "Meeting notes to actions",
+  "desc": "Pull decisions, action items and open questions out of a transcript.",
+  "fields": [
+   {
+    "k": "meeting",
+    "l": "Meeting",
+    "ph": "e.g. milestone review, art sync"
+   },
+   {
+    "k": "notes",
+    "l": "Paste the transcript or notes",
+    "ph": "Transcript, recording summary or rough notes...",
+    "big": true
+   }
+  ],
+  "prompt": "Below are notes from a {meeting} on a game team. Extract:\n\n- DECISIONS: what was decided, and who made the call.\n- ACTION ITEMS: a table with Task | Owner | Due date. Use \"unassigned\" or \"no date\" when the notes do not say; never guess an owner.\n- OPEN QUESTIONS: anything raised but not resolved, and who should answer it.\n- RISKS MENTIONED: anything that could affect scope, schedule or quality.\n\nKeep each line short. Quote the notes where wording matters. Do not add items that were not discussed.\n\nNOTES:\n{notes}",
+  "conn": "Use the Google Drive connector to open the most recent transcript or notes document for the {meeting}."
+ },
+ {
+  "key": "risks",
+  "label": "Find risks in an update",
+  "desc": "Have AI read a plan or update and flag risks you might be missing.",
+  "fields": [
+   {
+    "k": "milestone",
+    "l": "Next milestone and date",
+    "ph": "e.g. Alpha, 14 March"
+   },
+   {
+    "k": "notes",
+    "l": "Paste the plan, update or backlog summary",
+    "ph": "Milestone plan, team updates, dependency list...",
+    "big": true
+   }
+  ],
+  "prompt": "Act as an experienced game production lead reviewing a plan before {milestone}.\n\nRead the material below and list the risks to hitting that milestone. For each risk give:\n- Risk (one sentence, cause then effect)\n- Likelihood 1-5 and Impact 1-5, with a one-line reason\n- Early warning sign to watch\n- Mitigation the team could start this week\n- Suggested owner role (not a name)\n\nLook especially for: hidden dependencies between disciplines, single points of failure (one person or one tool), external deliverables (outsourcers, platform holders, publishers), work with no estimate, and scope that grew without a date or resource change. Rank by Likelihood x Impact. Only use what the material supports; flag assumptions clearly.\n\nMATERIAL:\n{notes}",
+  "conn": "Use the Jira and Confluence connectors to read the milestone plan for {milestone}, open epics with their status and due dates, and any issues flagged as blocked."
+ },
+ {
+  "key": "breakdown",
+  "label": "Break down a feature",
+  "desc": "Split a feature into tasks per discipline, with the questions to ask first.",
+  "fields": [
+   {
+    "k": "feature",
+    "l": "Feature",
+    "ph": "e.g. co-op revive system"
+   },
+   {
+    "k": "context",
+    "l": "Game, engine and team context",
+    "ph": "e.g. 3D action roguelike in Unreal 5, team of 9",
+    "big": true
+   }
+  ],
+  "prompt": "I am a game producer planning the feature: {feature}.\nContext: {context}\n\n1. First, list the 5 to 8 questions I should get answered by design before anyone estimates this (edge cases, networking, UI states, content needs, platform requirements).\n2. Then break the feature into tasks grouped by discipline (design, engineering, art, animation, audio, UI/UX, QA, localization). Each task should be small enough for one person to finish in 1 to 3 days.\n3. Mark dependencies between tasks and the likely critical path.\n4. List what a minimum playable version would include, so the team can test the fun before building everything.\n\nDo not give hour estimates; the people doing the work will estimate. Flag anything that sounds like hidden scope.",
+  "conn": "Use the Confluence (or Google Drive) connector to read the design doc for {feature} before answering."
+ },
+ {
+  "key": "triage",
+  "label": "Bug triage summary",
+  "desc": "Group a bug export into themes and a proposed priority order.",
+  "fields": [
+   {
+    "k": "build",
+    "l": "Build or milestone",
+    "ph": "e.g. Beta RC2"
+   },
+   {
+    "k": "notes",
+    "l": "Paste the bug list (title, severity, area)",
+    "ph": "CSV or copied rows from your tracker...",
+    "big": true
+   }
+  ],
+  "prompt": "Here is the open bug list for {build} of a game. Without changing any bug's facts:\n\n1. Group the bugs into themes (same system, same likely root cause, same area).\n2. For each theme: count, highest severity, and whether it blocks a milestone requirement (crashes, progression blockers, data loss, certification-sensitive issues).\n3. Propose a fix order for the team's next week with a one-line reason per item.\n4. List bugs that look like duplicates, and bugs that are missing repro steps or severity.\n\nOutput a short summary paragraph first, then the details. Do not invent repro steps or causes.\n\nBUGS:\n{notes}",
+  "conn": "Use the Jira connector to pull all open bugs affecting {build}: key, summary, priority, component, status, created date and linked issues."
+ },
+ {
+  "key": "badnews",
+  "label": "Deliver bad news upward",
+  "desc": "Draft a clear, calm message about a slip, cut or problem, with options.",
+  "fields": [
+   {
+    "k": "audience",
+    "l": "Who it goes to",
+    "ph": "e.g. publisher producer, studio head"
+   },
+   {
+    "k": "notes",
+    "l": "What happened and what you know",
+    "ph": "The slip or problem, cause, impact, options you see...",
+    "big": true
+   }
+  ],
+  "prompt": "Help me write a message to {audience} about a problem on my game project. Here is what I know:\n\n{notes}\n\nWrite it so it:\n- Leads with the impact in the first two sentences (what changes, by how much, for which milestone).\n- States the cause plainly, without blaming individuals.\n- Offers 2 or 3 options with the trade-off of each (scope, date, cost, quality) and my recommendation.\n- Says exactly what decision I need from them and by when.\n- Stays under 200 words, calm and direct.\n\nDo not add facts I did not give you. After the draft, list anything they are likely to ask that I should prepare an answer for."
+ },
+ {
+  "key": "playtest",
+  "label": "Cluster playtest feedback",
+  "desc": "Sort survey answers and comments into themes with counts and quotes.",
+  "fields": [
+   {
+    "k": "goal",
+    "l": "What the playtest was testing",
+    "ph": "e.g. first 20 minutes onboarding"
+   },
+   {
+    "k": "notes",
+    "l": "Paste the responses",
+    "ph": "Survey answers, Discord comments, observer notes...",
+    "big": true
+   }
+  ],
+  "prompt": "These are player responses from a playtest testing {goal}.\n\n1. Group the feedback into themes. For each: how many responses mention it, whether it is positive or negative, and 1 or 2 short direct quotes.\n2. Separate what players DID or FELT (evidence) from what they SUGGESTED (solutions); designers need the first more than the second.\n3. List the top 3 issues that affect the playtest goal, ranked by how many players hit them and how badly.\n4. Note anything surprising or contradictory worth a follow-up question.\n\nOnly use the responses provided. Do not estimate numbers you cannot count.\n\nRESPONSES:\n{notes}",
+  "conn": "Use the Google Drive connector to open the playtest survey responses sheet for {goal}."
+ },
+ {
+  "key": "retro",
+  "label": "Retro and postmortem synthesis",
+  "desc": "Turn retro notes or a team survey into lessons and next actions.",
+  "fields": [
+   {
+    "k": "scope",
+    "l": "Sprint, milestone or project",
+    "ph": "e.g. Sprint 14, or the full Alpha milestone"
+   },
+   {
+    "k": "notes",
+    "l": "Paste retro notes or survey answers",
+    "ph": "Went well / didn't go well / ideas...",
+    "big": true
+   }
+  ],
+  "prompt": "Summarize this team feedback from the {scope} retrospective of a game team.\n\nGive:\n1. What worked, as 3 to 5 patterns worth keeping (with how many people raised each).\n2. What did not work, as 3 to 5 root causes, not symptoms. Ask \"why\" at least twice before settling on a cause.\n3. 3 concrete, owner-able changes for next time, each small enough to start within a week.\n4. Any feedback that points to burnout, crunch or interpersonal issues, listed separately and neutrally so the producer can follow up privately.\n\nKeep individual comments anonymous; never attribute a quote to a person.\n\nFEEDBACK:\n{notes}",
+  "conn": "Use the Confluence or Google Drive connector to open the retro board or survey results for {scope}."
+ }
+]

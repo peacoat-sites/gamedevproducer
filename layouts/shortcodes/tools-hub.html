@@ -1,6 +1,6 @@
 {{- $tools := site.Data.tools -}}
 {{- if $tools -}}
-{{- $order := slice "Planning and scheduling" "Budget, revenue and funding" "Steam and launch" "Careers" "Engines and industry data" -}}
+{{- $order := slice "AI and producer workflows" "Planning and scheduling" "Careers" "Engines and industry data" "Steam and launch" "Budget, revenue and funding" -}}
 <div class="th">
   {{- range $g := $order }}
   {{- $items := where $tools "group" $g }}

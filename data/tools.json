@@ -1,17 +1,21 @@
 [
   {
-    "label": "Steam Wishlist Calculator",
-    "url": "/steam-wishlist-to-sales/",
-    "icon": "📈",
+    "label": "AI for Producers",
+    "url": "/ai-for-game-producers/",
+    "icon": "🤖",
+    "group": "AI and producer workflows",
     "match": [
-      "wishlist",
-      "steam page",
-      "store page",
-      "demo",
-      "marketing"
+      "ai",
+      "chatgpt",
+      "claude",
+      "copilot",
+      "automation",
+      "status report",
+      "jira",
+      "workflow",
+      "prompt"
     ],
-    "desc": "Project first-week, first-month and first-year Steam sales from your wishlists, using published conversion benchmarks.",
-    "group": "Steam and launch"
+    "desc": "Start with the AI your company already has, connect it to Jira, Confluence, Drive and Slack, and copy prompts for status, resourcing and risk."
   },
   {
     "label": "Schedule & Milestone Planner",
@@ -35,20 +39,70 @@
     "group": "Planning and scheduling"
   },
   {
-    "label": "Steam Sale & Next Fest Calendar",
-    "url": "/steam-sale-dates/",
-    "icon": "📅",
+    "label": "Risk Register Builder",
+    "url": "/game-production-risk-register/",
+    "icon": "🛡️",
+    "group": "Planning and scheduling",
     "match": [
-      "next fest",
-      "steam sale",
-      "discount",
-      "launch date",
-      "release date",
-      "publishing",
-      "launch"
+      "risk",
+      "mitigation",
+      "contingency",
+      "dependency",
+      "milestone review",
+      "blocker"
     ],
-    "desc": "Every Steam sale, Next Fest and deadline for 2026 and 2027, plus a checker for when your game can discount.",
-    "group": "Steam and launch"
+    "desc": "Score risks by likelihood and impact, see a live heat map, paste in AI-found risks and export to CSV."
+  },
+  {
+    "label": "Sprint Capacity Calculator",
+    "url": "/sprint-capacity-calculator/",
+    "icon": "👥",
+    "group": "Planning and scheduling",
+    "match": [
+      "sprint",
+      "capacity",
+      "velocity",
+      "story point",
+      "agile",
+      "scrum",
+      "resource",
+      "allocation"
+    ],
+    "desc": "Real focus hours after time off and meetings, capacity by discipline, and a safe commitment from velocity."
+  },
+  {
+    "label": "Task Estimate Calculator",
+    "url": "/task-estimate-calculator/",
+    "icon": "🎯",
+    "group": "Planning and scheduling",
+    "match": [
+      "estimate",
+      "estimation",
+      "pert",
+      "how long",
+      "task breakdown",
+      "planning poker"
+    ],
+    "desc": "Three-point estimates turned into totals at 50, 80 and 95% confidence, with the tasks that need breaking down."
+  },
+  {
+    "label": "Production Tool Stack Picker",
+    "url": "/game-production-tool-stack/",
+    "icon": "🧰",
+    "group": "AI and producer workflows",
+    "match": [
+      "jira",
+      "perforce",
+      "git",
+      "version control",
+      "project management tool",
+      "codecks",
+      "hacknplan",
+      "notion",
+      "confluence",
+      "tools"
+    ],
+    "desc": "A starting stack for your team size and engine: tracking, docs, version control, builds, chat and where AI fits."
   },
   {
     "label": "Console Cert Checklist",
@@ -68,21 +122,6 @@
     "group": "Steam and launch"
   },
   {
-    "label": "Game Dev Grants Database",
-    "url": "/game-development-grants/",
-    "icon": "💰",
-    "match": [
-      "grant",
-      "funding",
-      "fund",
-      "tax credit",
-      "financing",
-      "investor"
-    ],
-    "desc": "22 verified grants, tax credits and rebates for game studios, filterable by region, type and stage.",
-    "group": "Budget, revenue and funding"
-  },
-  {
     "label": "Producer Interview Question Bank",
     "url": "/game-producer-interview-questions/",
     "icon": "💬",
@@ -98,45 +137,18 @@
     "group": "Careers"
   },
   {
-    "label": "Indie Game Budget Calculator",
-    "url": "/indie-game-budget-calculator/",
-    "icon": "🧮",
+    "label": "Game Dev Grants Database",
+    "url": "/game-development-grants/",
+    "icon": "💰",
     "match": [
-      "budget",
-      "cost",
-      "budgeting",
-      "estimate",
-      "runway"
+      "grant",
+      "funding",
+      "fund",
+      "tax credit",
+      "financing",
+      "investor"
     ],
-    "desc": "Estimate the real budget and timeline to ship your indie game, including the costs teams forget.",
-    "group": "Budget, revenue and funding"
-  },
-  {
-    "label": "Steam Revenue Calculator",
-    "url": "/posts/steam-revenue-calculator/",
-    "icon": "💹",
-    "match": [
-      "revenue",
-      "earnings",
-      "royalt",
-      "steam cut",
-      "how much money"
-    ],
-    "desc": "Estimate Steam sales and revenue before launch from wishlists, or after launch from your review count.",
-    "group": "Budget, revenue and funding"
-  },
-  {
-    "label": "Revenue Share Calculator",
-    "url": "/posts/revenue-share-calculator/",
-    "icon": "🤝",
-    "match": [
-      "revenue share",
-      "rev share",
-      "contractor",
-      "split",
-      "contract"
-    ],
-    "desc": "Work out fair revenue splits for contractors, partners and small teams.",
+    "desc": "22 verified grants, tax credits and rebates for game studios, filterable by region, type and stage.",
     "group": "Budget, revenue and funding"
   },
   {
@@ -154,6 +166,82 @@
     "group": "Engines and industry data"
   },
   {
+    "label": "Steam Sale & Next Fest Calendar",
+    "url": "/steam-sale-dates/",
+    "icon": "📅",
+    "match": [
+      "next fest",
+      "steam sale",
+      "discount",
+      "launch date",
+      "release date",
+      "publishing",
+      "launch"
+    ],
+    "desc": "Every Steam sale, Next Fest and deadline for 2026 and 2027, plus a checker for when your game can discount.",
+    "group": "Steam and launch"
+  },
+  {
+    "label": "Steam Wishlist Calculator",
+    "url": "/steam-wishlist-to-sales/",
+    "icon": "📈",
+    "match": [
+      "wishlist",
+      "steam page",
+      "store page",
+      "demo",
+      "marketing"
+    ],
+    "desc": "Project first-week, first-month and first-year Steam sales from your wishlists, using published conversion benchmarks.",
+    "group": "Steam and launch",
+    "panel": false
+  },
+  {
+    "label": "Indie Game Budget Calculator",
+    "url": "/indie-game-budget-calculator/",
+    "icon": "🧮",
+    "match": [
+      "budget",
+      "cost",
+      "budgeting",
+      "estimate",
+      "runway"
+    ],
+    "desc": "Estimate the real budget and timeline to ship your indie game, including the costs teams forget.",
+    "group": "Budget, revenue and funding",
+    "panel": false
+  },
+  {
+    "label": "Steam Revenue Calculator",
+    "url": "/posts/steam-revenue-calculator/",
+    "icon": "💹",
+    "match": [
+      "revenue",
+      "earnings",
+      "royalt",
+      "steam cut",
+      "how much money"
+    ],
+    "desc": "Estimate Steam sales and revenue before launch from wishlists, or after launch from your review count.",
+    "group": "Budget, revenue and funding",
+    "panel": false
+  },
+  {
+    "label": "Revenue Share Calculator",
+    "url": "/posts/revenue-share-calculator/",
+    "icon": "🤝",
+    "match": [
+      "revenue share",
+      "rev share",
+      "contractor",
+      "split",
+      "contract"
+    ],
+    "desc": "Work out fair revenue splits for contractors, partners and small teams.",
+    "group": "Budget, revenue and funding",
+    "panel": false
+  },
+  {
     "label": "Steam Top 15 Tracker",
     "url": "/steam-top-games-tracker/",
     "icon": "🏆",
@@ -165,6 +253,7 @@
       "market"
     ],
     "desc": "This week's most-played games on Steam, with owners, concurrents and pricing.",
-    "group": "Engines and industry data"
+    "group": "Engines and industry data",
+    "panel": false
   }
 ]

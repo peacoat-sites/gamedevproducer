@@ -1,0 +1,43 @@
+{{ partial "gp-tool-css.html" . }}
+<div id="sp" class="gp">
+  <div class="gp-kicker">Production tool stack</div>
+  <div class="gp-title">Get a starting tool stack for your team</div>
+  <p class="gp-sub">Answer four questions. You get one pick per job (tracking, docs, version control, builds, communication, AI) with the reason and an alternative. Every pick has a free or low-cost way to start.</p>
+  <div class="gp-grid">
+    <label class="gp-f">Team size<select id="sp-size"><option value="solo">Solo</option><option value="small" selected>2 to 10 people</option><option value="mid">11 to 50 people</option><option value="large">50+ people</option></select></label>
+    <label class="gp-f">Engine<select id="sp-eng"><option>Unity</option><option selected>Unreal</option><option>Godot</option><option value="other">Other / custom</option></select></label>
+    <label class="gp-f">Budget for tools<select id="sp-bud"><option value="free">Free tiers only</option><option value="paid" selected>Some paid seats are fine</option></select></label>
+    <label class="gp-f">How you want to use AI<select id="sp-ai"><option value="none">Not yet</option><option value="assist" selected>For writing and admin</option><option value="heavy">Across the team, including code</option></select></label>
+  </div>
+  <div class="gp-out" id="sp-out"></div>
+  <p class="gp-note">Picks reflect common practice at game studios. Pricing and free tiers change, so confirm on each vendor's site. The best tool is the one your team will actually keep updated.</p>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('sp');if(!root)return;
+  var $=function(id){return document.getElementById(id)};
+  function card(job,pick,why,alt){return '<div style="padding:12px 0;border-bottom:1px solid var(--border,#e2e8f0)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#64748b)">'+job+'</div><div style="font-weight:800;font-size:1.02rem;color:var(--heading,#0f172a);margin:2px 0">'+pick+'</div><div style="font-size:.88rem;line-height:1.5">'+why+'</div>'+(alt?'<div style="font-size:.82rem;color:var(--muted,#64748b);margin-top:3px">Also consider: '+alt+'</div>':'')+'</div>'}
+  function run(){
+    var s=$('sp-size').value,e=$('sp-eng').value,b=$('sp-bud').value,ai=$('sp-ai').value,big=(s==='mid'||s==='large'),h='';
+    if(s==='solo')h+=card('Task tracking','Codecks (free tier) or Trello','Solo work needs a visible list more than a process. Keep one board: Now, Next, Later, Done.','HacknPlan if you want game-specific categories from day one');
+    else if(s==='small')h+=card('Task tracking','Codecks or HacknPlan','Both are built for game teams, with boards split by discipline and room for design notes next to the tasks. Light enough that artists and designers will actually use them.','Linear if your team works like a software team; Jira if your publisher requires it');
+    else h+=card('Task tracking','Jira','The default at larger studios and with most publishers and outsourcers, so it is what new hires and partners already know. Configure a minimal workflow first; heavy custom fields are where Jira goes wrong.','Linear for a faster, opinionated tracker if you control the process');
+    h+=card('Design docs and wiki',big?'Confluence or Notion':'Notion',big?'Confluence links cleanly to Jira tickets; Notion is easier to write in and better for living design docs. Pick one home for the GDD and link to it from every epic.':'One searchable home for the GDD, meeting notes and onboarding. Short pages that link to each other age better than one giant document.',big?'Nuclino for a lighter wiki':'Google Docs if you are solo and already live there');
+    if(e==='Unreal'&&(big||b==='paid'))h+=card('Version control','Perforce (Helix Core)','The standard for Unreal and large binary assets, with file locking so two artists never edit the same map. It has a free tier for small teams.','Diversion, a newer cloud-hosted option aimed at game teams');
+    else if(e==='Unity')h+=card('Version control',big?'Unity Version Control':'Git with Git LFS, or Unity Version Control',big?'Built into the Unity editor and handles large binary assets and locking well for mixed art and code teams.':'Git plus LFS is free and familiar to most programmers; Unity Version Control is easier for artists and lives inside the editor.','Perforce if you outgrow either');
+    else h+=card('Version control','Git with Git LFS (GitHub or GitLab)','Free, universal and well supported by '+(e==='Godot'?'Godot, whose text-based scene files merge cleanly':'most engines')+'. Put art and audio in LFS and use LFS file locking for binaries.',e==='Unreal'?'Perforce once your team or asset size grows':'Diversion or Perforce if binaries start to hurt');
+    h+=card('Builds',s==='solo'?'Manual builds, then automate':big?'TeamCity or Jenkins on build machines':'GitHub Actions or GitLab CI'+(e==='Unity'?', or Unity Build Automation':''),s==='solo'?'Script your build once so it is one command. Automate when you start sharing builds with testers.':big?'Nightly and per-change builds, automated tests and a shared place to grab the latest playable. This pays for itself the first time a broken build is caught in minutes instead of a day.':'A build on every merge to main catches breakage while it is still cheap. Start with one platform and add more later.','');
+    h+=card('Team communication',big?'Slack':'Discord',big?'Channels per discipline and per feature, with integrations from your tracker and build system so status comes to people.':'Free, and it doubles as your community and playtest hub later.',big?'Microsoft Teams if your company already runs on it':'Slack if you work with publishers who expect it');
+    var aiPick,aiWhy;
+    if(ai==='none'){aiPick='Start with meeting notes and status drafts';aiWhy='The lowest-risk place to begin: let an assistant summarize meetings and draft status reports from your notes, then you edit. Nothing it writes ships in the game. Our <a href="/ai-for-game-producers/#kit">AI prompt kit</a> has ready prompts.'}
+    else if(ai==='assist'){aiPick='A general assistant (ChatGPT, Claude or Gemini) plus meeting summaries';aiWhy='Use it for status reports, meeting actions, risk reviews, feature breakdowns and playtest synthesis. Turn on your video tool\'s meeting summaries. Write down which tools are approved for confidential data before anyone pastes in a build plan. See the <a href="/ai-for-game-producers/#kit">AI prompt kit</a>.'}
+    else{aiPick='General assistant, coding assistant and a written AI policy';aiWhy='Add a coding assistant (GitHub Copilot, Cursor or Claude Code) for engineers alongside a general assistant for everyone else. At this level you need a short written AI policy: approved tools, what data can go in, and a log of AI use per asset so your store disclosures are accurate.'}
+    h+=card('AI in your workflow',aiPick,aiWhy,'');
+    h+=card('Bugs and crash reports',big?'Sentry or Backtrace':'Your tracker plus engine crash logs',big?'Automatic crash grouping with call stacks from testers and players, so QA stops writing crash tickets by hand.':'A single bug template in your tracker (steps, expected, actual, build number) does most of the work at this size.','');
+    h+=card('Playtesting','itch.io private pages early, Steam Playtest later','Share restricted builds with a small group first, then use Steam Playtest once you have a store page. Collect feedback in one form so you can compare sessions.','Discord channels for ongoing tester feedback');
+    $('sp-out').innerHTML=h;
+  }
+  ['sp-size','sp-eng','sp-bud','sp-ai'].forEach(function(id){$(id).addEventListener('change',run)});
+  run();
+})();
+</script>

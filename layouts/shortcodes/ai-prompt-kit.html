@@ -1,0 +1,59 @@
+{{- $p := site.Data.ai_prompts -}}
+{{- if $p -}}
+{{ partial "gp-tool-css.html" . }}
+<div id="apk" class="gp">
+  <div class="gp-kicker">AI prompt kit</div>
+  <div class="gp-title">Pick a task, fill the blanks, copy the prompt</div>
+  <p class="gp-sub">Works with ChatGPT, Claude, Gemini, Copilot or your studio's approved assistant. Nothing you type leaves this page.</p>
+  <div class="gp-chips" role="group" aria-label="Task">
+    {{- range $i, $t := $p }}
+    <button type="button" class="gp-chip" data-k="{{ $t.key }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ $t.label }}</button>
+    {{- end }}
+  </div>
+  <p class="gp-sub" id="apk-desc"></p>
+  <label id="apk-connwrap" style="display:flex;gap:9px;align-items:flex-start;margin:0 0 12px;padding:10px 12px;border-radius:10px;background:var(--surface2,#f8fafc);border:1px solid var(--border,#e2e8f0);font-size:.88rem;cursor:pointer"><input type="checkbox" id="apk-conn" style="width:18px;height:18px;margin-top:1px;accent-color:var(--accent,#4338ca)"><span><strong>My AI has connectors</strong> (Jira, Confluence, Google Drive or Slack). The prompt tells it to pull the data itself instead of you pasting it. <a href="/ai-for-game-producers/#connectors">How to set up connectors</a></span></label>
+  <div id="apk-fields"></div>
+  <label class="gp-f" style="margin-top:12px">Your prompt
+    <textarea id="apk-out" readonly style="min-height:220px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem"></textarea>
+  </label>
+  <div class="gp-btns"><button type="button" class="gp-pri" id="apk-copy">Copy prompt</button><button type="button" id="apk-clear">Clear fields</button></div>
+  <p class="gp-note"><strong>Before you paste:</strong> check your studio's AI policy and your NDA. Strip names, unannounced titles and partner details unless your tool is approved for confidential data. Read every output before it goes to anyone; the prompts tell the model not to invent facts, but you are still the one sending it.</p>
+</div>
+<script>
+(function(){
+  var P={{ $p | jsonify | safeJS }},root=document.getElementById('apk');if(!root)return;
+  var cur=P[0],vals={},KEY='gdp-apk-v1';
+  try{vals=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  var cb=document.getElementById('apk-conn'),cw=document.getElementById('apk-connwrap'),fbox=document.getElementById('apk-fields'),out=document.getElementById('apk-out'),desc=document.getElementById('apk-desc');
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function conn(){return !!(cur.conn&&cb.checked)}
+  function shown(f){if(conn())return f.k!=='notes';return cur.prompt.indexOf('{'+f.k+'}')>=0}
+  function build(){
+    var t=cur.prompt;
+    if(conn())t=cur.conn+'\n\n'+t.replace(/\n\n[A-Z ]+:\n\{notes\}\s*$/,'').replace(/(the |from the )?(notes|material|data|updates|responses|feedback|bug list|allocation data) (below|provided)/gi,'the data you pulled');
+    cur.fields.forEach(function(f){var v=(vals[f.k]||'').trim();t=t.split('{'+f.k+'}').join(v||'['+f.l.toUpperCase()+']')});
+    out.value=t;
+  }
+  function render(){
+    desc.textContent=cur.desc;cw.style.display=cur.conn?'flex':'none';
+    fbox.innerHTML=cur.fields.filter(shown).map(function(f){
+      var v=esc(vals[f.k]||'');
+      return '<label class="gp-f" style="margin-bottom:10px">'+esc(f.l)+(f.big?'<textarea data-k="'+f.k+'" placeholder="'+esc(f.ph)+'">'+v+'</textarea>':'<input data-k="'+f.k+'" placeholder="'+esc(f.ph)+'" value="'+v+'">')+'</label>';
+    }).join('');
+    build();
+  }
+  fbox.addEventListener('input',function(e){var k=e.target.getAttribute('data-k');if(!k)return;vals[k]=e.target.value;try{localStorage.setItem(KEY,JSON.stringify(vals))}catch(x){}build()});
+  root.querySelectorAll('.gp-chip').forEach(function(b){b.addEventListener('click',function(){
+    root.querySelectorAll('.gp-chip').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+    cur=P.filter(function(t){return t.key===b.getAttribute('data-k')})[0];render();
+  })});
+  cb.addEventListener('change',render);
+  var hk=(location.hash||'').replace('#kit-','');if(hk){var hb=root.querySelector('.gp-chip[data-k="'+hk+'"]');if(hb)setTimeout(function(){hb.click()},0)}
+  document.getElementById('apk-copy').addEventListener('click',function(){
+    var btn=this;(navigator.clipboard?navigator.clipboard.writeText(out.value):Promise.reject()).catch(function(){out.select();document.execCommand('copy')}).then(function(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy prompt'},1500)});
+  });
+  document.getElementById('apk-clear').addEventListener('click',function(){cur.fields.forEach(function(f){delete vals[f.k]});try{localStorage.setItem(KEY,JSON.stringify(vals))}catch(x){}render()});
+  render();
+})();
+</script>
+{{- end -}}

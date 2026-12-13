@@ -1,0 +1,26 @@
+{{- $id := printf "aib-%d" .Ordinal -}}
+<div class="aib" id="{{ $id }}">
+  <div class="aib-h"><span class="aib-k">Use it with AI</span>{{ with .Get "title" }}<strong>{{ . }}</strong>{{ end }}</div>
+  {{ with .Get "intro" }}<p class="aib-i">{{ . | markdownify }}</p>{{ end }}
+  <pre class="aib-p">{{ trim .Inner "\n" }}</pre>
+  <div class="aib-a"><button type="button" class="aib-c">Copy prompt</button><a href="/ai-for-game-producers/">More AI workflows for producers &rarr;</a></div>
+</div>
+{{- if not (.Page.Scratch.Get "aibcss") }}{{ .Page.Scratch.Set "aibcss" true }}
+<style>
+.aib{margin:24px 0;border:1px solid color-mix(in srgb,var(--accent,#4338ca) 35%,transparent);border-radius:14px;padding:16px 18px;background:color-mix(in srgb,var(--accent,#4338ca) 6%,var(--surface,#fff))}
+.aib-h{display:flex;flex-direction:column;gap:2px;margin-bottom:6px}
+.aib-k{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#4338ca)}
+.aib-h strong{font-size:1.05rem;color:var(--heading,#0f172a)}
+.aib-i{margin:0 0 10px;font-size:.9rem;line-height:1.55}
+.aib-p{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem;line-height:1.55;background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:10px;padding:12px 14px;margin:0;max-height:340px;overflow:auto}
+.aib-a{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:.86rem}
+.aib-c{padding:8px 13px;border-radius:9px;border:0;background:var(--accent,#4338ca);color:#fff;font-weight:700;font-size:.85rem;cursor:pointer;font-family:inherit}
+</style>
+<script>
+document.addEventListener('click',function(e){
+  if(!e.target.classList||!e.target.classList.contains('aib-c'))return;
+  var b=e.target,t=b.closest('.aib').querySelector('.aib-p').textContent;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy prompt'},1500)}).catch(function(){});
+});
+</script>
+{{- end }}

@@ -2,9 +2,9 @@
 title: "Free Game Production Tools, Calculators and Templates"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-10-06
+lastmod: 2026-12-13
 slug: "tools"
-description: "Every free GameDevProducer tool in one place: schedule planner, Steam wishlist and revenue calculators, budget estimator, grants database, console certification checklist, interview question bank and downloadable production templates."
+description: "Every free GameDevProducer tool in one place: AI workflows and prompts for producers, schedule planner, risk register, sprint capacity and estimate calculators, tool stack picker, grants database, cert checklist and templates."
 image: "/img/heroes/106344.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"

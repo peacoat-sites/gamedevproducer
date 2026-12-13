@@ -1,0 +1,62 @@
+{{ partial "gp-tool-css.html" . }}
+<div id="sc" class="gp">
+  <div class="gp-kicker">Sprint capacity</div>
+  <div class="gp-title">How much work can your team really take on?</div>
+  <p class="gp-sub">Enter the sprint and the people in it. The calculator removes time off, meetings and support work, then shows focus hours by discipline and a safe commitment based on your recent velocity.</p>
+  <div class="gp-grid">
+    <label class="gp-f">Sprint length (working days)<input type="number" id="sc-days" min="1" max="40" value="10"></label>
+    <label class="gp-f">Hours per day<input type="number" id="sc-hpd" min="1" max="12" step="0.5" value="8"></label>
+    <label class="gp-f">Meetings and admin (hours/day)<input type="number" id="sc-mtg" min="0" max="8" step="0.25" value="1.5"></label>
+    <label class="gp-f">Focus factor (%)<input type="number" id="sc-focus" min="30" max="100" value="80"></label>
+  </div>
+  <div class="gp-scroll"><table class="gp-tbl">
+    <thead><tr><th style="min-width:130px">Person</th><th>Discipline</th><th>Days off</th><th>On this team (%)</th><th>Focus hours</th><th></th></tr></thead>
+    <tbody id="sc-rows"></tbody>
+  </table></div>
+  <div class="gp-btns"><button type="button" class="gp-pri" id="sc-add">Add person</button><button type="button" id="sc-reset">Reset example</button></div>
+  <div class="gp-grid" style="margin-top:14px">
+    <label class="gp-f">Velocity, last 3 sprints (points, comma separated)<input id="sc-vel" placeholder="e.g. 34, 41, 37"></label>
+    <label class="gp-f">Focus hours in those sprints (avg, optional)<input type="number" id="sc-velh" min="0" placeholder="leave blank if team was the same"></label>
+  </div>
+  <div class="gp-out" id="sc-out"></div>
+  <p class="gp-note">Focus factor covers the work nobody plans: code review, bug interrupts, helping teammates, build breaks. 70 to 85% is typical; new teams and live games run lower. Commit to the conservative number and pull more work in if you finish early.</p>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('sc');if(!root)return;
+  var KEY='gdp-sprint-capacity-v1',DISC=['Design','Engineering','Art','Animation','Audio','UI/UX','QA','Production','Other'];
+  var EX={days:10,hpd:8,mtg:1.5,focus:80,vel:'',velh:'',people:[{n:'Alex',d:'Engineering',off:0,pct:100},{n:'Sam',d:'Engineering',off:2,pct:100},{n:'Priya',d:'Art',off:0,pct:100},{n:'Jordan',d:'Design',off:0,pct:50},{n:'Lee',d:'QA',off:1,pct:100}]};
+  var st;try{st=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  if(!st||!st.people)st=JSON.parse(JSON.stringify(EX));
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+  function hrs(p){var d=Math.max(0,(+st.days||0)-(+p.off||0)),net=Math.max(0,(+st.hpd||0)-(+st.mtg||0));return d*net*((+p.pct||0)/100)*((+st.focus||0)/100)}
+  function f1(x){return Math.round(x*10)/10}
+  function rows(){
+    $('sc-rows').innerHTML=st.people.map(function(p,i){return '<tr data-i="'+i+'"><td><input data-f="n" value="'+esc(p.n)+'"></td><td><select data-f="d">'+DISC.map(function(d){return '<option'+(d===p.d?' selected':'')+'>'+d+'</option>'}).join('')+'</select></td><td><input type="number" data-f="off" min="0" step="0.5" value="'+esc(p.off)+'" style="width:72px"></td><td><input type="number" data-f="pct" min="0" max="100" step="5" value="'+esc(p.pct)+'" style="width:80px"></td><td data-h style="font-weight:700">'+f1(hrs(p))+'</td><td><button type="button" class="gp-x" data-del aria-label="Remove person">&times;</button></td></tr>'}).join('');
+  }
+  function calc(){
+    var tot=0,by={};st.people.forEach(function(p){var h=hrs(p);tot+=h;by[p.d]=(by[p.d]||0)+h});
+    var gross=st.people.reduce(function(a,p){return a+(+st.days||0)*(+st.hpd||0)*((+p.pct||0)/100)},0);
+    var v=String(st.vel||'').split(/[,\s]+/).map(Number).filter(function(x){return x>0});
+    var h='<div class="gp-stats"><div class="gp-stat"><b>'+Math.round(tot)+'</b><span>focus hours this sprint</span></div><div class="gp-stat"><b>'+(gross?Math.round(tot/gross*100):0)+'%</b><span>of paid hours go to sprint work</span></div>';
+    if(v.length){
+      var avg=v.reduce(function(a,b){return a+b},0)/v.length,min=Math.min.apply(null,v),ratio=(+st.velh>0)?tot/(+st.velh):1;
+      h+='<div class="gp-stat"><b>'+Math.round(min*ratio)+' to '+Math.round(avg*ratio)+'</b><span>points to commit (low = safe)</span></div>';
+      if(ratio<0.85)h+='</div><p class="gp-warn" style="margin:6px 0">Capacity is '+Math.round((1-ratio)*100)+'% below your recent sprints. Scale the commitment down, not the quality.</p>';else h+='</div>';
+    }else h+='</div><p style="margin:6px 0;font-size:.85rem;color:var(--muted,#64748b)">Add your last few sprint velocities to get a points commitment.</p>';
+    h+='<table class="gp-tbl" style="max-width:420px"><thead><tr><th>Discipline</th><th>Focus hours</th><th>Share</th></tr></thead><tbody>'+Object.keys(by).sort(function(a,b){return by[b]-by[a]}).map(function(d){return '<tr><td>'+esc(d)+'</td><td>'+Math.round(by[d])+'</td><td>'+(tot?Math.round(by[d]/tot*100):0)+'%</td></tr>'}).join('')+'</tbody></table>';
+    var low=Object.keys(by).filter(function(d){return by[d]>0&&by[d]<(+st.days||0)*2});
+    if(low.length)h+='<p class="gp-warn" style="margin:8px 0 0">Thin coverage: '+low.map(esc).join(', ')+'. Work that needs these disciplines is your likely bottleneck this sprint.</p>';
+    $('sc-out').innerHTML=h;
+    [].forEach.call($('sc-rows').querySelectorAll('tr'),function(tr){tr.querySelector('[data-h]').textContent=f1(hrs(st.people[+tr.getAttribute('data-i')]))});
+  }
+  ['days','hpd','mtg','focus','vel','velh'].forEach(function(k){var el=$('sc-'+k);el.value=st[k];el.addEventListener('input',function(){st[k]=el.value;save();calc()})});
+  $('sc-rows').addEventListener('input',function(e){var tr=e.target.closest('tr'),f=e.target.getAttribute('data-f');if(!f)return;st.people[+tr.getAttribute('data-i')][f]=e.target.value;save();calc()});
+  $('sc-rows').addEventListener('click',function(e){if(!e.target.hasAttribute('data-del'))return;st.people.splice(+e.target.closest('tr').getAttribute('data-i'),1);save();rows();calc()});
+  $('sc-add').addEventListener('click',function(){st.people.push({n:'',d:'Engineering',off:0,pct:100});save();rows();calc()});
+  $('sc-reset').addEventListener('click',function(){st=JSON.parse(JSON.stringify(EX));save();['days','hpd','mtg','focus','vel','velh'].forEach(function(k){$('sc-'+k).value=st[k]});rows();calc()});
+  rows();calc();
+})();
+</script>

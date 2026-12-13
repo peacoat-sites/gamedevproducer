@@ -1,0 +1,72 @@
+{{ partial "gp-tool-css.html" . }}
+<div id="ec" class="gp">
+  <div class="gp-kicker">Three-point estimate</div>
+  <div class="gp-title">Turn task guesses into a date you can defend</div>
+  <p class="gp-sub">For each task, ask the person doing it for a best case, a most likely and a worst case in days. The calculator combines them (PERT) and gives the total at 50%, 80% and 95% confidence, plus the tasks that need breaking down.</p>
+  <div class="gp-scroll"><table class="gp-tbl">
+    <thead><tr><th style="min-width:190px">Task</th><th>Best</th><th>Likely</th><th>Worst</th><th>Expected</th><th></th></tr></thead>
+    <tbody id="ec-rows"></tbody>
+  </table></div>
+  <div class="gp-btns"><button type="button" class="gp-pri" id="ec-add">Add task</button><button type="button" id="ec-csv">Download CSV</button><button type="button" id="ec-reset">Reset example</button></div>
+  <details class="gp-imp" style="margin-top:12px"><summary style="cursor:pointer;font-weight:700;font-size:.88rem;color:var(--accent,#4338ca)">Paste from AI or a spreadsheet</summary>
+    <p class="gp-note" style="margin:6px 0">One row per line, columns in this order: <strong>Task, Best case days, Likely days, Worst case days</strong>. CSV, tab-separated (copied from Sheets or Excel) and Markdown tables all work. A header row is skipped.</p>
+    <textarea id="ec-paste" style="min-height:110px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem"></textarea>
+    <div class="gp-btns"><button type="button" class="gp-pri" id="ec-import">Add these rows</button><span id="ec-imsg" style="font-size:.84rem;align-self:center"></span></div>
+  </details>
+  <div class="gp-grid" style="margin-top:12px;max-width:420px">
+    <label class="gp-f">People working in parallel<input type="number" id="ec-ppl" min="1" max="200" value="1"></label>
+  </div>
+  <div class="gp-out" id="ec-out"></div>
+  <p class="gp-note">Assumes tasks are independent and run in sequence for one person; parallel people divide the calendar time, which is optimistic when tasks depend on each other. Use the 80% number for commitments and keep the gap to 95% as visible buffer.</p>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('ec');if(!root)return;
+  var KEY='gdp-estimate-v1',EX=[{n:'Revive interaction and UI prompt',o:2,m:3,p:6},{n:'Downed state animations',o:3,m:5,p:9},{n:'Network replication for revive',o:3,m:5,p:15},{n:'Audio and VFX hooks',o:1,m:2,p:3},{n:'QA test pass and bug fixing',o:2,m:4,p:8}];
+  var rows;try{rows=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  if(!rows)rows=JSON.parse(JSON.stringify(EX));
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(rows))}catch(e){}}
+  function E(r){return ((+r.o||0)+4*(+r.m||0)+(+r.p||0))/6}
+  function SD(r){return Math.max(0,((+r.p||0)-(+r.o||0))/6)}
+  function f1(x){return (Math.round(x*10)/10).toString()}
+  function draw(){
+    $('ec-rows').innerHTML=rows.map(function(r,i){return '<tr data-i="'+i+'"><td><input data-f="n" value="'+esc(r.n)+'"></td><td><input type="number" min="0" step="0.5" data-f="o" value="'+esc(r.o)+'" style="width:70px"></td><td><input type="number" min="0" step="0.5" data-f="m" value="'+esc(r.m)+'" style="width:70px"></td><td><input type="number" min="0" step="0.5" data-f="p" value="'+esc(r.p)+'" style="width:70px"></td><td data-e style="font-weight:700"></td><td><button type="button" class="gp-x" data-del aria-label="Remove task">&times;</button></td></tr>'}).join('');
+    calc();
+  }
+  function calc(){
+    var te=0,v=0,flags=[],bad=[];
+    rows.forEach(function(r,i){te+=E(r);v+=Math.pow(SD(r),2);
+      var o=+r.o||0,m=+r.m||0,p=+r.p||0;
+      if(!(o<=m&&m<=p))bad.push(r.n||'Task '+(i+1));
+      else if(p>4*Math.max(o,0.5)||p-o>=2*E(r))flags.push(r.n||'Task '+(i+1));
+    });
+    [].forEach.call($('ec-rows').querySelectorAll('tr'),function(tr){var r=rows[+tr.getAttribute('data-i')];tr.querySelector('[data-e]').textContent=f1(E(r))});
+    var sd=Math.sqrt(v),ppl=Math.max(1,+$('ec-ppl').value||1),k=function(z){return (te+z*sd)/ppl};
+    var h='<div class="gp-stats"><div class="gp-stat"><b>'+f1(k(0))+'</b><span>days, 50% likely</span></div><div class="gp-stat"><b>'+f1(k(0.84))+'</b><span>days, 80% likely (commit)</span></div><div class="gp-stat"><b>'+f1(k(1.645))+'</b><span>days, 95% likely</span></div><div class="gp-stat"><b>'+f1(rows.reduce(function(a,r){return a+(+r.m||0)},0)/ppl)+'</b><span>days if every "likely" holds</span></div></div>';
+    h+='<p style="margin:6px 0;font-size:.86rem">Simply adding the "likely" numbers gives '+f1(rows.reduce(function(a,r){return a+(+r.m||0)},0)/ppl)+' days. Most plans use that number, which is why most plans slip.</p>';
+    if(bad.length)h+='<p class="gp-warn" style="margin:6px 0">Check the order of best, likely and worst for: '+bad.map(esc).join(', ')+'.</p>';
+    if(flags.length)h+='<p class="gp-warn" style="margin:6px 0">Wide range, break these down or spike them first: '+flags.map(esc).join(', ')+'.</p>';
+    else if(rows.length)h+='<p class="gp-ok" style="margin:6px 0">No task has an unusually wide range.</p>';
+    $('ec-out').innerHTML=h;
+  }
+  $('ec-rows').addEventListener('input',function(e){var tr=e.target.closest('tr'),f=e.target.getAttribute('data-f');if(!f)return;rows[+tr.getAttribute('data-i')][f]=e.target.value;save();calc()});
+  $('ec-rows').addEventListener('click',function(e){if(!e.target.hasAttribute('data-del'))return;rows.splice(+e.target.closest('tr').getAttribute('data-i'),1);save();draw()});
+  $('ec-ppl').addEventListener('input',calc);
+  $('ec-add').addEventListener('click',function(){rows.push({n:'',o:1,m:2,p:4});save();draw()});
+  $('ec-reset').addEventListener('click',function(){rows=JSON.parse(JSON.stringify(EX));save();draw()});
+  $('ec-csv').addEventListener('click',function(){
+    var q=function(x){return '"'+String(x==null?'':x).replace(/"/g,'""')+'"'};
+    var csv=['Task,Best,Likely,Worst,Expected,Std dev'].concat(rows.map(function(r){return [r.n,r.o,r.m,r.p,f1(E(r)),f1(SD(r))].map(q).join(',')})).join('\r\n');
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='task-estimates.csv';a.click();
+  });
+function parseRows(t){return t.split(/\r?\n/).map(function(l){l=l.trim().replace(/^\||\|$/g,'');if(!l||/^[-|: ]+$/.test(l))return null;var sep=l.indexOf('\t')>=0?'\t':(l.indexOf('|')>=0?'|':',');var out=[],cur='',q=false;for(var i=0;i<l.length;i++){var c=l[i];if(c=='"'){q=!q;continue}if(c===sep&&!q){out.push(cur.trim());cur='';continue}cur+=c}out.push(cur.trim());return out}).filter(Boolean)}
+  $('ec-import').addEventListener('click',function(){
+    var n=0,add=[];parseRows($('ec-paste').value).forEach(function(c){var o=parseFloat(c[1]),m=parseFloat(c[2]),p=parseFloat(c[3]);if(!c[0]||isNaN(o)||isNaN(m)||isNaN(p))return;add.push({n:c[0],o:o,m:m,p:p});n++});
+    if(n&&rows.length&&JSON.stringify(rows)===JSON.stringify(EX))rows=[];
+    rows=rows.concat(add);save();draw();$('ec-imsg').textContent=n?n+' task'+(n>1?'s':'')+' added.':'No rows recognised. Check the column order.';if(n)$('ec-paste').value='';
+  });
+  draw();
+})();
+</script>

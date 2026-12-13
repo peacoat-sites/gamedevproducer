@@ -1,0 +1,93 @@
+{{ partial "gp-tool-css.html" . }}
+<div id="rr" class="gp">
+  <div class="gp-kicker">Risk register</div>
+  <div class="gp-title">Score your project risks and see where they land</div>
+  <p class="gp-sub">Add your own risks or start from common game production risks. Score likelihood and impact from 1 to 5; the heat map and ranking update as you type. Saved in this browser.</p>
+  <label class="gp-f" style="max-width:420px">Add a common risk
+    <select id="rr-preset"><option value="">Choose one...</option></select>
+  </label>
+  <div class="gp-scroll"><table class="gp-tbl" id="rr-tbl">
+    <thead><tr><th style="min-width:200px">Risk</th><th>Area</th><th>Likelihood</th><th>Impact</th><th>Score</th><th style="min-width:110px">Owner</th><th style="min-width:200px">Mitigation / trigger</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <div class="gp-btns"><button type="button" class="gp-pri" id="rr-add">Add blank risk</button><button type="button" id="rr-csv">Download CSV</button><button type="button" id="rr-print">Print</button><button type="button" id="rr-reset">Clear all</button></div>
+  <details class="gp-imp" style="margin-top:12px"><summary style="cursor:pointer;font-weight:700;font-size:.88rem;color:var(--accent,#4338ca)">Paste from AI or a spreadsheet</summary>
+    <p class="gp-note" style="margin:6px 0">One row per line, columns in this order: <strong>Risk, Area, Likelihood (1-5), Impact (1-5), Owner, Mitigation</strong>. CSV, tab-separated (copied from Sheets or Excel) and Markdown tables all work. A header row is skipped.</p>
+    <textarea id="rr-paste" style="min-height:110px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem"></textarea>
+    <div class="gp-btns"><button type="button" class="gp-pri" id="rr-import">Add these rows</button><span id="rr-imsg" style="font-size:.84rem;align-self:center"></span></div>
+  </details>
+  <div class="gp-out">
+    <div style="display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start">
+      <div>
+        <div style="font-size:.78rem;font-weight:700;color:var(--muted,#64748b);margin-bottom:6px">Heat map (count of risks)</div>
+        <div id="rr-heat" style="display:grid;grid-template-columns:auto repeat(5,38px);gap:3px;font-size:.75rem;align-items:center"></div>
+        <div style="font-size:.72rem;color:var(--muted,#64748b);margin:4px 0 0 22px">Impact &rarr;</div>
+      </div>
+      <div style="flex:1;min-width:220px">
+        <div style="font-size:.78rem;font-weight:700;color:var(--muted,#64748b);margin-bottom:6px">Top risks to review this week</div>
+        <ol id="rr-top" style="margin:0;padding-left:1.2em;font-size:.9rem;line-height:1.5"></ol>
+      </div>
+    </div>
+  </div>
+  <p class="gp-note">Score = likelihood x impact. 15 and above: act now and review weekly. 8 to 14: assign an owner and a mitigation. Below 8: watch. Retire risks that can no longer happen; a register that only grows stops being read.</p>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('rr');if(!root)return;
+  var PRESETS=[
+    ["Key person leaves or is unavailable for weeks","Team",3,4,"Pair on critical systems; document ownership; cross-train one backup per area"],
+    ["Feature scope grows without a date or resource change","Scope",4,4,"Change requests go through the producer; every add names what it replaces"],
+    ["Core loop is not fun by vertical slice","Design",3,5,"Playtest weekly from first playable; set a kill-or-pivot date"],
+    ["Outsourced art or audio arrives late or off-spec","External",3,3,"Pilot task first; weekly check-ins; acceptance criteria in the contract"],
+    ["Performance targets missed on min-spec or console","Tech",3,4,"Budget frame time per system; profile on target hardware every milestone"],
+    ["Console certification fails at first submission","Platform",3,4,"Run a pre-cert pass; reserve time for one resubmission"],
+    ["Engine or middleware upgrade breaks the build","Tech",2,4,"Upgrade on a branch; lock versions before content complete"],
+    ["Estimates are consistently optimistic","Process",4,3,"Track estimate vs actual; use ranges, not single numbers"],
+    ["Funding or publisher milestone payment is delayed","Business",2,5,"Keep 3+ months runway; tie milestones to clear deliverables"],
+    ["Team burnout from sustained overtime","Team",3,4,"Track overtime weekly; cut scope before adding hours"],
+    ["Build pipeline or version control failure loses work","Tech",2,4,"Automated nightly builds; tested backups; locked binary assets"],
+    ["Store page, ratings or age-rating paperwork missed","Platform",2,3,"Put every external deadline on the schedule with an owner"],
+    ["AI-generated content creates legal or disclosure issues","Legal",2,4,"Written AI policy; log tools used per asset; disclose per store rules"],
+    ["Localization starts too late for launch","Content",3,3,"String freeze date; loc-ready text pipeline from pre-production"]
+  ];
+  var KEY='gdp-risk-register-v1',rows=[];
+  try{rows=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+  var tb=root.querySelector('tbody'),sel=document.getElementById('rr-preset');
+  PRESETS.forEach(function(p,i){var o=document.createElement('option');o.value=i;o.textContent=p[0];sel.appendChild(o)});
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(rows))}catch(e){}}
+  function sc(r){return (+r.l||0)*(+r.i||0)}
+  function col(s){return s>=15?'#dc2626':s>=8?'#f59e0b':s>0?'#16a34a':'transparent'}
+  function opts(v){var h='';for(var n=1;n<=5;n++)h+='<option'+(+v===n?' selected':'')+'>'+n+'</option>';return h}
+  function draw(){
+    tb.innerHTML=rows.map(function(r,i){var s=sc(r);return '<tr data-i="'+i+'"><td><input data-f="t" value="'+esc(r.t)+'" placeholder="Cause, then effect"></td><td><input data-f="a" value="'+esc(r.a)+'" style="width:90px"></td><td><select data-f="l">'+opts(r.l)+'</select></td><td><select data-f="i">'+opts(r.i)+'</select></td><td data-s style="font-weight:800;color:'+col(s)+'">'+s+'</td><td><input data-f="o" value="'+esc(r.o)+'"></td><td><input data-f="m" value="'+esc(r.m)+'"></td><td><button type="button" class="gp-x" data-del aria-label="Remove risk">&times;</button></td></tr>'}).join('')||'<tr><td colspan="8" style="color:var(--muted,#64748b);padding:12px 6px">No risks yet. Add a common one above or a blank row below.</td></tr>';
+    summary();
+  }
+  function summary(){
+    var h='<span></span>';for(var c=1;c<=5;c++)h+='<span style="text-align:center;color:var(--muted,#64748b)">'+c+'</span>';
+    for(var l=5;l>=1;l--){h+='<span style="color:var(--muted,#64748b);padding-right:4px">'+(l===3?'Likelihood '+l:l)+'</span>';
+      for(var i=1;i<=5;i++){var n=rows.filter(function(r){return +r.l===l&&+r.i===i}).length,s=l*i,bg=s>=15?'rgba(220,38,38,.18)':s>=8?'rgba(245,158,11,.18)':'rgba(22,163,74,.14)';
+        h+='<span style="height:32px;border-radius:6px;display:grid;place-items:center;font-weight:800;background:'+bg+'">'+(n||'')+'</span>'}}
+    document.getElementById('rr-heat').innerHTML=h;
+    var top=rows.map(function(r){return r}).sort(function(a,b){return sc(b)-sc(a)}).slice(0,5);
+    document.getElementById('rr-top').innerHTML=top.length?top.map(function(r){return '<li><strong style="color:'+col(sc(r))+'">'+sc(r)+'</strong> '+esc(r.t||'(untitled)')+(r.o?' <span style="color:var(--muted,#64748b)">('+esc(r.o)+')</span>':' <span class="gp-warn">no owner</span>')+'</li>'}).join(''):'<li style="list-style:none;margin-left:-1.2em;color:var(--muted,#64748b)">Your highest-scoring risks will appear here.</li>';
+  }
+  tb.addEventListener('input',function(e){var tr=e.target.closest('tr'),f=e.target.getAttribute('data-f');if(!tr||!f)return;var r=rows[+tr.getAttribute('data-i')];r[f]=e.target.value;save();var s=sc(r),c=tr.querySelector('[data-s]');c.textContent=s;c.style.color=col(s);summary()});
+  tb.addEventListener('click',function(e){if(!e.target.hasAttribute('data-del'))return;rows.splice(+e.target.closest('tr').getAttribute('data-i'),1);save();draw()});
+  sel.addEventListener('change',function(){if(sel.value==='')return;var p=PRESETS[+sel.value];rows.push({t:p[0],a:p[1],l:p[2],i:p[3],o:'',m:p[4]});sel.value='';save();draw()});
+  document.getElementById('rr-add').addEventListener('click',function(){rows.push({t:'',a:'',l:3,i:3,o:'',m:''});save();draw();var ins=tb.querySelectorAll('input[data-f="t"]');ins[ins.length-1].focus()});
+  document.getElementById('rr-reset').addEventListener('click',function(){if(confirm('Clear every risk from this register?')){rows=[];save();draw()}});
+  document.getElementById('rr-print').addEventListener('click',function(){window.print()});
+  document.getElementById('rr-csv').addEventListener('click',function(){
+    var q=function(v){return '"'+String(v==null?'':v).replace(/"/g,'""')+'"'};
+    var csv=['Risk,Area,Likelihood,Impact,Score,Owner,Mitigation'].concat(rows.slice().sort(function(a,b){return sc(b)-sc(a)}).map(function(r){return [r.t,r.a,r.l,r.i,sc(r),r.o,r.m].map(q).join(',')})).join('\r\n');
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='risk-register.csv';a.click();
+  });
+function parseRows(t){return t.split(/\r?\n/).map(function(l){l=l.trim().replace(/^\||\|$/g,'');if(!l||/^[-|: ]+$/.test(l))return null;var sep=l.indexOf('\t')>=0?'\t':(l.indexOf('|')>=0?'|':',');var out=[],cur='',q=false;for(var i=0;i<l.length;i++){var c=l[i];if(c=='"'){q=!q;continue}if(c===sep&&!q){out.push(cur.trim());cur='';continue}cur+=c}out.push(cur.trim());return out}).filter(Boolean)}
+  document.getElementById('rr-import').addEventListener('click',function(){
+    var n=0;parseRows(document.getElementById('rr-paste').value).forEach(function(c){var l=parseInt(c[2],10),i=parseInt(c[3],10);if(!c[0]||isNaN(l)||isNaN(i))return;rows.push({t:c[0],a:c[1]||'',l:Math.min(5,Math.max(1,l)),i:Math.min(5,Math.max(1,i)),o:c[4]||'',m:c[5]||''});n++});
+    save();draw();document.getElementById('rr-imsg').textContent=n?n+' risk'+(n>1?'s':'')+' added.':'No rows recognised. Check the column order.';if(n)document.getElementById('rr-paste').value='';
+  });
+  draw();
+})();
+</script>
