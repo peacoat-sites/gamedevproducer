@@ -53,7 +53,7 @@ description: "1:1 coaching, portfolio reviews, and mock interviews with Stephen 
       <li>What a hiring producer actually looks for, and what quietly sinks applications</li>
       <li>A prioritized list of changes you can make this week</li>
     </ul>
-    <a class="cw-btn" href="mailto:sbrenish@gmail.com?subject=Portfolio%20%26%20Resume%20Review">Request a session</a>
+    <a class="cw-btn" href="mailto:contact@gamedevproducer.com?subject=Portfolio%20%26%20Resume%20Review">Request a session</a>
   </div>
 
   <div class="cw-card">
@@ -64,7 +64,7 @@ description: "1:1 coaching, portfolio reviews, and mock interviews with Stephen 
       <li>Real-time feedback on how your answers land with an actual hiring manager</li>
       <li>The follow-ups interviewers use to separate coordinators from producers</li>
     </ul>
-    <a class="cw-btn" href="mailto:sbrenish@gmail.com?subject=Mock%20Production%20Interview">Request a session</a>
+    <a class="cw-btn" href="mailto:contact@gamedevproducer.com?subject=Mock%20Production%20Interview">Request a session</a>
   </div>
 
   <div class="cw-card">
@@ -75,7 +75,7 @@ description: "1:1 coaching, portfolio reviews, and mock interviews with Stephen 
       <li>Real strategy for the specific studio, role, or situation you're facing</li>
       <li>Ongoing option available for people working a defined goal</li>
     </ul>
-    <a class="cw-btn" href="mailto:sbrenish@gmail.com?subject=1%3A1%20Production%20Coaching">Request a session</a>
+    <a class="cw-btn" href="mailto:contact@gamedevproducer.com?subject=1%3A1%20Production%20Coaching">Request a session</a>
   </div>
 
 </div>
