@@ -5,7 +5,7 @@ draft: false
 description: "Game producers earn about $74K to $160K on average depending on the source, from $45K for associates to $400K+ for AAA directors. See pay by level and studio size."
 image: "/img/heroes/27559554.jpg"
 categories: ["role identity"]
-tags: ["game", "producer", "salary", "ranges", "studio"]
+tags: ["salaries", "career path"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "game-producer-salary-ranges-by-studio-size-and-role"

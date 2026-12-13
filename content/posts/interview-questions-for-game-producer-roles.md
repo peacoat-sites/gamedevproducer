@@ -5,7 +5,7 @@ draft: false
 description: "Ace your next game producer interview with essential questions covering production pipelines, team leadership, budgeting, and game development workflows."
 image: "/img/heroes/9071736.jpg"
 categories: ["careers"]
-tags: ["interview", "questions", "game", "producer", "roles"]
+tags: ["hiring", "career path"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -5,7 +5,7 @@ draft: false
 description: "House House used AI for under 0.1% of Big Walk's code and still faced backlash. What that means for small studios, and how to write an AI disclosure policy before launch."
 image: "/img/heroes/36706459.jpg"
 categories: ["trending"]
-tags: ["ai", "indie studios", "disclosure", "house house"]
+tags: ["ai in games", "industry news"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

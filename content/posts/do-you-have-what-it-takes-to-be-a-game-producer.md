@@ -5,7 +5,7 @@ image: "/img/heroes/7849513.jpg"
 description: "Take this fun 7-question quiz to find out if game producer is the right career fit for you. Test your instincts for organizing teams, shipping games, and herding chaos."
 slug: "do-you-have-what-it-takes-to-be-a-game-producer"
 date: 2026-05-27T10:00:00+00:00
-tags: ["game producer", "game dev careers", "career quiz", "production", "breaking into games"]
+tags: ["career path", "team management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."

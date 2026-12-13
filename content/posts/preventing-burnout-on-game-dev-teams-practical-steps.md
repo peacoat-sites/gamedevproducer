@@ -5,7 +5,7 @@ draft: false
 description: "Learn practical strategies to prevent burnout on game dev teams, improve work-life balance, boost morale, and keep your crew motivated through crunch and beyond"
 image: "/img/heroes/7414226.jpg"
 categories: ["team psychology"]
-tags: ["preventing", "burnout", "game", "teams", "practical"]
+tags: ["burnout prevention", "team management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "preventing-burnout-on-game-dev-teams-practical-steps"

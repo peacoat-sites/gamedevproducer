@@ -6,7 +6,7 @@ draft: false
 description: "How to market an indie game with little money: why wishlists are the metric, what Steam does with them, where a small budget should go, and the math that rules out most paid ads."
 image: "/img/heroes/7046705.jpg"
 categories: ["publishing"]
-tags: ["market", "indie", "game", "budget"]
+tags: ["marketing", "indie business", "steam"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

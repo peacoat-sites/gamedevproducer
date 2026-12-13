@@ -5,7 +5,7 @@ draft: false
 description: "Streamline your game development pipeline with effective asset management workflows. Learn best practices for organizing, versioning, and tracking game assets."
 image: "/img/heroes/8786987.jpg"
 categories: ["production"]
-tags: ["asset", "management", "workflow", "game", "studios"]
+tags: ["art production", "version control", "build pipeline"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

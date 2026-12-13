@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to write effective user stories for game features that keep your team aligned and players happy with clear, actionable formats and examples."
 image: "/img/heroes/7888981.jpg"
 categories: ["project management"]
-tags: ["write", "good", "user", "stories", "game"]
+tags: ["agile methods", "documentation"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

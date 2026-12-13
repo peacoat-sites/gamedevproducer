@@ -6,7 +6,7 @@ draft: false
 description: "Do you need a degree to become a game producer? What studios actually hire on, what degree programs do well and badly, and a structured self-taught path built around shipping and documenting real work."
 image: "/img/heroes/3987066.jpg"
 categories: ["careers"]
-tags: ["game", "production", "degree", "self", "taught"]
+tags: ["career path", "resume and portfolio"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

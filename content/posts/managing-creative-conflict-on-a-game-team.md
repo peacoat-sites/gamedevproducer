@@ -6,7 +6,7 @@ draft: false
 description: "Handle creative conflict on a game team by setting decision rules early. Covers what to do mid-dispute and how conflict varies by team size."
 image: "/img/heroes/6803519.jpg"
 categories: ["team management"]
-tags: ["managing", "creative", "conflict", "game", "team"]
+tags: ["team management", "feedback and critique"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

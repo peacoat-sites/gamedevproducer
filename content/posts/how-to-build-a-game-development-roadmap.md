@@ -5,7 +5,7 @@ draft: false
 description: "How to build a game development roadmap that holds up, with a milestone template: gates, the vertical slice, scope decisions, certification windows, and live-service content plans."
 image: "/img/heroes/7964147.jpg"
 categories: ["project management"]
-tags: ["build", "game", "development", "roadmap"]
+tags: ["production planning", "milestones", "launch planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-build-a-game-development-roadmap"

@@ -5,7 +5,7 @@ draft: false
 description: "How console game certification works: platform requirements (TRC, XR, Nintendo Guidelines), age ratings, the submission steps, and common failures to avoid."
 image: "/img/heroes/4523032.jpg"
 categories: ["industry intel"]
-tags: ["console", "game", "certification", "process", "producers"]
+tags: ["console certification", "testing and qa"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "console-game-certification-process-for-producers"

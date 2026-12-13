@@ -6,7 +6,7 @@ draft: false
 description: "Learn what game studios want to see on your producer resume, including essential skills, metrics, and formatting tips to land interviews."
 image: "/img/heroes/27559482.jpg"
 categories: ["careers"]
-tags: ["write", "game", "producer", "resume"]
+tags: ["resume and portfolio", "career path"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -6,7 +6,7 @@ draft: false
 description: "Which CI system should a game studio use? Compare GitHub Actions, Jenkins, Unity Build Automation and Horde, then follow a Unity and GameCI setup walkthrough."
 image: "/img/heroes/276452.jpg"
 categories: ["production"]
-tags: ["build", "pipeline", "game"]
+tags: ["build pipeline", "dev tools"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

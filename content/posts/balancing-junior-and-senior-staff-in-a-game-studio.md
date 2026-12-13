@@ -5,7 +5,7 @@ draft: false
 description: "Learn how top game studios balance 60% junior developers with 40% seniors to boost innovation, reduce costs, and maintain quality."
 image: "/img/heroes/7915250.jpg"
 categories: ["team management"]
-tags: ["balancing", "junior", "senior", "staff", "game"]
+tags: ["hiring", "team management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

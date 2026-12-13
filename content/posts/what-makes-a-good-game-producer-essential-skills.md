@@ -5,7 +5,7 @@ draft: false
 description: "Discover the essential skills every game producer needs to succeed, from leadership and communication to budgeting and project management in game development."
 image: "/img/heroes/7862519.jpg"
 categories: ["role identity"]
-tags: ["what", "makes", "good", "game", "producer"]
+tags: ["team management", "career path"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "what-makes-a-good-game-producer-essential-skills"

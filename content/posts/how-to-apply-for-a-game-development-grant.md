@@ -6,7 +6,7 @@ draft: false
 description: "How to apply for a game development grant: check eligibility, answer the funder's mandate, write a credible production plan and budget, and submit on time. With a verified list of 22 programs."
 image: "/img/heroes/4974916.jpg"
 categories: ["budgeting"]
-tags: ["apply", "game", "development", "grant"]
+tags: ["funding and grants", "indie business"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

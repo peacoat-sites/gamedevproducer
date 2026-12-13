@@ -5,7 +5,7 @@ draft: false
 description: "Learn what executive producers do in game development, their responsibilities in managing teams, budgets, and creative vision from concept to launch."
 image: "/img/heroes/6804068.jpg"
 categories: ["careers"]
-tags: ["executive producer", "game producer roles", "game studios"]
+tags: ["career path", "team management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

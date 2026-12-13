@@ -6,7 +6,7 @@ draft: false
 description: "Why game schedules need explicit buffer, the difference between task and milestone buffer, how much to plan by phase, and how to defend buffer when leadership wants it cut."
 image: "/img/heroes/760720.jpg"
 categories: ["planning"]
-tags: ["buffer", "time", "game", "schedules", "matters"]
+tags: ["production planning", "task estimation", "milestones"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

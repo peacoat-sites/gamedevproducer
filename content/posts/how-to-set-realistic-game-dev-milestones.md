@@ -5,7 +5,7 @@ draft: false
 description: "Set game milestones around deliverables, not dates, using historical data and risk reviews at each one, and brief stakeholders and publishers."
 image: "/img/heroes/7947841.jpg"
 categories: ["milestones"]
-tags: ["realistic", "game", "milestones"]
+tags: ["milestones", "risk management", "production planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-set-realistic-game-dev-milestones"

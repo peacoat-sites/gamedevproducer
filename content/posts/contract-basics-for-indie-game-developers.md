@@ -6,7 +6,7 @@ draft: false
 description: "The contracts indie game developers actually sign, from contractor and co-founder agreements to publishing deals: the clauses that matter, why IP assignment needs to be in writing, and the red flags that mean stop and get a lawyer."
 image: "/img/heroes/7841836.jpg"
 categories: ["strategy"]
-tags: ["contract", "basics", "indie", "game", "developers"]
+tags: ["contracts", "publishing deals"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

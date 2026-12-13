@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to set up continuous integration for games, automate testing workflows, and deploy faster without breaking production builds."
 image: "/img/heroes/8438956.jpg"
 categories: ["tools"]
-tags: ["continuous", "integration", "game"]
+tags: ["build pipeline", "testing and qa"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

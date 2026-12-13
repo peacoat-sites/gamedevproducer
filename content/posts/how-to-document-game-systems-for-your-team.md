@@ -6,7 +6,7 @@ draft: false
 description: "Good game documentation has three layers: intent, behavior and edge cases. Covers formats, drawing state machines, and getting the team to write docs."
 image: "/img/heroes/6557749.jpg"
 categories: ["production"]
-tags: ["document", "game", "systems", "your", "team"]
+tags: ["design documents", "documentation"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

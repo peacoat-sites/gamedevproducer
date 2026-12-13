@@ -5,7 +5,7 @@ draft: false
 description: "Create a winning game marketing roadmap with timeline planning, channel strategy, and launch tactics that drive player acquisition and engagement."
 image: "/img/heroes/7915392.jpg"
 categories: ["publishing"]
-tags: ["plan", "game", "marketing", "roadmap"]
+tags: ["marketing", "launch planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

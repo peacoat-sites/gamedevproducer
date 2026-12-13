@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to write a game production milestone document with clear goals, deliverables, and timelines to keep your development team on track and on budget."
 image: "/img/heroes/7580999.jpg"
 categories: ["pm frameworks"]
-tags: ["write", "game", "production", "milestone", "document"]
+tags: ["milestones", "documentation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-write-a-game-production-milestone-document"

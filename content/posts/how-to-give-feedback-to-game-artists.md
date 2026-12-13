@@ -6,7 +6,7 @@ draft: false
 description: "How to give feedback to game artists: describe what the art must do, match notes to the asset's stage, prioritize, and end reviews in agreement."
 image: "/img/heroes/8867373.jpg"
 categories: ["team management"]
-tags: ["give", "feedback", "game", "artists"]
+tags: ["feedback and critique", "art production"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

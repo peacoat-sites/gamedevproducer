@@ -5,7 +5,7 @@ draft: false
 description: "The best project management tools for game studios, including Jira, Notion and HacknPlan, plus how to manage contractors and a framework to choose."
 image: "/img/heroes/10376020.jpg"
 categories: ["project management"]
-tags: ["best", "project", "management", "tools", "game"]
+tags: ["dev tools", "production planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "best-project-management-tools-for-game-studios"

@@ -5,7 +5,7 @@ draft: false
 description: "Essential metrics and KPIs to monitor game project health, track team performance, and identify production issues before they escalate."
 image: "/img/heroes/38888656.jpg"
 categories: ["pm frameworks"]
-tags: ["tracking", "production", "health", "metrics", "game"]
+tags: ["production planning", "risk management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

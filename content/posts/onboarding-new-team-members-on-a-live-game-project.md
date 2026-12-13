@@ -5,7 +5,7 @@ draft: false
 description: "Discover proven strategies for onboarding new team members onto a live game project without disrupting updates, player experience, or your existing development "
 image: "/img/heroes/8550657.jpg"
 categories: ["team psychology"]
-tags: ["onboarding", "team", "members", "live", "game"]
+tags: ["live service", "team management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "onboarding-new-team-members-on-a-live-game-project"

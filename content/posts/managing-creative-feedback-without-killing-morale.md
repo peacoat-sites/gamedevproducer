@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to give and receive creative feedback that improves work without demoralising your team. Practical tips for leaders and collaborators to get results."
 image: "/img/heroes/21704604.jpg"
 categories: ["team psychology"]
-tags: ["managing", "creative", "feedback", "without", "killing"]
+tags: ["feedback and critique", "team management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "managing-creative-feedback-without-killing-morale"

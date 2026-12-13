@@ -5,7 +5,7 @@ draft: false
 description: "The creative director producer relationship explained: understand collaboration dynamics, roles, responsibilities, and best practices for successful creative pa"
 image: "/img/heroes/9809836.jpg"
 categories: ["role identity"]
-tags: ["creative", "director", "producer", "relationship", "explained"]
+tags: ["team management", "career path"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "the-creative-director-producer-relationship-explained"

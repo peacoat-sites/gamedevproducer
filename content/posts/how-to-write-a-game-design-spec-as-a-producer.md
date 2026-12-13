@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to create a comprehensive game design spec as a producer. Essential structure, templates, and best practices for documenting your game vision."
 image: "/img/heroes/27043900.jpg"
 categories: ["pm frameworks"]
-tags: ["write", "game", "design", "spec", "producer"]
+tags: ["design documents", "documentation"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

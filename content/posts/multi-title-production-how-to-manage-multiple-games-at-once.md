@@ -5,7 +5,7 @@ draft: false
 description: "Manage multiple games at once with a portfolio dashboard, written resource allocation, separate sprint rhythms and a P1 to P4 triage table."
 image: "/img/heroes/3977908.jpg"
 categories: ["industry intel"]
-tags: ["multi-title", "production", "manage", "multiple", "games"]
+tags: ["production planning", "team management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "multi-title-production-how-to-manage-multiple-games-at-once"

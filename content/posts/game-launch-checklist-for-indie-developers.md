@@ -5,7 +5,7 @@ draft: false
 description: "A step-by-step game launch checklist for indie developers: 90-day countdown, Steam page, press kit, technical checks, launch-day tasks and post-launch support."
 image: "/img/heroes/6557550.jpg"
 categories: ["publishing"]
-tags: ["game", "launch", "checklist", "indie", "developers"]
+tags: ["launch planning", "steam", "marketing"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "game-launch-checklist-for-indie-developers"

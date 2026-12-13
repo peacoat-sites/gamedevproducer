@@ -5,7 +5,7 @@ draft: false
 description: "Build a standout game producer portfolio with expert tips on showcasing projects, skills, and leadership to land your dream role in the industry."
 image: "/img/heroes/33357096.jpg"
 categories: ["careers"]
-tags: ["portfolio", "tips", "aspiring", "game", "producers"]
+tags: ["resume and portfolio", "career path"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

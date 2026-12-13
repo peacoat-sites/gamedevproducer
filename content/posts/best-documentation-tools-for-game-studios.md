@@ -6,7 +6,7 @@ draft: false
 description: "Compare top documentation tools designed for game development teams. Find the right platform for wikis, design docs, and collaboration."
 image: "/img/heroes/6804068.jpg"
 categories: ["project management"]
-tags: ["best", "documentation", "tools", "game", "studios"]
+tags: ["documentation", "dev tools", "design documents"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -6,7 +6,7 @@ draft: false
 description: "Double Fine and Compulsion Games left Xbox in July 2026 with their IP and runway funding. What independence costs, why IP is leverage but not a plan, Double Fine's layoffs, and the moves that decide what happens next."
 image: "/img/heroes/4841183.jpg"
 categories: ["trending"]
-tags: ["what", "going", "independent", "actually", "means"]
+tags: ["indie business", "industry news"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

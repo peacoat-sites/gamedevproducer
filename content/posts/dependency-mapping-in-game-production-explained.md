@@ -5,7 +5,7 @@ draft: false
 description: "Learn how dependency mapping streamlines game development workflows. Discover the 5 key steps to manage team tasks, deadlines, and resource allocation effective"
 image: "/img/heroes/7181100.jpg"
 categories: ["project management"]
-tags: ["dependency", "mapping", "game", "production", "explained"]
+tags: ["production planning", "risk management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

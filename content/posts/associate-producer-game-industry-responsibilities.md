@@ -6,7 +6,7 @@ draft: false
 description: "An associate producer in games tracks schedules and reports risk to senior producers. See a realistic week and how the role changes by studio type."
 image: "/img/heroes/933245.jpg"
 categories: ["careers"]
-tags: ["associate", "producer", "game", "industry", "responsibilities"]
+tags: ["career path", "risk management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

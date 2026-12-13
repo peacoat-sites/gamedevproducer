@@ -5,7 +5,7 @@ draft: false
 description: "A free Excel risk register template for game development, with probability and impact scoring, a heat map and example risks, plus how to build and review the register with your team."
 image: "/img/heroes/8171198.jpg"
 categories: ["pm frameworks"]
-tags: ["risk", "register", "template", "game", "development"]
+tags: ["risk management", "documentation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "risk-register-template-for-game-development"

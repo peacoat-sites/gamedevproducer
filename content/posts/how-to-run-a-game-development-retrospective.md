@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to run a game development retrospective that boosts team performance, uncovers key lessons, and helps your studio ship better games faster."
 image: "/img/heroes/13907429.jpg"
 categories: ["pm frameworks"]
-tags: ["game", "development", "retrospective"]
+tags: ["postmortems", "agile methods"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-run-a-game-development-retrospective"

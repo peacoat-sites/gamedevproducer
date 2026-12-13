@@ -5,7 +5,7 @@ draft: false
 description: "A post mortem in game development is a diagnostic tool. See why most fail, how to run the session, what to measure, and how to keep the lessons."
 image: "/img/heroes/7550286.jpg"
 categories: ["industry intel"]
-tags: ["game", "studio", "post-mortem", "process", "that"]
+tags: ["postmortems", "risk management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "game-studio-post-mortem-process-that-actually-works"

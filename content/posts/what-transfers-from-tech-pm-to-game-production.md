@@ -5,7 +5,7 @@ draft: false
 description: "Discover how tech PM skills like roadmapping, stakeholder management, and agile workflows translate seamlessly into game production roles and help you make the "
 image: "/img/heroes/7862518.jpg"
 categories: ["role identity"]
-tags: ["what", "transfers", "from", "tech", "game"]
+tags: ["career path", "resume and portfolio", "agile methods"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "what-transfers-from-tech-pm-to-game-production"

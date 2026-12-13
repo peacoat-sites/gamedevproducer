@@ -6,7 +6,7 @@ draft: false
 description: "A first playable milestone checklist for game producers: core loop, technical baseline, content threshold, and process documentation, with common failure modes."
 image: "/img/heroes/7915273.jpg"
 categories: ["milestones"]
-tags: ["first", "playable", "milestone", "checklist", "producers"]
+tags: ["milestones", "production planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

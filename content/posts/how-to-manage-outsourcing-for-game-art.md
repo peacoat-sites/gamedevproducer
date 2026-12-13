@@ -5,7 +5,7 @@ draft: false
 description: "Learn proven strategies to manage game art outsourcing effectively, reduce expenses, and maintain quality standards for your development team."
 image: "/img/heroes/39190674.jpg"
 categories: ["production"]
-tags: ["manage", "outsourcing", "game"]
+tags: ["outsourcing", "art production"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -5,7 +5,7 @@ draft: false
 description: "Plan game dev team capacity effectively with proven strategies. Learn to balance workloads, allocate resources, and hit deadlines without burning out your team."
 image: "/img/heroes/29901199.jpg"
 categories: ["pm frameworks"]
-tags: ["capacity", "planning", "game", "development", "teams"]
+tags: ["production planning", "team management", "task estimation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "capacity-planning-for-game-development-teams"

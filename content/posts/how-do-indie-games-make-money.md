@@ -6,7 +6,7 @@ draft: false
 description: "How indie games make money: premium sales, DLC, Early Access, free-to-play, crowdfunding, publisher deals, ports and subscription deals, with the trade-offs of each and how to plan revenue in pre-production."
 image: "/img/heroes/34803969.jpg"
 categories: ["industry intel"]
-tags: ["indie", "games", "make", "money"]
+tags: ["revenue models", "indie business", "publishing deals"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

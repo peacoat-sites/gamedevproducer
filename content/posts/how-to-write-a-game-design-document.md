@@ -5,7 +5,7 @@ draft: false
 description: "To write a game design document your team will read, use five core sections, the right length, and a plan to keep it current as the game changes."
 image: "/img/heroes/9572697.jpg"
 categories: ["production"]
-tags: ["write", "game", "design", "document"]
+tags: ["design documents", "documentation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-write-a-game-design-document"

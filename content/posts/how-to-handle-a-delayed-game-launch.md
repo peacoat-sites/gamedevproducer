@@ -6,7 +6,7 @@ draft: false
 description: "Delaying a game launch? Tell your publisher first, then announce a range, a reason and proof of progress to players, cost the delay, and reschedule platforms."
 image: "/img/heroes/15543125.jpg"
 categories: ["strategy"]
-tags: ["handle", "delayed", "game", "launch"]
+tags: ["launch planning", "risk management", "marketing"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

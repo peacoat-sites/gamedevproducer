@@ -5,7 +5,7 @@ draft: false
 description: "Undead Labs' employee buyout sheds light on how independent studios navigate financial challenges and ensure long-term survival in the competitive gaming indust"
 image: "/img/heroes/6125330.jpg"
 categories: ["trending"]
-tags: ["what", "undead", "labs'", "employee", "buyout"]
+tags: ["indie business", "industry news"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

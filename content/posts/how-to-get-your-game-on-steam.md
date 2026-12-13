@@ -5,7 +5,7 @@ draft: false
 description: "The Steam Direct fee is $100 per app, recouped at $1,000 in adjusted gross revenue. Covers account setup, store page, builds and revenue split."
 image: "/img/heroes/13450798.jpg"
 categories: ["publishing"]
-tags: ["your", "game", "steam"]
+tags: ["steam", "indie business"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

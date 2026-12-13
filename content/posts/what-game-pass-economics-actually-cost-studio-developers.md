@@ -6,7 +6,7 @@ draft: false
 description: "How subscription deals like Game Pass change a game's economics: certainty up front versus the long tail, what the 2026 Xbox restructure and the Luna Abyss layoffs show, and the questions to ask before you sign."
 image: "/img/heroes/15164001.jpg"
 categories: ["trending"]
-tags: ["what", "game", "pass", "economics", "actually"]
+tags: ["revenue models", "publishing deals"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

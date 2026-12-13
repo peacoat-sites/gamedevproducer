@@ -6,7 +6,7 @@ draft: false
 description: "Assassin's Creed Black Flag Resynced sold 2 million copies on day one while Ubisoft Barcelona, which helped build it, fought 51 layoffs. Why a hit doesn't protect a studio, what the strike asked for, and what developers should know before a restructuring."
 image: "/img/heroes/15688701.jpg"
 categories: ["trending"]
-tags: ["shipped", "fired:", "what", "ubisoft", "barcelona"]
+tags: ["industry news", "team management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

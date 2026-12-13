@@ -5,7 +5,7 @@ draft: false
 description: "A kanban board shows an indie game team what is in progress and stuck. Covers game-specific board setup, WIP limits and where kanban breaks down."
 image: "/img/heroes/7580842.jpg"
 categories: ["project management"]
-tags: ["kanban", "boards", "indie", "game", "teams"]
+tags: ["agile methods", "production planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -5,7 +5,7 @@ draft: false
 description: "Valve unexpectedly cancels Steam Next Fest, forcing indie game developers to rethink promotional strategies and release timelines for their upcoming titles."
 image: "/img/heroes/5474295.jpg"
 categories: ["trending"]
-tags: ["steam next fest", "valve", "indie marketing"]
+tags: ["steam", "marketing", "launch planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

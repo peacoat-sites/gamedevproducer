@@ -6,7 +6,7 @@ draft: false
 description: "Risk management for game developers starts with a simple risk register, scoring by probability and impact, and tools like Notion, Jira or Sheets.Â."
 image: "/img/heroes/7437491.jpg"
 categories: ["production"]
-tags: ["risk", "management", "game", "production", "explained"]
+tags: ["risk management", "production planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -5,7 +5,7 @@ draft: false
 description: "Unity Fellowship Offers $50K Grants With No Equity or IP Strings Attached. Learn how founders can access funding without giving up ownership or intellectual pro"
 image: "/img/heroes/39103020.jpg"
 categories: ["trending"]
-tags: ["unity", "fellowship", "offers", "$50k", "grants"]
+tags: ["funding and grants", "indie business"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

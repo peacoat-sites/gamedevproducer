@@ -6,7 +6,7 @@ draft: false
 description: "How game teams triage bugs without drowning: separating triage from fixing, a severity and priority model, the daily and weekly rhythm, filing standards, and a written policy for ship."
 image: "/img/heroes/27427258.jpg"
 categories: ["production"]
-tags: ["triage", "process", "game", "development", "teams"]
+tags: ["testing and qa", "production planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

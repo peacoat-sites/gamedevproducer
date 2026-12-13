@@ -5,7 +5,7 @@ draft: false
 description: "Passion culture in games can become a significant production risk. Learn how unrealistic expectations and overwork threaten project timelines and team wellbeing"
 image: "/img/heroes/7915303.jpg"
 categories: ["team psychology"]
-tags: ["passion", "culture", "games", "production", "risk"]
+tags: ["burnout prevention", "team management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "passion-culture-in-games-is-a-production-risk"

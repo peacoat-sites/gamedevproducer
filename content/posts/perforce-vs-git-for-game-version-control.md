@@ -5,7 +5,7 @@ draft: false
 description: "Git with LFS is enough for most small indie teams; Perforce pays off with large art teams and binary assets. Covers Unity Version Control, locking and cost."
 image: "/img/heroes/6804581.jpg"
 categories: ["pm frameworks"]
-tags: ["perforce", "game", "version", "control"]
+tags: ["version control", "dev tools"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

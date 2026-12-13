@@ -5,7 +5,7 @@ draft: false
 description: "Learn how indie game developers can build an effective QA testing workflow to catch bugs, improve gameplay, and ship polished games on time."
 image: "/img/heroes/6803522.jpg"
 categories: ["production"]
-tags: ["testing", "workflow", "indie", "games", "explained"]
+tags: ["testing and qa", "launch planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

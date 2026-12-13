@@ -6,7 +6,7 @@ draft: false
 description: "Organize a game studio task backlog as a decision queue: four layers, \"done means\" tickets, a Ready Backlog cap, and a short grooming cadence."
 image: "/img/heroes/7869303.jpg"
 categories: ["project management"]
-tags: ["organize", "game", "studio", "task", "backlog"]
+tags: ["agile methods", "production planning", "scope management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

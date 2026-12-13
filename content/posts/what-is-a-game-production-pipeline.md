@@ -5,7 +5,7 @@ draft: false
 description: "A game production pipeline is the end-to-end process of making a game, from concept to ship. See the stages, how disciplines connect, and the tools involved."
 image: "/img/heroes/4832263.jpg"
 categories: ["production"]
-tags: ["what", "game", "production", "pipeline"]
+tags: ["build pipeline", "production planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "what-is-a-game-production-pipeline"

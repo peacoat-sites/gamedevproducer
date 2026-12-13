@@ -6,7 +6,7 @@ draft: false
 description: "How a $10 itch.io bundle of 100+ games raised more than $170,000 for laid-off game workers in two weeks, how the UVW-CWA hardship fund works, and what mutual aid can and cannot do."
 image: "/img/heroes/6257212.jpg"
 categories: ["trending"]
-tags: ["itch.io", "hardship", "bundle", "turning", "layoffs"]
+tags: ["industry news", "indie business"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

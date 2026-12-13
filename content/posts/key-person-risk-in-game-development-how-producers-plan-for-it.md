@@ -5,7 +5,7 @@ draft: false
 description: "Learn how game development studios identify and mitigate key person risk through succession planning, documentation, and team redundancy strategies."
 image: "/img/heroes/6804084.jpg"
 categories: ["industry intel"]
-tags: ["person", "risk", "game", "development", "producers"]
+tags: ["risk management", "team management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

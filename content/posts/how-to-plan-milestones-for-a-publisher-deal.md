@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to set realistic milestones for your publisher deal. Establish timelines, track progress, and meet contractual obligations with strategic planning."
 image: "/img/heroes/7054502.jpg"
 categories: ["milestones"]
-tags: ["plan", "milestones", "publisher", "deal"]
+tags: ["publishing deals", "milestones", "contracts"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

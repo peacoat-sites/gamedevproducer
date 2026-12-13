@@ -5,7 +5,7 @@ draft: false
 description: "Content complete means every level, character, cutscene, and audio asset is in the build, even if rough. See how it differs from feature complete and alpha."
 image: "/img/heroes/9071711.jpg"
 categories: ["milestones"]
-tags: ["what", "content", "complete", "milestone", "games"]
+tags: ["milestones", "production planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

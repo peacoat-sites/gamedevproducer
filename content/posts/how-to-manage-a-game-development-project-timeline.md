@@ -5,7 +5,7 @@ draft: false
 description: "Game dev project management starts with a timeline you tend weekly. Covers building it, the weekly review, catching up when behind, and tools worth using."
 image: "/img/heroes/7580765.jpg"
 categories: ["project management"]
-tags: ["manage", "game", "development", "project", "timeline"]
+tags: ["production planning", "milestones", "dev tools"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-manage-a-game-development-project-timeline"

@@ -5,7 +5,7 @@ draft: false
 description: "Agile game development methodologies explained. Learn proven practices, sprint strategies, and tools that actually work for game development teams in real proje"
 image: "/img/heroes/8117407.jpg"
 categories: ["pm frameworks"]
-tags: ["agile", "game", "development", "what", "actually"]
+tags: ["agile methods", "production planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "agile-game-development-what-actually-works-in-practice"

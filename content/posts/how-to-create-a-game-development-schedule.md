@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to create a game development schedule in 7 steps: size features, set milestone gates, add buffer, and track actuals so your timeline holds up."
 image: "/img/heroes/273153.jpg"
 categories: ["planning"]
-tags: ["create", "game", "development", "schedule"]
+tags: ["production planning", "milestones", "task estimation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-create-a-game-development-schedule"

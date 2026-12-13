@@ -5,7 +5,7 @@ draft: false
 description: "Estimate game development costs by splitting design, programming, art and marketing, then spotting hidden costs and presenting numbers to stakeholders."
 image: "/img/heroes/9260568.jpg"
 categories: ["budgeting"]
-tags: ["estimate", "game", "development", "costs"]
+tags: ["production planning", "task estimation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "how-to-estimate-game-development-costs"

@@ -6,7 +6,7 @@ draft: false
 description: "Should a game contractor take revenue share or a flat fee? How to value the work you are deferring, run the numbers, spot predatory contract terms, and negotiate a fair hybrid deal."
 image: "/img/heroes/6804068.jpg"
 categories: ["budgeting"]
-tags: ["revenue", "share", "salary", "game", "contractors"]
+tags: ["contracts", "salaries", "revenue models"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -5,7 +5,7 @@ draft: false
 description: "Game post-mortems keep showing the same production failures: scope creep, poor communication, crunch, and bad estimates. See each pattern and how to fix it."
 image: "/img/heroes/7437090.jpg"
 categories: ["industry intel"]
-tags: ["what", "game", "post-mortems", "reveal", "about"]
+tags: ["postmortems", "scope management", "task estimation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "what-game-post-mortems-reveal-about-production-failures"

@@ -6,7 +6,7 @@ draft: false
 description: "Estimate game dev task time with three-point estimation, the 3-day breakdown rule, and velocity tracking, plus buffers by task type and hidden work."
 image: "/img/heroes/33433704.jpg"
 categories: ["project management"]
-tags: ["estimate", "task", "time", "game", "development"]
+tags: ["task estimation", "agile methods"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

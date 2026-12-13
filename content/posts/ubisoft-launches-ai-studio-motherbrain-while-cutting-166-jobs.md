@@ -5,7 +5,7 @@ draft: false
 description: "Ubisoft launches AI studio Motherbrain to revolutionize game development, but the company cuts 166 jobs amid industry restructuring efforts."
 image: "/img/heroes/37005337.jpg"
 categories: ["trending"]
-tags: ["ubisoft", "launches", "studio", "motherbrain", "while"]
+tags: ["ai in games", "industry news"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

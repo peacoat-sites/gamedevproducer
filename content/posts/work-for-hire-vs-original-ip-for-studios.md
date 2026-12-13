@@ -5,7 +5,7 @@ draft: false
 description: "Understand the financial, legal, and creative differences between work-for-hire contracts and original IP ownership for production studios."
 image: "/img/heroes/8089249.jpg"
 categories: ["strategy"]
-tags: ["work", "hire", "original", "studios"]
+tags: ["contracts", "revenue models"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

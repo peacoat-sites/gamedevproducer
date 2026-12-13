@@ -5,7 +5,7 @@ draft: false
 description: "How to hire your first game developer: match your bottleneck to a role, then judge portfolios, weigh contractor vs. employee, and set pay."
 image: "/img/heroes/36706460.jpg"
 categories: ["team management"]
-tags: ["hiring", "your", "first", "game", "developer"]
+tags: ["hiring", "contracts"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "hiring-your-first-game-developer-guide"

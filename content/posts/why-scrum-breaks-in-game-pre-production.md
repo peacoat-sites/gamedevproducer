@@ -5,7 +5,7 @@ draft: false
 description: "Discover why Scrum often fails during game pre-production and learn which agile approaches better support the creative, exploratory nature of early game develop"
 image: "/img/heroes/7437491.jpg"
 categories: ["pm frameworks"]
-tags: ["scrum", "breaks", "game", "pre-production"]
+tags: ["agile methods", "production planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "why-scrum-breaks-in-game-pre-production"

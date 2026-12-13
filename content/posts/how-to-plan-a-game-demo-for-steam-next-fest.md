@@ -6,7 +6,7 @@ draft: false
 description: "A Steam Next Fest guide with Valve's real deadlines for February and June 2027, eligibility rules, a week-by-week timeline and how to scope your demo."
 image: "/img/heroes/26580905.jpg"
 categories: ["publishing"]
-tags: ["plan", "game", "demo", "steam", "next"]
+tags: ["steam", "marketing", "launch planning"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

@@ -5,7 +5,7 @@ draft: false
 description: "Why game developers leave after a successful launch, from post-crunch exhaustion to career timing, and what producers can do in the 90 days after ship."
 image: "/img/heroes/340152.jpg"
 categories: ["team psychology"]
-tags: ["game", "developers", "leave", "after", "successful"]
+tags: ["burnout prevention", "career path"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "why-game-developers-leave-after-a-successful-launch"

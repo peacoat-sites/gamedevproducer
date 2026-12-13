@@ -6,7 +6,7 @@ draft: false
 description: "Create a winning GaaS roadmap with strategies for content updates, player retention, monetization, and long-term engagement that keep players coming back."
 image: "/img/heroes/7776195.jpg"
 categories: ["planning"]
-tags: ["plan", "games", "service", "roadmap"]
+tags: ["live service", "revenue models"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

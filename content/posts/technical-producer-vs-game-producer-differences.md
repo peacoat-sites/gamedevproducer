@@ -6,7 +6,7 @@ draft: false
 description: "A technical producer owns the build pipeline, tools, and engineering roadmap. See what the role does day to day and how it differs from a game producer."
 image: "/img/heroes/15543122.jpg"
 categories: ["careers"]
-tags: ["technical", "producer", "game", "producer", "differences"]
+tags: ["career path", "build pipeline"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

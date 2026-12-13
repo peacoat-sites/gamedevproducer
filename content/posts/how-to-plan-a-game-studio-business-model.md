@@ -5,7 +5,7 @@ draft: false
 description: "How to build a game studio business plan: pick revenue models, calculate burn rate and runway, and keep a financial model you update monthly."
 image: "/img/heroes/7915395.jpg"
 categories: ["strategy"]
-tags: ["plan", "game", "studio", "business", "model"]
+tags: ["indie business", "revenue models"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

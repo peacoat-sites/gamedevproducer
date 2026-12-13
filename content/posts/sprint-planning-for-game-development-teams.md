@@ -5,7 +5,7 @@ draft: false
 description: "Sprint planning for game dev teams: check capacity, map dependencies, flag risk, break down creative tasks, and handle mid-sprint changes without losing velocity."
 image: "/img/heroes/1181343.jpg"
 categories: ["pm frameworks"]
-tags: ["sprint", "planning", "game", "development", "teams"]
+tags: ["agile methods", "task estimation"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "sprint-planning-for-game-development-teams"

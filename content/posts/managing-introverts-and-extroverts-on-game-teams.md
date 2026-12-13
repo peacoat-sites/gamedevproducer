@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to manage introverts and extroverts on game teams effectively. Discover strategies to balance communication styles and boost collaboration and product"
 image: "/img/heroes/9071464.jpg"
 categories: ["team psychology"]
-tags: ["managing", "introverts", "extroverts", "game", "teams"]
+tags: ["team management"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "managing-introverts-and-extroverts-on-game-teams"

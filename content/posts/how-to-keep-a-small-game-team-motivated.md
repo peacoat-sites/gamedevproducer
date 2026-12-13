@@ -6,7 +6,7 @@ draft: false
 description: "Keep a small game team motivated by making progress visible and giving ownership, plus spotting early signs, boredom, and the long middle slump."
 image: "/img/heroes/6803525.jpg"
 categories: ["team management"]
-tags: ["keep", "small", "game", "team", "motivated"]
+tags: ["burnout prevention", "team management"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"

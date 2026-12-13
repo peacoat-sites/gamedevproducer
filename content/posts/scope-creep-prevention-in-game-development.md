@@ -5,7 +5,7 @@ draft: false
 description: "Learn proven strategies to prevent scope creep in game development, keep projects on track, meet deadlines, and deliver polished games without budget overruns."
 image: "/img/heroes/3619325.jpg"
 categories: ["pm frameworks"]
-tags: ["scope", "creep", "prevention", "game", "development"]
+tags: ["scope management", "production planning"]
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 slug: "scope-creep-prevention-in-game-development"
