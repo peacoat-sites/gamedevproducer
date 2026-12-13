@@ -1,0 +1,5 @@
+[
+  {"label": "Break into production", "desc": "Entry roles, moving over from QA or PM, building proof, and who's hiring.", "url": "/break-into-game-production/"},
+  {"label": "Produce with AI", "desc": "Connectors, workflows and prompts for status, resourcing and risk.", "url": "/ai-for-game-producers/"},
+  {"label": "Production fundamentals", "desc": "Every phase from concept to live ops, with planning tools.", "url": "/game-production-guide/"}
+]

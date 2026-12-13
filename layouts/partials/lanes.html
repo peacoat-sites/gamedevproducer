@@ -1,0 +1,14 @@
+{{- $l := site.Data.lanes -}}
+{{- if $l -}}
+{{- if eq .v "footer" -}}
+<nav class="lanes-ft" aria-label="Explore">
+<style>.lanes-ft{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:28px 0 8px;padding:14px 0;border-top:1px solid var(--border,#e2e8f0);border-bottom:1px solid var(--border,#e2e8f0);font-size:.9rem}.lanes-ft span{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#64748b)}.lanes-ft a{color:var(--text,#0f172a);text-decoration:none;font-weight:600}.lanes-ft a:hover{color:var(--accent,#4338ca)}</style>
+<span>Explore</span>{{ range $l }}{{ if ne .url $.page.RelPermalink }}<a href="{{ .url }}">{{ .label }} &rarr;</a>{{ end }}{{ end }}
+</nav>
+{{- else -}}
+<section class="lanes" aria-label="Explore the site">
+<style>.lanes{max-width:1180px;margin:26px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.lane{display:block;padding:16px 18px;border-radius:14px;border:1px solid var(--border,#e2e8f0);background:var(--surface,#fff);text-decoration:none;transition:border-color .15s,transform .15s}.lane:hover{border-color:var(--accent,#4338ca);transform:translateY(-1px)}.lane b{display:block;color:var(--text,#0f172a);font-size:1rem;margin-bottom:4px}.lane span{color:var(--muted,#64748b);font-size:.86rem;line-height:1.45}@media(max-width:760px){.lanes{grid-template-columns:1fr}}</style>
+{{ range $l }}<a class="lane" href="{{ .url }}"><b>{{ .label }} &rarr;</b><span>{{ .desc }}</span></a>{{ end }}
+</section>
+{{- end -}}
+{{- end -}}
