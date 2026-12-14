@@ -1,9 +1,9 @@
 ---
-title: "Steam Next Fest Guide: Plan Your Demo, Timeline and Scope"
+title: "How to Prepare for Steam Next Fest as a Game Producer"
 date: 2026-07-24T10:31:45.350409+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "A Steam Next Fest guide with Valve's real deadlines for February and June 2027, eligibility rules, a week-by-week timeline and how to scope your demo."
+description: "Prepare for Steam Next Fest by working back from Valve's deadlines: pick one edition, scope a one-hook demo, playtest cold and submit for review early."
 image: "/img/heroes/26580905.jpg"
 categories: ["publishing"]
 tags: ["steam", "marketing", "launch planning"]
@@ -26,9 +26,9 @@ faqs:
     a: "Demo downloads, how long players play (and where they stop), and wishlists gained during the event. The point where players stop playing is the most actionable data you will get, because it tells you exactly where the demo lost them."
 ---
 
-A Next Fest demo is a product in its own right. Players will try it, judge it and drop it exactly as they would a released game, and you get one week to make the impression. Plan it as a launch, not as a build you upload the night before.
+**To prepare for Steam Next Fest, work backward from Valve's deadlines, not the festival dates.** Registration closes about six to seven weeks before the event, and the demo and store page must be in review early enough to be live when Press Preview opens. Each game gets only one Next Fest, so a producer's first decision is which edition fits the launch date, and the second is locking demo scope around one hook.
 
-Before you start, it helps to know what wishlists are worth to you: the [Steam wishlist calculator](/steam-wishlist-to-sales/) estimates launch-week sales from a wishlist count.
+The rest of the article covers the 2027 deadlines, a week-by-week timeline, demo scope, cold playtesting, store page preparation, streaming and creator outreach, and what to review afterward.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Next Fest runs three times a year, and registration closes about six to seven weeks before each one.</li><li style="margin:5px 0">Your game gets exactly one Next Fest, so pick the edition closest to launch that you can be ready for.</li><li style="margin:5px 0">Scope the demo around one hook, delivered in a session most players finish.</li><li style="margin:5px 0">A cold playtest with strangers is the most valuable hour of the whole process.</li><li style="margin:5px 0">Get the demo and store page into Valve's review early enough to be live when Press Preview opens.</li></ul></div>
 

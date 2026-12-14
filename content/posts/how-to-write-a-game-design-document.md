@@ -1,8 +1,8 @@
 ---
-title: "How to Write a Game Design Document (GDD) Step by Step"
+title: "How to Make a Game Design Document Your Team Will Use"
 date: 2026-06-04T12:23:59.741108+00:00
 draft: false
-description: "To write a game design document your team will read, use five core sections, the right length, and a plan to keep it current as the game changes."
+description: "Make a game design document with five core sections (pitch, mechanics, content, game feel, open questions) and keep it current as the game changes."
 image: "/img/heroes/9572697.jpg"
 categories: ["production"]
 tags: ["design documents", "documentation"]
@@ -27,14 +27,12 @@ faqs:
     a: "A pitch document is built to convince a publisher or investor, so it leads with the hook, the audience, and the core experience. A GDD is a working tool for the team, so it adds enough mechanical detail that someone could build a prototype from it. The one-page pitch at the top of a GDD can double as the start of a pitch document."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most game design documents are dead on arrival. Not because the designer didn't care, not because the game idea was bad. Because the writer confused thoroughness with usefulness, and produced something so dense that nobody on the team actually read it.
+**To make a game design document, build a short, shared reference from five sections: a one-page pitch, core mechanics, a content inventory, game feel and references, and open questions.** The content inventory is the producer's main scoping tool, and open questions with decision deadlines show which calls still need closing. Length and format depend on the audience: a solo developer needs a decision journal, a team needs something programmers, artists and producers can all read, and a publisher pitch leans toward a pitch deck.
 
-It's a classic first-timer mistake, and an easy one to make. To write a game design document that gets used, keep it short and build it from five sections: a one-page pitch, core mechanics, a content inventory, game feel and references, and a list of open questions. Picture the beautifully formatted hundred-page GDD instead: four levels of nested headings, a five-page fictional history of a kingdom the player will spend forty minutes in. The lead programmer reads the first dozen pages, then asks to be walked through the rest verbally. That conversation takes twenty minutes. The document took six weeks.
-
-The fix is a mindset shift: stop treating the GDD as a document and start treating it as a communication tool with a specific job to do. Different job, different output entirely.
+The rest of the article covers what a GDD is for, each section in detail, length and wiki tooling, keeping the document current, a "what this game is not" section for scope control, and making it readable for non-designers.
 
 ## What a GDD Is Actually For
 

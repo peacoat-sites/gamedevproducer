@@ -1,8 +1,8 @@
 ---
-title: "Get Your Game on Steam: The $100 Fee and What Comes Next"
+title: "How Much Does It Cost to Publish a Game on Steam?"
 date: 2026-11-18T17:22:31.854715+00:00
 draft: false
-description: "The Steam Direct fee is $100 per app, recouped at $1,000 in adjusted gross revenue. Covers account setup, store page, builds and revenue split."
+description: "Publishing on Steam costs $100 per app through the Steam Direct fee, credited back at $1,000 in revenue. See setup, review timing, and Valve's revenue cut."
 image: "/img/heroes/13450798.jpg"
 categories: ["publishing"]
 tags: ["steam", "indie business"]
@@ -27,14 +27,12 @@ faqs:
     a: "Yes. Steam charges a Steam Direct fee of $100 per app, paid once for each game you publish. There is no ongoing listing fee, but Valve does take its standard revenue share from your sales."
   - q: "Is the $100 Steam Direct fee refundable?"
     a: "Valve credits the $100 back to your developer account once your game earns $1,000 in adjusted gross revenue. If the game never reaches that amount, you do not get the fee back."
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-It costs $100 per app to put a game on Steam. That is the Steam Direct fee, a one-time payment for each title you publish, and it is the only required upfront cost. Valve credits it back to your developer account once the game earns $1,000 in adjusted gross revenue (more on what [that actually](/posts/game-studio-post-mortem-process-that-actually-works/) buys you below). Beyond the fee, getting on Steam is not complicated: the platform is more open than it's ever been, and Valve has published clear documentation covering nearly every step. What trips people up isn't the process itself, it's the parts nobody tells you about: review timelines, the build submission checklist, the metadata decisions that affect discoverability before your game ever goes live.
+**Publishing a game on Steam costs $100 per app, paid as the Steam Direct fee, and it is the only required upfront cost.** Valve credits it back to the developer account once the game earns $1,000 in adjusted gross revenue, so a producer only loses it if the game earns nothing. The ongoing cost to budget for is Valve's default 30% revenue cut, which falls on larger sales tiers.
 
-Here's what you actually need to know, in the order you'll need to know it.
-
-The $100 fee (called the "Steam Direct fee") is a deposit, not a one-time charge you lose. Valve credits it back to your developer account once your game earns $1,000 in adjusted gross revenue. It's not a large barrier, but it does mean that if your game earns nothing, you're out $100. That's intentional. It filters out placeholder submissions without meaningfully blocking anyone with a real project.
+The rest of the article covers what a producer needs to schedule: Steamworks account and tax setup, store page requirements, build submission and review timing, and the revenue split and regional pricing.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The Steam Direct fee is $100 per app; Valve recoup it once your game earns $1,000 in revenue.</li><li style="margin:5px 0">Valve's review period after your first build submission is typically 2-5 business days, but can extend.</li><li style="margin:5px 0">You need a Steamworks account, a legal entity or individual with tax info on file, and a completed store page before your game can go live.</li><li style="margin:5px 0">Setting your release date to "Coming Soon" before you're ready is free and starts building your wishlist immediately.</li><li style="margin:5px 0">Steam takes a 30% revenue cut by default; this drops to 25% after $10M in lifetime sales on Steam, and 20% after $50M.</li></ul></div>

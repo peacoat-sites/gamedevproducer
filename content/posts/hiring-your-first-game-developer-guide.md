@@ -1,8 +1,8 @@
 ---
-title: "How to Hire Your First Game Developer"
+title: "How to Hire a Game Developer and Pick the Right First Role"
 date: 2026-06-11T12:26:14.180801+00:00
 draft: false
-description: "How to hire your first game developer: match your bottleneck to a role, then judge portfolios, weigh contractor vs. employee, and set pay."
+description: "Hire the game developer whose role fixes your biggest blocker, and start with a contractor. Learn where to find talent, vet portfolios, and set pay."
 image: "/img/heroes/36706460.jpg"
 categories: ["team management"]
 tags: ["hiring", "contracts"]
@@ -23,9 +23,11 @@ faqs:
    a: "Sixty days is a reasonable starting point for most first hires on an indie project. Long enough for both of you to understand the working rhythm and see real output. Short enough that a bad fit doesn't cost you four months of runway. Structure it around a defined deliverable rather than just time: 'complete the movement system and first enemy AI by this date' beats 'work for sixty days.'"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-14T16:00:00Z
 ---
-Most first-time game studio founders hire wrong. Not because they don't care, but because they hire the person they *like talking to* rather than the person who can actually ship the thing they're trying to build. Liking someone is not a hiring criterion. Let's get into what actually is.
+**Hire the role that removes your biggest blocker to shipping, and make that first hire a contractor unless you have meaningful funding.** A producer should write down the three things that, if undone, mean the game does not ship, then match them to a role such as a generalist programmer, artist or audio specialist. A full-time employee with equity only makes sense with funding of $500,000 or more and a team of five-plus.
+
+The rest of this article covers where to find candidates, how to read portfolios, contractor versus employee tradeoffs, interview questions, and what to pay.
 
 
 <div class="value-module">

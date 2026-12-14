@@ -1,8 +1,8 @@
 ---
-title: "Game Development Cost: How to Estimate Budgets Step by Step"
+title: "How to Estimate Game Development Cost Step by Step"
 date: 2026-05-30T10:57:12.583154+00:00
 draft: false
-description: "Estimate game development costs by splitting design, programming, art and marketing, then spotting hidden costs and presenting numbers to stakeholders."
+description: "Game development cost equals people times months times loaded monthly cost, plus non-people costs. Estimate it by task, add contingency and present a range."
 image: "/img/heroes/9260568.jpg"
 categories: ["budgeting"]
 tags: ["production planning", "task estimation"]
@@ -23,9 +23,11 @@ faqs:
    a: "At every major milestone, after any significant scope change, and whenever actual velocity diverges from planned velocity for two or more consecutive sprints. Estimates aren't a contract. They're a living forecast. Treating them as fixed after pre-production is one of the most common ways studios walk into production debt without noticing until it's too late."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-14T16:00:00Z
 ---
-Most studios don't blow their budgets on big decisions. They bleed out on the small ones nobody estimated properly. The character rig that needed three passes. The audio implementation that got scoped as "two weeks" by someone who'd never opened FMOD. The month of crunch that cost nothing on paper and cost everything in turnover afterward. Estimation isn't a box you check before funding. It's the skill that separates studios that ship from studios that send a heartfelt update to their Kickstarter backers explaining why the game is five years late.
+**Game development cost depends on scope, team size, location and engine choice, and a producer estimates it as people multiplied by months multiplied by loaded monthly cost, plus everything that is not people.** Non-people costs include software licenses, dev kits, localization, marketing, QA and a contingency buffer. The producer's job is to build that number from task-level estimates and present it as a range with stated assumptions, not a single figure.
+
+The rest of this article covers the main cost categories, a step-by-step estimation process, hidden costs such as audio, QA and porting, useful tools, and how to present estimates to stakeholders.
 
 ## Why Most Game Dev Estimates Are Wrong Before You Start
 

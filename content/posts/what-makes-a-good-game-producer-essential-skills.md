@@ -1,8 +1,8 @@
 ---
-title: "Skills Necessary to Be a Good Video Game Producer"
+title: "Which Skills Are Necessary to Be a Good Video Game Producer?"
 date: 2026-05-29T03:09:26.650340+00:00
 draft: false
-description: "Discover the essential skills every game producer needs to succeed, from leadership and communication to budgeting and project management in game development."
+description: "A good game producer needs clear communication, firm scope control, early risk management, and team care. Here is how each skill works in practice."
 image: "/img/heroes/7862519.jpg"
 categories: ["role identity"]
 tags: ["team management", "career path"]
@@ -23,9 +23,11 @@ faqs:
    a: "As early as possible, ideally before pre-production ends. Producers who join mid-production spend months undoing decisions that were made without any production oversight. If you're a solo dev thinking 'I'll add a producer later,' that's the game development equivalent of saying 'I'll add load-bearing walls after the house is built.'"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-14T16:00:00Z
 ---
-You're three weeks from alpha, the build is broken, your lead programmer just went silent on Slack, and the art team is asking whether they should keep working on assets that might get cut. Nobody's panicking yet, but you can feel the pressure moving through the room like a change in air pressure before a storm. This is the moment that separates producers who are good on paper from producers who are actually essential. It's not about your spreadsheet skills. It's about what you do in the next 90 minutes.
+**A good video game producer needs clear communication, tight scope control, and early risk management, backed by real attention to team health.** Communication means creating clarity under pressure and listening more than talking. Scope control means knowing what is in, out, or deferred, and showing the cost of every new idea with data. Tool knowledge matters less than these habits, and the right tool depends on the team, from Jira at some studios to Trello or Notion on smaller indie projects.
+
+The rest of the article covers each skill in practical terms: communication, scope management, a simple risk register, tools and book recommendations, and protecting the team from burnout.
 
 ## Communication Is the Job (Not a Soft Skill)
 

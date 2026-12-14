@@ -1,10 +1,10 @@
 ---
-title: "Game Production Guide: Phases, Planning and Live Ops"
+title: "Game Production: What Producers Do to Ship a Successful Game"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-11-26
+lastmod: 2026-12-14T16:00:00Z
 slug: "game-production-guide"
-description: "Game production explained: phases from concept to live ops, plus planning, running the team, shipping and the producer career, with tools for each."
+description: "Game production is turning a creative vision into a shipped game. Producers own the how and when: phases, scope, schedule, risk, launch and live ops."
 image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
@@ -23,11 +23,9 @@ faqs:
     a: "Game production management is the day-to-day practice of planning, tracking and steering a game project. It includes scoping, scheduling, budgeting, running sprints or flow-based boards, managing risk and quality, and leading the team. The goal is to make problems visible early and decisions cheap."
 ---
 
-Game production is the work of turning a creative vision into a shipped, and often still-running, game: deciding what to build, in what order, with whom, by when and for how much, and then keeping all of that honest as reality arrives. This guide organizes everything on GameDevProducer into the order you need it, from the first pitch to running a live game, with the tools that do the arithmetic along the way.
+**Game production is the work of turning a creative vision into a shipped, and often still-running, game, and the producer's job is to own the "how" and the "when".** A successful game needs a plan that makes the date, money, team and scope explicit, with honest buffer before every gate. Producers prove the game is fun and feasible before production money is spent, give each risk an owner early, and stop scope from growing silently. The details shift with studio size and platform.
 
-<!--more-->
-
-Each section starts with the ideas that matter most, then points to the deeper guides. If you are new to production, read it top to bottom. If you are in the middle of a project, jump to the stage you are in.
+This guide follows the order of a project: the producer's role, phases, planning, weekly running, risk and quality, documentation, leading the team, shipping, live operations, funding, postmortems and the producer career, with calculators and templates at each stage.
 
 ## 1. What producers actually do
 
