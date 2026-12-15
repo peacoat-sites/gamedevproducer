@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "count": 36,
   "items": [
+    {
+      "source": "Game Developer",
+      "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "Game Developer",
+      "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+      "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "New games showcase Discovery Games Week to take place in February 2027",
+      "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
+      "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Unreal Engine 5.9 has been released, featuring support for AI agents",
+      "url": "https://gameworldobserver.com/2026/12/14/unreal-engine-5-9-has-been-released-featuring-support-for-ai-agents",
+      "date": "2026-12-14"
+    },
     {
       "source": "Game Developer",
       "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
@@ -81,24 +129,6 @@
       "date": "2026-12-10"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-      "date": "2026-12-10"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-      "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-      "date": "2026-12-10"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
-      "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
-      "date": "2026-12-10"
-    },
-    {
       "source": "Game World Observer",
       "title": "Tencent will invest nearly half a billion euros more in Ubisoft",
       "url": "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft",
@@ -123,18 +153,6 @@
       "date": "2026-12-09"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
-      "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
-      "date": "2026-12-09"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them",
-      "url": "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them",
-      "date": "2026-12-09"
-    },
-    {
       "source": "Game World Observer",
       "title": "In 2026, the global video game market will earn more than expected, according to analytics",
       "url": "https://gameworldobserver.com/2026/12/09/in-2026-the-global-video-game-market-will-earn-more-than-expected-according-to-analytics",
@@ -156,18 +174,6 @@
       "source": "Game Developer",
       "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
       "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
-      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "Game Developer",
-      "title": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
-      "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
       "date": "2026-12-08"
     },
     {
@@ -211,12 +217,6 @@
       "title": "Mark Darrah: EA acquired BioWare for the sake of a “World of Warcraft killer,” with the Mass Effect and Dragon Age teams coming along as a bonus",
       "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
       "date": "2026-11-30"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "The employees of Rockstar Games did not support the idea of forming a union within the company",
-      "url": "https://gameworldobserver.com/2026/11/27/the-employees-of-rockstar-games-did-not-support-the-idea-of-forming-a-union-within-the-company",
-      "date": "2026-11-27"
     }
   ]
 }
