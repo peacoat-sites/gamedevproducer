@@ -77,3 +77,6 @@
 /tags/years / 301
 /what-is-game-production-pipeline/ /posts/what-is-a-game-production-pipeline/ 301
 /what-is-game-production-pipeline /posts/what-is-a-game-production-pipeline/ 301
+# 2026-12-15: old URLs still requested (GA4 404 report)
+/tags/bundle/ / 301
+/tags/bundle / 301
