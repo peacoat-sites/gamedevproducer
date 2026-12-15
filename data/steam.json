@@ -1,147 +1,147 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-15",
  "source": "SteamSpy (top by concurrent players, trailing 2 weeks)",
  "summary": {
-  "free_count": 9,
-  "paid_count": 6,
-  "avg_paid_price": "$26.29",
-  "top3_ccu_share": 65
+  "free_count": 8,
+  "paid_count": 7,
+  "avg_paid_price": "$27.13",
+  "top3_ccu_share": 63
  },
  "games": [
   {
    "rank": 1,
-   "name": "Counter-Strike 2",
-   "developer": "Valve",
-   "owners": "200,000,000 - 500,000,000",
-   "ccu": 1259624,
+   "name": "PUBG: BATTLEGROUNDS",
+   "developer": "PUBG Corporation",
+   "owners": "100,000,000 - 200,000,000",
+   "ccu": 857456,
    "price": "Free",
    "price_num": 0.0
   },
   {
    "rank": 2,
-   "name": "Dota 2",
-   "developer": "Valve",
-   "owners": "200,000,000 - 500,000,000",
-   "ccu": 1118491,
+   "name": "Path of Exile 2",
+   "developer": "Grinding Gear Games",
+   "owners": "20,000,000 - 50,000,000",
+   "ccu": 589863,
    "price": "Free",
    "price_num": 0.0
   },
   {
    "rank": 3,
-   "name": "PUBG: BATTLEGROUNDS",
-   "developer": "PUBG Corporation",
-   "owners": "100,000,000 - 200,000,000",
-   "ccu": 838247,
+   "name": "ROB RUN",
+   "developer": "Kefir",
+   "owners": "10,000,000 - 20,000,000",
+   "ccu": 404560,
    "price": "Free",
    "price_num": 0.0
   },
   {
    "rank": 4,
-   "name": "ROB RUN",
-   "developer": "Kefir",
-   "owners": "10,000,000 - 20,000,000",
-   "ccu": 462976,
+   "name": "Apex Legends",
+   "developer": "Respawn",
+   "owners": "100,000,000 - 200,000,000",
+   "ccu": 195170,
    "price": "Free",
    "price_num": 0.0
   },
   {
    "rank": 5,
-   "name": "Apex Legends",
-   "developer": "Respawn",
-   "owners": "100,000,000 - 200,000,000",
-   "ccu": 228613,
-   "price": "Free",
-   "price_num": 0.0
-  },
-  {
-   "rank": 6,
    "name": "Rust",
    "developer": "Facepunch Studios",
    "owners": "50,000,000 - 100,000,000",
-   "ccu": 130763,
-   "price": "$39.99",
-   "price_num": 39.99
+   "ccu": 108122,
+   "price": "$19.99",
+   "price_num": 19.99
+  },
+  {
+   "rank": 6,
+   "name": "Wallpaper Engine",
+   "developer": "Wallpaper Engine Team",
+   "owners": "20,000,000 - 50,000,000",
+   "ccu": 105239,
+   "price": "$4.99",
+   "price_num": 4.99
   },
   {
    "rank": 7,
    "name": "Grand Theft Auto V Enhanced",
    "developer": "Rockstar North",
-   "owners": "5,000,000 - 10,000,000",
-   "ccu": 120635,
-   "price": "$19.79",
-   "price_num": 19.79
+   "owners": "10,000,000 - 20,000,000",
+   "ccu": 95696,
+   "price": "$14.99",
+   "price_num": 14.99
   },
   {
    "rank": 8,
-   "name": "Team Fortress 2",
-   "developer": "Valve",
-   "owners": "100,000,000 - 200,000,000",
-   "ccu": 113879,
+   "name": "Warframe",
+   "developer": "Digital Extremes",
+   "owners": "50,000,000 - 100,000,000",
+   "ccu": 93799,
    "price": "Free",
    "price_num": 0.0
   },
   {
    "rank": 9,
-   "name": "Wallpaper Engine",
-   "developer": "Wallpaper Engine Team",
-   "owners": "20,000,000 - 50,000,000",
-   "ccu": 112883,
-   "price": "$4.99",
-   "price_num": 4.99
-  },
-  {
-   "rank": 10,
-   "name": "Red Dead Redemption 2",
-   "developer": "Rockstar Games",
+   "name": "Hollow Knight: Silksong",
+   "developer": "Team Cherry",
    "owners": "10,000,000 - 20,000,000",
-   "ccu": 100913,
+   "ccu": 82206,
    "price": "$14.99",
    "price_num": 14.99
   },
   {
-   "rank": 11,
-   "name": "Cyberpunk 2077",
-   "developer": "CD PROJEKT RED",
-   "owners": "20,000,000 - 50,000,000",
-   "ccu": 97743,
-   "price": "$17.99",
-   "price_num": 17.99
-  },
-  {
-   "rank": 12,
+   "rank": 10,
    "name": "Tom Clancy's Rainbow Six Siege",
    "developer": "Ubisoft Montreal",
    "owners": "20,000,000 - 50,000,000",
-   "ccu": 95965,
+   "ccu": 81592,
+   "price": "Free",
+   "price_num": 0.0
+  },
+  {
+   "rank": 11,
+   "name": "Marvel Rivals",
+   "developer": "NetEase Games",
+   "owners": "50,000,000 - 100,000,000",
+   "ccu": 79322,
+   "price": "Free",
+   "price_num": 0.0
+  },
+  {
+   "rank": 12,
+   "name": "War Thunder",
+   "developer": "Gaijin Entertainment",
+   "owners": "50,000,000 - 100,000,000",
+   "ccu": 67563,
    "price": "Free",
    "price_num": 0.0
   },
   {
    "rank": 13,
-   "name": "War Thunder",
-   "developer": "Gaijin Entertainment",
+   "name": "Stardew Valley",
+   "developer": "ConcernedApe",
    "owners": "20,000,000 - 50,000,000",
-   "ccu": 94153,
-   "price": "Free",
-   "price_num": 0.0
+   "ccu": 61891,
+   "price": "$14.99",
+   "price_num": 14.99
   },
   {
    "rank": 14,
-   "name": "Phantom Blade Zero",
-   "developer": "S-GAME Studio",
-   "owners": "20,000,000 - 50,000,000",
-   "ccu": 92368,
+   "name": "Red Dead Redemption 2",
+   "developer": "Rockstar Games",
+   "owners": "10,000,000 - 20,000,000",
+   "ccu": 61263,
    "price": "$59.99",
    "price_num": 59.99
   },
   {
    "rank": 15,
-   "name": "Marvel Rivals",
-   "developer": "NetEase Games",
-   "owners": "50,000,000 - 100,000,000",
-   "ccu": 80652,
-   "price": "Free",
-   "price_num": 0.0
+   "name": "Phantom Blade Zero",
+   "developer": "S-GAME Studio",
+   "owners": "20,000,000 - 50,000,000",
+   "ccu": 61133,
+   "price": "$59.99",
+   "price_num": 59.99
   }
  ]
 }
