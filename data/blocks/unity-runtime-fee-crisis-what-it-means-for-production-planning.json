@@ -1,0 +1,91 @@
+{
+ "steps": {
+  "title": "Run the quarterly licensing checklist",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {}
+ },
+ "decide": {
+  "title": "Should you migrate?",
+  "intro": "Find your project stage to see what the article suggests.",
+  "start": "project_stage",
+  "nodes": {
+   "project_stage": {
+    "q": "What stage is the project in?",
+    "hint": "Pick the row that fits your project in the table.",
+    "options": [
+     {
+      "label": "Prototype or vertical slice",
+      "next": "prototype_switch"
+     },
+     {
+      "label": "Early production",
+      "next": "early_priced_check"
+     },
+     {
+      "label": "Content-complete or alpha",
+      "next": "late_stay"
+     },
+     {
+      "label": "Live game with updates",
+      "next": "live_stay"
+     }
+    ]
+   },
+   "early_priced_check": {
+    "q": "Have you priced a migration yet?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, with the numbers",
+      "next": "early_decide"
+     },
+     {
+      "label": "No",
+      "next": "early_price"
+     }
+    ]
+   },
+   "prototype_switch": {
+    "tone": "ok",
+    "tag": "Cheap to switch",
+    "title": "Switching is cheap",
+    "text": "At prototype or vertical slice, migration takes weeks. Switch if the terms worry you.",
+    "cost": ""
+   },
+   "early_price": {
+    "tone": "warn",
+    "tag": "Price it first",
+    "title": "Price the migration",
+    "text": "Early production migration is painful but possible. Price it before you decide.",
+    "cost": ""
+   },
+   "early_decide": {
+    "tone": "warn",
+    "tag": "Decide at milestone",
+    "title": "Decide at the next milestone",
+    "text": "Use your priced migration to decide at the next milestone.",
+    "cost": ""
+   },
+   "late_stay": {
+    "tone": "warn",
+    "tag": "Stay and mitigate",
+    "title": "Stay and mitigate",
+    "text": "Migration is rarely sensible at content-complete or alpha. Stay, and mitigate through contract terms.",
+    "cost": ""
+   },
+   "live_stay": {
+    "tone": "warn",
+    "tag": "Stay and lock versions",
+    "title": "Stay and lock versions",
+    "text": "Migration is rewrite-level for a live game. Stay, lock versions, and plan for the next title.",
+    "cost": ""
+   }
+  }
+ }
+}
