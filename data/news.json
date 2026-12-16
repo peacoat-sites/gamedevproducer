@@ -4,6 +4,48 @@
   "items": [
     {
       "source": "Game Developer",
+      "title": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles",
+      "url": "https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Electronic Arts to become part of Savvy Entertainment",
+      "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards",
+      "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
+      "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
+      "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Official: Electronic Arts and Savvy Games Group Announce Merger",
+      "url": "https://gameworldobserver.com/2026/12/16/official-electronic-arts-and-savvy-games-group-announce-merger",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "Game Developer",
       "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
       "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
       "date": "2026-12-15"
@@ -87,18 +129,6 @@
       "date": "2026-12-14"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
-      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-      "date": "2026-12-14"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
-      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
-      "date": "2026-12-14"
-    },
-    {
       "source": "Game World Observer",
       "title": "Unreal Engine 5.9 has been released, featuring support for AI agents",
       "url": "https://gameworldobserver.com/2026/12/14/unreal-engine-5-9-has-been-released-featuring-support-for-ai-agents",
@@ -120,24 +150,6 @@
       "source": "Game Developer",
       "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
       "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
-      "url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "The Game Awards showcased an industry taking no risks | Opinion",
-      "url": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
-      "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
       "date": "2026-12-11"
     },
     {
@@ -169,12 +181,6 @@
       "title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry",
       "url": "https://gameworldobserver.com/2026/12/10/xsolla-is-preparing-a-new-report-on-azerbaijans-game-industry",
       "date": "2026-12-10"
-    },
-    {
-      "source": "Game Developer",
-      "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
-      "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
-      "date": "2026-12-09"
     },
     {
       "source": "Game World Observer",
@@ -211,12 +217,6 @@
       "title": "Report: A buyer has been found for Arkane Lyon, and it’s not Ubisoft",
       "url": "https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft",
       "date": "2026-12-02"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "Valve has canceled the February “Steam Next Fest”",
-      "url": "https://gameworldobserver.com/2026/12/01/valve-has-canceled-the-february-steam-next-fest",
-      "date": "2026-12-01"
     }
   ]
 }
