@@ -1,0 +1,94 @@
+{
+ "steps": {
+  "title": "Set up KPI tracking",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "List your repeated decisions",
+   "Establish a baseline first",
+   "Write down triggers and responses",
+   "Automate the report pull",
+   "Review on a fixed schedule",
+   "Remove KPIs that change nothing"
+  ],
+  "watch": {
+   "1": "What goes wrong: teams set targets before baselines, then spend months explaining why the numbers are \"off.\""
+  }
+ },
+ "decide": {
+  "title": "Which product KPIs to track",
+  "intro": "Answer a few questions about where your game is to see which product KPIs to track.",
+  "start": "on_sale",
+  "nodes": {
+   "on_sale": {
+    "q": "Is the game on sale yet?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No",
+      "next": "playable"
+     },
+     {
+      "label": "Yes",
+      "next": "launch_or_live"
+     }
+    ]
+   },
+   "playable": {
+    "q": "Is there a playable prototype or slice?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_proto"
+     },
+     {
+      "label": "No",
+      "next": "out_prelaunch"
+     }
+    ]
+   },
+   "launch_or_live": {
+    "q": "Is the game still in its launch window?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_launch"
+     },
+     {
+      "label": "No, it has been out a while",
+      "next": "out_live"
+     }
+    ]
+   },
+   "out_proto": {
+    "tone": "ok",
+    "tag": "Prototype stage",
+    "title": "Track playtest signals",
+    "text": "Track playtest completion rate, \"would you play again\" responses, and core-loop session length.",
+    "cost": ""
+   },
+   "out_prelaunch": {
+    "tone": "ok",
+    "tag": "Pre-launch focus",
+    "title": "Track Steam wishlists",
+    "text": "Steam wishlists, wishlist growth rate, and trailer view-to-wishlist rate are the main measures.",
+    "cost": ""
+   },
+   "out_launch": {
+    "tone": "ok",
+    "tag": "Launch measures",
+    "title": "Watch launch health",
+    "text": "Watch concurrent players, refund rate, and review score and volume.",
+    "cost": ""
+   },
+   "out_live": {
+    "tone": "ok",
+    "tag": "Live measures",
+    "title": "Track live retention",
+    "text": "Track Day 1, Day 7, and Day 30 retention, sessions per user, and conversion to paying.",
+    "cost": ""
+   }
+  }
+ }
+}
