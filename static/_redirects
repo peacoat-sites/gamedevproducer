@@ -80,3 +80,6 @@
 # 2026-12-15: old URLs still requested (GA4 404 report)
 /tags/bundle/ / 301
 /tags/bundle / 301
+# 2026-12-16: old URLs still requested (GA4 404 report)
+/tags/indie/ / 301
+/tags/indie / 301
