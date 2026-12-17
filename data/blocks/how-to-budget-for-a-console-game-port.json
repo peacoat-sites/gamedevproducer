@@ -1,0 +1,78 @@
+{
+ "ranges": {
+  "title": "Engineering time rises sharply when code is PC-coupled",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Where does your project sit?",
+  "intro": "Answer a few questions to see which part of the planning range applies to you.",
+  "start": "engine",
+  "nodes": {
+   "engine": {
+    "q": "What engine does your game use?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Unity or Unreal",
+      "next": "platform_code"
+     },
+     {
+      "label": "Custom engine",
+      "next": "engine_fit"
+     }
+    ]
+   },
+   "platform_code": {
+    "q": "Does the project contain platform-specific code?",
+    "hint": "Look for code paths that only handle one platform.",
+    "options": [
+     {
+      "label": "No platform-specific code",
+      "next": "out_below"
+     },
+     {
+      "label": "Some platform-specific code",
+      "next": "out_spike"
+     }
+    ]
+   },
+   "engine_fit": {
+    "q": "Were PC-only assumptions built into the engine?",
+    "hint": "Check whether rendering, memory and input assume a PC setup.",
+    "options": [
+     {
+      "label": "Yes, PC assumptions are baked in",
+      "next": "out_over"
+     },
+     {
+      "label": "No, it has a clean abstraction",
+      "next": "out_spike"
+     }
+    ]
+   },
+   "out_below": {
+    "tone": "ok",
+    "tag": "Likely below range",
+    "title": "Expect a lower cost",
+    "text": "A tidy Unity or Unreal project with no platform-specific code can land below the planning range. Confirm it with a technical spike.",
+    "cost": ""
+   },
+   "out_spike": {
+    "tone": "warn",
+    "tag": "Spike before quoting",
+    "title": "Run a technical spike first",
+    "text": "Don't quote a port from a spreadsheet alone. Spend two to four weeks getting the game booting on a dev kit, running a representative level, and profiling it.",
+    "cost": ""
+   },
+   "out_over": {
+    "tone": "warn",
+    "tag": "Plan for overrun",
+    "title": "Expect a higher cost",
+    "text": "A custom-engine game with PC-only assumptions baked in can blow past the planning range. Find out why before you sign off.",
+    "cost": ""
+   }
+  }
+ }
+}
