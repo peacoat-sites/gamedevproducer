@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Where is your project now?",
+  "intro": "Check where your project stands with publishers before you decide what to do next.",
+  "start": "publisher_no",
+  "nodes": {
+   "publisher_no": {
+    "q": "Has a publisher already turned down the project?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, and I can self-fund it",
+      "next": "self_fund_path"
+     },
+     {
+      "label": "Yes, and I can't self-fund it",
+      "next": "own_ip"
+     },
+     {
+      "label": "Not pitched yet",
+      "next": "test_first"
+     }
+    ]
+   },
+   "own_ip": {
+    "q": "Do you already own a franchise or IP?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I own one",
+      "next": "lean_ip"
+     },
+     {
+      "label": "No, I don't",
+      "next": "build_audience"
+     }
+    ]
+   },
+   "self_fund_path": {
+    "tone": "warn",
+    "tag": "Weigh the rejection",
+    "title": "Decide with the rejection in view",
+    "text": "Publisher rejection is data. It tells you the market, or at least the buyers, don't see what you see. You can ignore it if you can self-fund the whole thing.",
+    "cost": ""
+   },
+   "lean_ip": {
+    "tone": "ok",
+    "tag": "Return to your IP",
+    "title": "Lean on the IP you own",
+    "text": "Go back to the franchise you know best and build the next thing around it. Return to the asset you own.",
+    "cost": ""
+   },
+   "build_audience": {
+    "tone": "warn",
+    "tag": "Build your audience",
+    "title": "Build the audience first",
+    "text": "The audience you can reach directly is a funding source, and it's worth building before you need it.",
+    "cost": ""
+   },
+   "test_first": {
+    "tone": "ok",
+    "tag": "Test before production",
+    "title": "Test funding appetite early",
+    "text": "Test funding appetite before sinking in full production.",
+    "cost": ""
+   }
+  }
+ }
+}
