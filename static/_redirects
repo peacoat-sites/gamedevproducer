@@ -83,3 +83,10 @@
 # 2026-12-16: old URLs still requested (GA4 404 report)
 /tags/indie/ / 301
 /tags/indie / 301
+# auto 2026-12-18: old URLs still requested (GA4 404 report)
+/posts/buffer-time-in-game-schedules-how-much-you-need-and-where-to-put-it/ /posts/buffer-time-in-game-schedules-why-it-matters/ 301
+/posts/buffer-time-in-game-schedules-how-much-you-need-and-where-to-put-it /posts/buffer-time-in-game-schedules-why-it-matters/ 301
+/posts/production-health-metrics-game-development/ /posts/tracking-production-health-metrics-for-game-projects/ 301
+/posts/production-health-metrics-game-development /posts/tracking-production-health-metrics-for-game-projects/ 301
+/posts/ship-your-game-on-time-the-milestone-planning-guide/ / 301
+/posts/ship-your-game-on-time-the-milestone-planning-guide / 301
