@@ -1,5 +1,5 @@
 ---
-title: "Keep Your Game Project On Track: Timeline Management Guide"
+title: "Keep Your Game Project on Track: Timeline Management Guide"
 date: 2026-06-04T12:22:00.674646+00:00
 draft: false
 description: "Game dev project management starts with a timeline you tend weekly. Covers building it, the weekly review, catching up when behind, and tools worth using."

@@ -1,5 +1,5 @@
 ---
-title: "Ship Your Game On Time: The Milestone Planning Guide"
+title: "Ship Your Game on Time: The Milestone Planning Guide"
 date: 2026-05-31T11:09:17.889188+00:00
 draft: false
 description: "Set game milestones around deliverables, not dates, using historical data and risk reviews at each one, and brief stakeholders and publishers."

@@ -1,5 +1,5 @@
 ---
-title: "60% Junior Staff: Building Better Game Studio Teams"
+title: "Balancing Junior and Senior Staff in a Game Studio"
 date: 2026-11-21T16:15:14.798777+00:00
 draft: false
 description: "Learn how top game studios balance 60% junior developers with 40% seniors to boost innovation, reduce costs, and maintain quality."
