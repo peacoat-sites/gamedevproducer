@@ -1,0 +1,72 @@
+{
+ "steps": {
+  "title": "Run the content gates",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Define feature, content, and data",
+   "Set dates backward from launch",
+   "Announce each gate early",
+   "",
+   "Move to change approval"
+  ],
+  "watch": {
+   "1": "What goes wrong at each step: vague definitions (step 1), dates that ignore cert turnaround (step 2), no cut list so everything stays \"in progress\" (step 4), and an approval process that's one person who can't say no (st."
+  }
+ },
+ "decide": {
+  "title": "Pick your gate setup",
+  "intro": "Answer two questions to see which gate setup fits your game.",
+  "start": "content_heavy",
+  "nodes": {
+   "content_heavy": {
+    "q": "Do you ship hours of authored content?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "live_check"
+     },
+     {
+      "label": "No, mostly systemic",
+      "next": "combined_gate"
+     }
+    ]
+   },
+   "live_check": {
+    "q": "Is the game live-service or early access?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "per_release"
+     },
+     {
+      "label": "No",
+      "next": "separate_gates"
+     }
+    ]
+   },
+   "combined_gate": {
+    "tone": "ok",
+    "tag": "Single gate may work",
+    "title": "Consider one combined gate",
+    "text": "A single combined gate can work if the game is mostly systemic and content-light. If you ship hours of authored content, it forces you to freeze features too late or lock content too early.",
+    "cost": ""
+   },
+   "per_release": {
+    "tone": "ok",
+    "tag": "Per-release locks",
+    "title": "Lock each content drop",
+    "text": "Give each content drop its own feature freeze and content lock inside a repeating cycle. The discipline is the same, scoped to a patch rather than a project.",
+    "cost": ""
+   },
+   "separate_gates": {
+    "tone": "ok",
+    "tag": "Keep separate gates",
+    "title": "Run freeze and lock apart",
+    "text": "Freeze features first, then lock content, since content is built against systems. If you localize, land text lock before the general content lock.",
+    "cost": ""
+   }
+  }
+ }
+}
