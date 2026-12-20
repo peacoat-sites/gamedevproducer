@@ -7,7 +7,7 @@ slug: "game-producer-interview-questions"
 categories: ["careers"]
 tool: true
 app_category: "EducationalApplication"
-description: "50 game producer and game developer interview questions by level and topic, each with what it tests, what a strong answer covers, red flags and likely follow-ups."
+description: "Game producer interview questions are mostly scenarios. See 50 questions by level and topic, with what a strong answer covers, red flags and follow-ups."
 image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
@@ -28,6 +28,8 @@ faqs:
     a: "No. These questions are for game producer roles, which focus on scheduling, scope, stakeholder management and team coordination. They are not technical questions about any specific engine or the GameMaker tool. If you are preparing for a programming or engine-specific interview, you would need a different resource."
   - q: "What should I ask the interviewer at the end of a game producer interview?"
     a: "Ask what a producer owns on the team versus only influences, how producers and directors share decisions, and how the last milestone went. Asking how the team handles crunch is also revealing, since an evasive answer tells you something about the studio. These questions show how you think about production while helping you judge the job."
+  - q: "What is a good answer to a game producer interview question about cutting a feature?"
+    a: "A strong answer is specific. It covers what information was used, whom the candidate talked to first, how the decision was explained and what they would do differently next time. The candidate owns the result and does not make anyone the villain. Weak answers blame someone else or end with \"so we crunched.\" Spend most of the answer on the decision and the options rejected."
 ---
 
 Game producer interviews are mostly scenario questions. The interviewer describes a situation, often one their team is living through, and listens for how you think: what you ask first, which trade-offs you see, and whether you make a decision or hide behind process.
