@@ -2,7 +2,7 @@
 title: "How Much Does It Cost to Publish a Game on Steam?"
 date: 2026-11-18T17:22:31.854715+00:00
 draft: false
-description: "Publishing on Steam costs $100 per app through the Steam Direct fee, credited back at $1,000 in revenue. See setup, review timing, and Valve's revenue cut."
+description: "Publishing a game on Steam costs $100 per app through the Steam Direct fee, the only required upfront cost. Valve takes 30% of sales by default."
 image: "/img/heroes/13450798.jpg"
 categories: ["publishing"]
 tags: ["steam", "indie business"]
@@ -27,6 +27,8 @@ faqs:
     a: "Yes. Steam charges a Steam Direct fee of $100 per app, paid once for each game you publish. There is no ongoing listing fee, but Valve does take its standard revenue share from your sales."
   - q: "Is the $100 Steam Direct fee refundable?"
     a: "Valve credits the $100 back to your developer account once your game earns $1,000 in adjusted gross revenue. If the game never reaches that amount, you do not get the fee back."
+  - q: "What does it cost to publish a game on Steam beyond the $100 fee?"
+    a: "Beyond the $100 Steam Direct fee there is no other required upfront cost to publish. The ongoing cost is Valve's default 30% revenue cut, which drops to 25% after $10M in lifetime sales on Steam and 20% after $50M. Steamworks tax and banking setup costs time rather than money, and verification can take a week or more."
 lastmod: 2026-12-14T16:00:00Z
 ---
 

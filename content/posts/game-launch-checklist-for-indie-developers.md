@@ -2,7 +2,7 @@
 title: "Game Launch Checklist for Indie Developers: 90-Day Plan"
 date: 2026-05-30T10:55:01.025563+00:00
 draft: false
-description: "A step-by-step game launch checklist for indie developers: 90-day countdown, Steam page, press kit, technical checks, launch-day tasks and post-launch support."
+description: "A game launch checklist for indie devs covers a live Steam page, press kit, creator outreach, clean-hardware testing and a plan for the first 72 hours."
 image: "/img/heroes/6557550.jpg"
 categories: ["publishing"]
 tags: ["launch planning", "steam", "marketing"]
@@ -25,6 +25,8 @@ faqs:
    a: "Start with a live store page that has capsule art, at least five gameplay screenshots, a trailer, accurate tags and system requirements. Add a press kit, review keys sent to creators who cover your genre, and a final build tested on a clean machine. Schedule your launch announcements ahead of time so launch day is mostly execution."
  - q: "What should I prepare for launch day?"
    a: "Lock your build 24 hours before release and avoid pushing new builds unless something is critically broken. Have a patch ready in case a serious issue appears, and queue your social posts, Discord announcement and any stream in advance. Then monitor your Steam discussion page and community channels closely for the first 48 hours."
+ - q: "What should an indie game launch checklist include?"
+   a: "An indie game launch checklist should cover four areas. First, a Steam page that goes live early, with capsule art, 5+ screenshots, a trailer and accurate tags. Second, a press kit and personalized outreach to creators, with 30-50 review keys sent about 30 days out. Third, technical testing on a clean machine, plus crash reporting. Fourth, a planned launch day and a plan for the first 72 hours, including bug fixes and monitoring refunds."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 lastmod: 2026-12-10

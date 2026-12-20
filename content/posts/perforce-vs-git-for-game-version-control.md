@@ -30,7 +30,7 @@ faqs:
 lastmod: 2026-11-26
 ---
 
-For most small indie teams, Git with Git LFS is enough, and Perforce earns its cost once a project has a large art team working on binary assets, especially in Unreal Engine. Unity teams should also look at Unity Version Control. Most game studios get this decision wrong not because they lack information, but because they benchmark against the wrong kind of project.
+For most small indie teams, Git with Git LFS is enough, and Perforce earns its cost once a project has a large art team working on binary assets, especially in [Unreal Engine](/best-game-engine-for-a-solo-developer/). Unity teams should also look at Unity Version Control. Most game studios get this decision wrong not because they lack information, but because they benchmark against the wrong kind of project.
 
 Teams that migrate from Git to Perforce mid-production can lose weeks to the disruption. Teams that insist on Perforce for a three-person project can spend just as long building infrastructure they never needed. The version control question is genuinely one of the most consequential early calls you make, and the internet is full of confident takes from people who have only used one side of the comparison.
 
