@@ -20,12 +20,7 @@
       .hero-byline img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid rgba(255,255,255,.7)}
       .hero-byline:hover{opacity:1;text-decoration:underline}
       </style>
-      <form class="hero-search" action="/search/" method="get" role="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-        <input type="search" name="q" placeholder="Search guides and tools" aria-label="Search articles" autocomplete="off">
-        <button type="submit">Search</button>
-      </form>
-      <div class="hero-auth-actions"><a href="/posts/" class="hero-browse">Or browse all articles &rarr;</a></div>
+      <div class="hero-auth-actions"><a href="/posts/" class="hero-browse-btn">Browse all guides</a></div>
       <a href="/game-production-guide/" class="hero-data"><span class="hero-data-ic" aria-hidden="true">&#127918;</span><span class="hero-data-body"><span class="hero-data-kicker">Start here</span><span class="hero-data-title">The Game Production Guide</span><span class="hero-data-desc">Every phase from concept to live ops, with planning tools for each.</span></span><span class="hero-data-go" aria-hidden="true">&rarr;</span></a>
       <a href="/ai-for-game-producers/#start" class="hero-data hero-ai"><span class="hero-data-ic" aria-hidden="true">&#129302;</span><span class="hero-data-body"><span class="hero-data-kicker">New to AI as a producer?</span><span class="hero-data-title">Start with the AI your company already has</span><span class="hero-data-desc">Copilot, Gemini, Rovo, Slack AI and Claude or ChatGPT with connectors: practical workflows for producers, project and program managers.</span></span><span class="hero-data-go" aria-hidden="true">&rarr;</span></a>
       <style>.hero-ai{margin-top:10px}</style>
@@ -69,7 +64,7 @@
               <div class="hero-feature-body">
                 <div class="hero-feature-labels">
                   {{ if $p.Params.featured_depth }}
-                  <span class="hero-feature-badge hero-feature-badge-depth">⭐ Data-Backed Guide</span>
+                  <span class="hero-feature-badge hero-feature-badge-depth">Based on public data</span>
                   {{ else }}
                   <span class="hero-feature-label">Latest</span>
                   {{ end }}
@@ -231,7 +226,7 @@
           <div class="hte-card">
             <div class="hte-ic" aria-hidden="true">{{ $tool.icon }}</div>
             <div class="hte-main">
-              <span class="hte-kicker">Free interactive tool</span>
+              <span class="hte-kicker">Free tool</span>
               <div class="hte-title">{{ $tool.label }}</div>
               <p class="hte-sub">{{ $tool.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
             </div>
