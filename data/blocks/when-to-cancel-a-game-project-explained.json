@@ -1,0 +1,58 @@
+{
+ "decide": {
+  "title": "Is this a rough patch or a real problem?",
+  "intro": "Use the forward math and the core loop test to tell a rough patch from a structural problem.",
+  "start": "q_math",
+  "nodes": {
+   "q_math": {
+    "q": "Does the 80% confidence cost to finish fit your runway?",
+    "hint": "Compare the 80% finish cost with the cash you have on hand.",
+    "options": [
+     {
+      "label": "Yes, it fits",
+      "next": "q_fun"
+     },
+     {
+      "label": "No, it doesn't fit",
+      "next": "out_structural"
+     }
+    ]
+   },
+   "q_fun": {
+    "q": "Does the core loop test as fun?",
+    "hint": "Check at the end of prototype or vertical slice.",
+    "options": [
+     {
+      "label": "Yes, it's fun",
+      "next": "out_rough"
+     },
+     {
+      "label": "No, it still isn't fun",
+      "next": "out_design"
+     }
+    ]
+   },
+   "out_rough": {
+    "tone": "ok",
+    "tag": "Keep going",
+    "title": "Rough patch, not failure",
+    "text": "If the 80% confidence cost to finish fits your runway and the core loop is proven fun, it's a rough patch.",
+    "cost": ""
+   },
+   "out_design": {
+    "tone": "warn",
+    "tag": "Design, not schedule",
+    "title": "Core loop is the problem",
+    "text": "Content can't rescue a core loop that doesn't work. Treat this as a design failure, and consider a pivot rather than adding people.",
+    "cost": ""
+   },
+   "out_structural": {
+    "tone": "warn",
+    "tag": "Structural problem",
+    "title": "Forward math fails",
+    "text": "If the cost to finish doesn't fit your runway, it's a structural problem. Try scope, team, or funding changes first, and cancel if none closes the gap.",
+    "cost": ""
+   }
+  }
+ }
+}
