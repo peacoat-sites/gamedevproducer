@@ -14,6 +14,8 @@ slug: "valve-cancels-steam-next-fest-leaving-indie-studios-scrambling"
 affiliate_disclosure: true
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 Valve has canceled the February 2027 Steam Next Fest. The company's stated reason is that it can't handle "the volume of demos seeking review in time to participate." The event is supposed to return in June. For studios that built their first-quarter launch plans around a February demo spike, that's four months of dead air, and some of them don't have four months.
 
 This isn't an abstract scheduling hiccup. According to [Ars Technica's reporting](https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/), small teams have already spent marketing money, hired people, and set release dates against an event that no longer exists.

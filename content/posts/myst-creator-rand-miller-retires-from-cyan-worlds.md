@@ -14,6 +14,8 @@ slug: "myst-creator-rand-miller-retires-from-cyan-worlds"
 affiliate_disclosure: true
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 Cyan Worlds turns 40 next year, and the people running it are changing. Rand Miller, who co-created Myst, formally retires as CEO on Jan. 1, 2027. Hannah Gamiel takes over. Eric A. Anderson becomes chief creative officer. According to Variety's exclusive on the announcement, Gamiel and Anderson have run Cyan's day-to-day operations since 2019, so this is a title change more than a handoff.
 
 That's the interesting part. Most studio succession stories are about a founder leaving and a stranger arriving. This one is about a studio formalizing something it's already been doing for seven years. For small teams trying to outlast a bad funding stretch, there's a lot to take from that.
@@ -71,6 +73,16 @@ Don't copy the timeline. Cyan has had decades to build a franchise and an audien
 ## Closing
 
 Miller steps aside on Jan. 1, 2027, and the studio he co-founded goes into its 40th year with leaders who've been steering since 2019, a new Myst game in progress, and a canceled project as a reminder of what the market wouldn't buy. That's a more useful survival story than a hit. Staying alive is mostly unglamorous: keep costs low, keep your audience close, and make the next decision with the information you actually have.
+
+## What this means for producers
+
+Cyan's announcement points to a few planning habits that transfer to smaller studios.
+
+- **Map operational ownership.** Identify who carries day-to-day responsibility without the title or authority to match. If the studio stalls when one person is out for two weeks, log that dependency in the risk register and score it.
+- **Gate the funding.** Anglerfish could not find a publisher. Build a checkpoint into the schedule where publisher interest is tested before full production spending, with a defined stop or rescope if the answer is no.
+- **Budget for thin years.** Cyan admits it was not profitable in lean stretches. Track which owned assets keep earning between projects, and flag any plan that depends on a single release.
+- **Protect the next project.** After a cancellation, document what the team learned and what can be shown publicly, so the dead project does not drain the next one.
+- **Treat audience as a funding line.** Direct audience support worked for Cyan's Kickstarter. Plan time to build that audience early, and pair it with other sources such as grants.
 
 ## Sources
 

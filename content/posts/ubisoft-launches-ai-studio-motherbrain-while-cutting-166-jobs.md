@@ -14,6 +14,8 @@ slug: "ubisoft-launches-ai-studio-motherbrain-while-cutting-166-jobs"
 affiliate_disclosure: true
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 On November 19, 2026, Ubisoft announced 166 layoffs at its Montreal and Quebec City studios and, on the same day, unveiled a brand-new generative AI subsidiary called Motherbrain. The timing was not accidental and not subtle. If you work in production, support, or any role that touches how games get built, that juxtaposition is worth reading carefully. It's a signal, not an isolated event.
 
 The 166 cuts break down to 128 positions at Montreal and 38 at Quebec City, targeting production and support staff tied to canceled or reworked projects, according to GameSpot's reporting from November 19. Meanwhile, Motherbrain launches with a mandate to build intelligent NPCs that remember player encounters and AI game masters that dynamically manage open worlds, with the tech available to both Ubisoft's internal studios and external developers. The subsidiary is built from the team that worked on Ubisoft's early generative AI experiences. So the same week people are walking out the door, a new org is standing up with a clear commercial strategy behind it.

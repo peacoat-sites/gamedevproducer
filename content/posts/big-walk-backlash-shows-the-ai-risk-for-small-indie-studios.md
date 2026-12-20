@@ -14,6 +14,8 @@ slug: "big-walk-backlash-shows-the-ai-risk-for-small-indie-studios"
 affiliate_disclosure: true
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 A small team. Three games in about a decade. That's House House, the Australian studio behind Untitled Goose Game, and in early November it learned what a disclosure line can cost. The team revealed it had used AI while building Big Walk, which came out in August. The reaction was heavy, even though the studio said "well under 0.1%" of the game's code could be attributed to generative AI, and that chatbots were used to work through particularly difficult coding problems.
 
 If you run a small team, this matters more than the argument about whether AI is good or bad. The practical issue is that disclosure is now a business risk with a price tag, and the price lands hardest on studios that can't absorb a bad launch. The Conversation's December 6 piece, [Is AI in gaming OK? Only if your studio is large enough to get away with it](https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832), frames it that way: the same tools draw different tolerance depending on who's holding them.

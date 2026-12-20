@@ -15,6 +15,8 @@ slug: "shipped-and-fired-what-ubisoft-barcelona-reveals-about-studio-labor"
 affiliate_disclosure: true
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 Assassin's Creed Black Flag Resynced launched on July 9, 2026, and sold more than 2 million copies in its first 24 hours; within two weeks, Ubisoft said, it had exceeded its expectations for the whole year. Ubisoft Barcelona helped build it, working on main quests, the Gibara region, enemy and boss AI, and the underwater exploration. As the game broke records, the same studio was fighting 51 proposed layoffs, part of a restructuring Ubisoft had put forward in the weeks before launch.
 
 If you have ever told yourself that things will stabilize once the game ships, this story is a direct challenge to that belief.
@@ -51,6 +53,16 @@ You cannot control a parent company's cost plan. You can control how exposed you
 - **Build a runway.** Even a few months of savings changes how you negotiate severance and how you choose your next job.
 
 None of this fixes an industry where commercial success and job security have come apart. But the Barcelona workers named the problem clearly and used the protections they had, which is more than most.
+
+## What this means for producers
+
+The Barcelona story suggests a few habits to build into normal production practice.
+
+- **Do not promise stability after ship.** Telling a team that things settle once the game launches sets up a false expectation. Restructurings are usually planned at the parent-company level long before they are announced, so a strong launch does not change the plan.
+- **Add organizational risk to the risk register.** Parent-company cost plans, studio closures and offices being refocused, as Barcelona was toward Rainbow Six, can reach any project. Note which milestones depend on teams or studios that could be restructured.
+- **Learn the notice and consultation rules that apply.** Collective consultation in Spain and notice requirements for large layoffs in the US differ. Knowing them in advance helps with planning and with what can be said to the team.
+- **Keep commitments on pay and promotions.** The strikers' demands included promotions and raises that had already been promised. Unfulfilled commitments become a grievance, so track them and deliver on them.
+- **Document milestones, scope decisions and outcomes as they happen.** The record protects your own portfolio and gives the team an accurate account of what it shipped.
 
 ## Sources
 

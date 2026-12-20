@@ -15,6 +15,8 @@ slug: "what-going-independent-actually-means-for-double-fine-and-compulsion-g"
 affiliate_disclosure: true
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 On July 6, 2026, Xbox CEO Asha Sharma announced about 3,200 job cuts in the Xbox division through fiscal 2027, roughly 1,600 of them immediately, and called it the most significant restructure in Xbox history. Buried in that announcement was something unusual: Double Fine and Compulsion Games did not close and were not sold. They were spun out as independent studios, back under their own leadership, with their games and IP and what Sharma described as runway for their next projects.
 
 "Returning to independence" sounds triumphant. In practice it is the start of the hardest stretch either studio has faced in years, and the decisions in front of them are the same ones any studio faces when the safety net disappears.

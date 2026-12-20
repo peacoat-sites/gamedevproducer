@@ -20,6 +20,8 @@ faqs:
     a: "The evidence is mixed and varies by game. Subscription availability can reduce sales on some platforms during the window, or it can raise a game's visibility and lift sales elsewhere. The safe approach is to model both scenarios and compare the fee against what you would otherwise have sold."
 ---
 
+*News analysis: this post summarizes the reporting linked under Sources and adds a producer's read on what it means for planning, budgets and teams.*
+
 Subscription services like Game Pass generally pay developers through confidential licensing deals rather than per-play royalties: a negotiated fee for a period on the service, often paid up front or against milestones, sometimes with performance-based extras. Subscription deals are one of the few sources of real money available to mid-sized and independent games before launch. They can fund production, de-risk a release and put a game in front of millions of players. They also change the shape of a game's revenue in ways that are easy to underestimate when the offer arrives.
 
 2026 has been a hard year to look at those trade-offs calmly. In May, Luna Abyss launched day one on Game Pass, as well as on Steam, PlayStation 5 and the Epic Games Store, to very positive player reviews; 26 days later, the entire nine-person team at Kwalee Labs was made redundant, in a decision its CEO said was completely outside the team's control. In July, Xbox announced about 3,200 job cuts and spun off or sold four of its own studios. Neither story proves that subscription deals are bad. Both are reasons to understand exactly what you are signing.
