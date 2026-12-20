@@ -34,10 +34,10 @@ The useful question is not "degree or no degree." It is "what do studios actuall
 
 Producers come from everywhere: QA, design, engineering, software project management, film and TV production, business, and game programs. Studios hire mainly on evidence that you can do the job:
 
-- **You have shipped something**, even something small, and can explain your role in it.
+- **You have shipped something:** Even something small, and can explain your role in it.
 - **You can describe your process** specifically: how you planned, what slipped, why, and what you changed.
 - **You can talk to engineers, artists and designers** credibly about their work.
-- **You think clearly in writing**, because so much of production is written communication.
+- **You think clearly in writing:** Because so much of production is written communication.
 
 A degree can help you get the first interview, particularly at large employers that screen on credentials. It rarely gets you the job on its own. What separates candidates in the room is evidence of production thinking.
 
@@ -71,7 +71,7 @@ Community college programs and certificates can be good value: structure and pee
 
 - **Choose a degree** if you want a structured environment, value the network, are targeting employers that screen on credentials, or want to explore several disciplines before choosing production.
 - **Choose the self-taught path** if you are already working (especially in QA, design or project management), can hold yourself to deadlines, and are willing to produce real projects in public.
-- **Either way**, ship something, document it, and be able to explain what you would do differently.
+- **Either way:** Ship something, document it, and be able to explain what you would do differently.
 
 For what the job pays once you get there, see [game producer salary ranges by studio size and role](/posts/game-producer-salary-ranges-by-studio-size-and-role/), and for the interview itself, [game producer interview questions](/posts/interview-questions-for-game-producer-roles/).
 

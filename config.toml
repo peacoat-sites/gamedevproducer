@@ -20,7 +20,6 @@ title = "GameDevProducer.com"
 [params]
   hide_amazon = true
   amazon_tag = "contentportfo-20"
-  beams_url = "https://playgama.ai/play/tjefnosq46dadt"
   page_bg = "#f5f3ff"
   nav_style = "dark"
 logo_text_2 = "Producer"

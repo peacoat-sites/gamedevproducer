@@ -23,7 +23,7 @@ On July 6, 2026, Xbox CEO Asha Sharma announced about 3,200 job cuts in the Xbox
 
 - **Double Fine** and **Compulsion Games** became independent again, keeping their catalogs. Compulsion retains Contrast, We Happy Few and South of Midnight, including the work it made as an Xbox studio; Double Fine says ownership of its games returns to the studio.
 - **Ninja Theory** and **Undead Labs** went to new, unnamed owners, with funding reported to complete Senua's next chapter and State of Decay 3.
-- **Arkane Lyon**, the studio making Marvel's Blade, entered a consultation process in France over its future.
+- **Arkane Lyon:** The studio making Marvel's Blade, entered a consultation process in France over its future.
 - On **July 28**, Double Fine laid off 23 people, about a third of the studio. Tim Schafer said only the survival of the studio would make them consider such a painful step.
 
 All of this lands in a difficult market. GDC's 2026 State of the Game Industry survey of more than 2,300 developers found that 28% had been laid off in the previous two years, rising to a third of respondents in the United States.

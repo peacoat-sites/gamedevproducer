@@ -52,18 +52,18 @@ For solo developers, stick with one engine for at least one finished game before
 | Bevy (Rust) | Free, open-source (Apache 2.0/MIT) | Experienced developers, maximum control | ECS architecture, zero royalties |
 | Ren'Py | Free, open-source | Visual novels and narrative games | Dominant VN engine, Python-based |
 
-**Godot 4**, Free, open-source, MIT license. GDScript (Python-like), C#, and C++ bindings. Strong 2D, improving 3D. No royalties ever. Best for: indie developers who want a modern, fully-featured engine without license costs or corporate risk (especially relevant after the Unity Runtime Fee incident of 2023).
+**Godot 4:** Free, open-source, MIT license. GDScript (Python-like), C#, and C++ bindings. Strong 2D, improving 3D. No royalties ever. Best for: indie developers who want a modern, fully-featured engine without license costs or corporate risk (especially relevant after the Unity Runtime Fee incident of 2023).
 
-**Unity**, Unity Personal is free for teams with under $200,000 in annual revenue or funding; above that you need Unity Pro, which costs $2,310 per seat per year from January 2026. The Runtime Fee was cancelled in 2024. Largest asset store. Best multi-platform support including consoles and AR/VR. Best for: developers who want the widest ecosystem, mobile/console targeting, or job-market skills.
+**Unity:** Unity Personal is free for teams with under $200,000 in annual revenue or funding; above that you need Unity Pro, which costs $2,310 per seat per year from January 2026. The Runtime Fee was cancelled in 2024. Largest asset store. Best multi-platform support including consoles and AR/VR. Best for: developers who want the widest ecosystem, mobile/console targeting, or job-market skills.
 
-**Unreal Engine 5**, Free to use; a 5% royalty applies to gross revenue above the first $1M in lifetime gross per product, and revenue from the Epic Games Store is exempt. Nanite and Lumen set the standard for real-time visual fidelity. Blueprints visual scripting is powerful but has limits. Best for: 3D games targeting high visual fidelity, or developers with C++ experience.
+**Unreal Engine 5:** Free to use; a 5% royalty applies to gross revenue above the first $1M in lifetime gross per product, and revenue from the Epic Games Store is exempt. Nanite and Lumen set the standard for real-time visual fidelity. Blueprints visual scripting is powerful but has limits. Best for: 3D games targeting high visual fidelity, or developers with C++ experience.
 
-**GameMaker**, Free for non-commercial use; the Professional license ($99.99 one-time) covers commercial desktop, web and mobile releases, and console export needs the Enterprise subscription. The gold standard for 2D pixel-art games. GML (proprietary but beginner-accessible) or visual drag-and-drop. Undertale, Hotline Miami and Hyper Light Drifter were all made with it. Best for: solo devs or small teams making 2D games.
+**GameMaker:** Free for non-commercial use; the Professional license ($99.99 one-time) covers commercial desktop, web and mobile releases, and console export needs the Enterprise subscription. The gold standard for 2D pixel-art games. GML (proprietary but beginner-accessible) or visual drag-and-drop. Undertale, Hotline Miami and Hyper Light Drifter were all made with it. Best for: solo devs or small teams making 2D games.
 
-**Construct 3**, Browser-based, subscription, with a limited free version. No code required, event-based visual logic. Excellent web and mobile export. Best for: absolute beginners, game jam entries, and simple web/mobile games.
+**Construct 3:** Browser-based, subscription, with a limited free version. No code required, event-based visual logic. Excellent web and mobile export. Best for: absolute beginners, game jam entries, and simple web/mobile games.
 
-**Bevy (Rust)**, Free, open-source, Apache 2.0/MIT. ECS (Entity Component System) architecture. Requires solid Rust knowledge. Not beginner-friendly, but uniquely powerful for experienced developers. Best for: engineers who want full control, maximum performance, and zero royalties.
+**Bevy (Rust):** Free, open-source, Apache 2.0/MIT. ECS (Entity Component System) architecture. Requires solid Rust knowledge. Not beginner-friendly, but uniquely powerful for experienced developers. Best for: engineers who want full control, maximum performance, and zero royalties.
 
-**Ren'Py**, Free, open-source. Python-based. The dominant engine for visual novels and narrative games on Steam. Large, active community specifically focused on VN and otome development. Best for: developers making story-driven games where branching narrative is the core mechanic.
+**Ren'Py:** Free, open-source. Python-based. The dominant engine for visual novels and narrative games on Steam. Large, active community specifically focused on VN and otome development. Best for: developers making story-driven games where branching narrative is the core mechanic.
 
 The quiz above weighs your answers across all seven engines to surface your best match. Take it with a specific project in mind for results you can actually use.
