@@ -23,7 +23,7 @@ faqs:
    a: "A solid NDA is the baseline. Beyond that, compartmentalize information. Vendors should only receive the assets, references, and context they need for their specific scope. Don't share full game design documents or unreleased narrative content unless it's operationally necessary. Watermarked references and access-controlled shared drives (Google Drive with link expiry, or SharePoint with role permissions) add another layer."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-21T19:00:00Z
 ---
 You've just signed contracts with three vendors: an art outsource studio in Eastern Europe, a QA partner in Southeast Asia, and a freelance audio engineer working remotely. The kickoff calls went great. Everyone seemed aligned. Then week three hits, and the art batches are coming back 40% wrong, QA is logging bugs against the wrong build, and the audio engineer has gone quiet for nine days. This isn't a vendor problem. This is a management problem. And it's one of the most common ways mid-production schedules collapse.
 
@@ -57,15 +57,15 @@ Use Filestage, Frame.io, or a well-structured Notion review page so you can anno
 
 ## Budget and Contract Structures That Protect You Both
 
-Fully front-loaded or fully back-loaded payment creates problems. Go 30% at signing, 30% at mid-point milestone review, and 40% at final acceptance. This balances risk and creates natural checkpoints to catch quality issues before you've spent your full budget.
+Fully front-loaded or fully back-loaded payment creates problems. As a rough planning assumption, split payment 30% at signing, 30% at mid-point milestone review, and 40% at final acceptance. This balances risk and creates natural checkpoints to catch quality issues before you've spent your full budget.
 
 For ongoing relationships, consider a master services agreement with individual statements of work for each project. You save renegotiation time and scale up or down quickly.
 
-Always include revision round limits (typically two to three rounds), clear IP transfer language, a kill fee if you cancel, and an NDA. If a vendor refuses a standard NDA, that's a signal. Not necessarily a dealbreaker, but something to investigate.
+Always include revision round limits (two to three rounds is a reasonable planning assumption), clear IP transfer language, a kill fee if you cancel, and an NDA. If a vendor refuses a standard NDA, that's a signal. Not necessarily a dealbreaker, but something to investigate.
 
 ## Tracking Vendor Performance Without Micromanaging
 
-| Vendor Management Metric | Target Threshold | Frequency | Action if Below |
+| Vendor Management Metric | Target Threshold (rough planning assumption) | Frequency | Action if Below |
 | --- | --- | --- | --- |
 | On-time delivery rate | 90%+ | Monthly | Review timeline assumptions |
 | First-pass acceptance rate | 70%+ | Monthly | Audit briefs and vendor QA |
@@ -73,17 +73,24 @@ Always include revision round limits (typically two to three rounds), clear IP t
 | Feedback response time | 48 business hours | Ongoing | Escalate internally |
 | Communication responsiveness | Same-day or next-day | Ongoing | Reassign point of contact |
 
-A simple vendor scorecard reviewed monthly prevents most quality drift. Track four things: on-time delivery rate, first-pass acceptance rate, revision round average, and communication responsiveness. If first-pass acceptance drops below 70%, something in your pipeline is broken, either your briefs or their QA process.
+A simple vendor scorecard reviewed monthly prevents most quality drift. Track four things: on-time delivery rate, first-pass acceptance rate, revision round average, and communication responsiveness. As a rule of thumb, if first-pass acceptance drops below 70%, something in your pipeline is broken, either your briefs or their QA process.
 
-Use Jira, ShotGrid, or Notion to track vendor deliverables. Ftrack is purpose-built for game and film production and handles outsource tracking cleanly.
+Use Jira, Flow Production Tracking (the product [renamed from ShotGrid in March 2024](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html)), or Notion to track vendor deliverables. ftrack is another option, and [NetEase Games' case study](https://www.ftrack.com/en/portfolio/netease-games) describes a project with ten internal team members and three outsourced suppliers managed in ftrack Studio.
 
 ## Recommended Tools and Resources
 
 A few things worth having in your stack:
 
-- **ShotGrid (formerly Shotgun):** Purpose-built for production tracking with external collaborators
+- **[Flow Production Tracking](https://www.autodesk.com/asean/products/flow-production-tracking/overview) (formerly ShotGrid):** Production management and review toolset for VFX, animation, and games teams
 - **Notion or Confluence:** Living documentation for style guides, acceptance criteria, and feedback logs
 - **Loom:** Async video feedback for vendors in distant timezones
 - **Frame.io or Filestage:** Visual, annotated feedback on art and video assets
-- **"The Game Producer's Handbook" by Dan Irish:** Dated in some spots but solid on external relationship management
+- **["The Game Producer's Handbook" by Dan Irish](https://dl.acm.org/doi/10.5555/1209055):** Published in 2005, so dated in some spots but solid on external relationship management
 - **Coursera's Game Design and Project Management courses:** Useful for producers formalizing their outsource workflows for the first time, Vendor management is one of those skills that looks simple until you're at month four in a production crisis wondering how everything went sideways. The producers who do it well aren't necessarily more experienced. They're more deliberate. They build the systems at the start, communicate with precision throughout, and treat vendors as partners who need clear information to succeed, not contractors to check in on occasionally. Get that foundation right, and outsourcing stops being a risk and starts being a real production advantage.
+
+## Sources
+
+- [Autodesk Flow Production Tracking (Formerly ShotGrid)](https://www.autodesk.com/asean/products/flow-production-tracking/overview): Tool is a production management and review toolset for games teams.
+- [ShotGrid Rebrand: Frequently Asked Questions](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html): ShotGrid renamed Flow Production Tracking on March 26, 2024.
+- [NetEase Games delivers 40+ projects per year with ftrack Studio](https://www.ftrack.com/en/portfolio/netease-games): ftrack Studio used to manage a project with three outsourced suppliers.
+- [The Game Producer's Handbook (ACM Digital Library)](https://dl.acm.org/doi/10.5555/1209055): Confirms Dan Irish book and its March 2005 publication.

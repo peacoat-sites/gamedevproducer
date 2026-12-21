@@ -23,7 +23,7 @@ faqs:
    a: "Be honest about what changed and why. Explain that the studio is switching to realistic planning, which means the schedule will actually be achievable. Set clear boundaries on hours. Back them up. When someone does work a long night, ask why the plan failed. The first few people you hire into the new culture will be skeptical. But when the schedule holds and they can actually have a life outside work, you'll attract better people consistently."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're two weeks from an engine migration deadline. Your lead programmer hasn't slept properly in three weeks. The art director just finished a 60-hour sprint to redo character models that weren't technically broken. When you mention crunch in the standup, people nod like it's normal. Someone says, "That's just how game dev works." You believe them. You hire more passionate people. Six months later, two of your best artists quit without warning, and a junior engineer is too burned out to contribute meaningfully. The problem wasn't that they weren't passionate enough. It was that you built a production system that treated passion as a substitute for planning.
 
@@ -75,7 +75,7 @@ Studios that rely on passion culture tend to lose their experienced people first
 
 Exhausted people make worse decisions. Code reviews get shorter. Art direction gets looser. Bugs slip through. The code that ships isn't the best work your team could do. It's the work they could do while operating on fumes. You're shipping the third draft when you could have a first draft that's actually tight.
 
-Common estimates put the cost of replacing an experienced employee at anywhere from half to twice their annual salary once you include recruiting, ramp-up time and lost knowledge. Turnover at scale becomes catastrophic. A studio losing 15-20% of its team annually is spending massive budget on replacement and losing institutional knowledge constantly.
+Gallup states that [the cost of replacing an individual employee can range from one-half to two times the employee's annual salary](https://www.gallup.com/workplace/247391/fixable-problem-costs-businesses-trillion.aspx). Turnover at scale becomes catastrophic. A studio that loses a large share of its team every year is spending heavily on replacement and constantly losing institutional knowledge.
 
 Timeline predictability gets worse, not better. This seems counterintuitive until you realize that burnout makes estimation harder. Burned out people overestimate how much they can do because they're not thinking clearly. The next project's estimates are based on the last project's heroic efforts, which weren't actually sustainable. You build the next timeline on fantasy, and the cycle repeats.
 
@@ -93,7 +93,7 @@ Sustainable engagement looks different.
 
 **Psychological safety in planning.** When someone says "this timeline is too aggressive," you investigate whether the timeline is actually too aggressive. You don't assume they lack confidence or commitment. You assume they know something about what's possible.
 
-**Boundaries that are respected.** People work normal hours. Late nights happen occasionally for genuine emergencies. They don't happen chronically because your plan failed. When someone's consistently working more than 45 hours a week, it's a signal that something in planning went wrong, not a sign of dedication to celebrate.
+**Boundaries that are respected.** People work normal hours. Late nights happen occasionally for genuine emergencies. They don't happen chronically because your plan failed. When someone is consistently working well past a standard week, it's a signal that something in planning went wrong, not a sign of dedication to celebrate. [IGDA's 2023 Developer Satisfaction Survey](https://igda-website.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/05/01161842/2023-04-14_IGSA-DSS-2023_SummaryReport.pdf) found 49% of employees worked 40-44 hours per week. The WHO and ILO report that [working 55 or more hours per week is associated with an estimated 35% higher risk of stroke](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo) compared with working 35-40 hours.
 
 If you read this and thought "but we can't do all that and ship our game on time," your timeline is the problem. Not your team. Not their passion level. The timeline.
 
@@ -116,9 +116,9 @@ Four or more checks? You're operating on passion culture. The production plan is
 
 ## What Sustainable Studios Do Differently
 
-Companies like Supergiant Games, Annapurna Interactive, and some internal teams at larger studios have cracked this. They're not less ambitious. They're more disciplined about planning.
+Studios that avoid chronic crunch aren't less ambitious. They're more disciplined about planning.
 
-**They estimate generously.** When a task is estimated at 2 weeks, they schedule 2.5 weeks for it. Buffers are built in, not hidden. People know the plan has breathing room.
+**They estimate generously.** As a rough planning assumption, a task estimated at 2 weeks might get 2.5 weeks on the schedule. Buffers are built in, not hidden. People know the plan has breathing room.
 
 **They protect the schedule.** Scope changes require timeline changes. Always. Not sometimes. Always. This makes people respect the schedule because they know it's real.
 
@@ -129,5 +129,11 @@ Companies like Supergiant Games, Annapurna Interactive, and some internal teams 
 **They link schedule ownership to execution teams.** Artists estimate art work. Engineers estimate engineering work. This creates accountability for realistic planning and makes it much harder to blame passion levels for planning failures.
 
 Your passion problem isn't that your team doesn't care. It's that you've built a system where caring is required to compensate for planning failures. That works until it doesn't. When it fails, you lose your best people and wonder why. Change the system. Keep the passion. Watch what happens.
+
+## Sources
+
+- [This Fixable Problem Costs U.S. Businesses $1 Trillion (Gallup)](https://www.gallup.com/workplace/247391/fixable-problem-costs-businesses-trillion.aspx): Employee replacement cost of one-half to two times annual salary.
+- [IGDA Developer Satisfaction Survey 2023 Summary Report](https://igda-website.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/05/01161842/2023-04-14_IGSA-DSS-2023_SummaryReport.pdf): Regular weekly hours and crunch prevalence among game developers.
+- [Long working hours increasing deaths from heart disease and stroke: WHO, ILO](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo): 55+ hour weeks linked to higher stroke and heart disease risk.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

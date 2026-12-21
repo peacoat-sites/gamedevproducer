@@ -23,15 +23,15 @@ faqs:
    a: "Yes. GDC Vault has hundreds archived, many free to access. *Postmortems from Game Developer*, edited by Austin Grossman, collects classic postmortems from the magazine in print. Gamasutra (now Game Developer) has a full archive online. Reading ten of them back to back is more valuable than most production courses."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
-You shipped the game. Or maybe you didn't, and it's sitting in a folder somewhere labeled "v_final_ACTUAL_final2." Either way, something went wrong during production, and you're trying to figure out what. Here's something that tends to surprise people outside the industry: the Game Developers Conference has published post-mortems since 1997, and across hundreds of them, the same five or six failure patterns show up over and over again. Not variations on a theme. The exact same problems. That should tell you something about how rarely teams learn from each other, and how much they could.
+You shipped the game. Or maybe you didn't, and it's sitting in a folder somewhere labeled "v_final_ACTUAL_final2." Either way, something went wrong during production, and you're trying to figure out what. Here's something that tends to surprise people outside the industry: across the many game post-mortems that have been published, the same handful of failure patterns show up over and over again. Not variations on a theme. The exact same problems. That should tell you something about how rarely teams learn from each other, and how much they could.
 
 ## Scope Creep Isn't a Feature Problem, It's a Decision Problem
 
 Every post-mortem that mentions scope creep frames it as "we added too many features." That's accurate but incomplete. What actually happened is that someone didn't say no, and nobody built a system that made saying no easy.
 
-The 2002 post-mortem for *Black & White* is a textbook case. The team kept layering in new mechanics because the game felt thin. The game shipped late, over budget, and still felt thin in places, because feature additions don't fix design problems. They bury them under the wreckage.
+The Game Developer post-mortem for *Black & White* is worth reading on this point. [Lionhead describes a three-year project](https://www.gamedeveloper.com/design/postmortem-lionhead-studios-i-black-white-i-) in which the team underestimated the story work, and the game grew so large that the team almost felt lost in the code. Growth like that doesn't give a game a clearer design, because feature additions don't fix design problems. They bury them under the wreckage.
 
 Scope creep is usually a symptom of unclear success criteria. If you defined "done" precisely, adding a feature would feel like a violation of something concrete. When "done" is fuzzy, every new idea sounds reasonable.
 
@@ -41,7 +41,7 @@ Practical fix: before you enter production, write a one-page document that answe
 
 Read enough post-mortems and you start noticing something. Teams rarely say "we had a communication problem." They say things like "the art team didn't know about the engine change" or "QA wasn't looped in until month eight" or "the publisher's feedback came too late." That's all communication failure wearing different clothes.
 
-The *Ultima IX: Ascension* post-mortem from 2000 described a situation where engine changes invalidated months of level design work, and the level designers found out after it happened. The leads knew. The leads assumed someone else had told them. Nobody had.
+A common version of this story is that engine changes invalidate months of level design work, and the level designers find out after it happens. The leads knew. The leads assumed someone else had told the team. Nobody had.
 
 One of the most dangerous phrases in game dev is "I assumed they knew." Build workflows where critical information travels by default, not by memory. That means standups that actually surface blockers, not just status theater. It means a single source of truth for the current design spec, not a folder with seventeen versions of a design document.
 
@@ -53,9 +53,9 @@ This one is hard for people to accept because crunch feels productive. You're wo
 
 They're not.
 
-Research from the Software Engineering Institute and repeated anecdotal evidence from post-mortems both point the same direction: sustained crunch above 50 hours a week produces net negative output after about three weeks because error rates climb, judgment degrades, and key people quit or burn out right when you need them most.
+Overtime research and post-mortem accounts both point the same direction. The IGDA's [Why Crunch Mode Doesn't Work](https://igda.org/resources-archive/why-crunch-mode-doesnt-work-six-lessons-2005/) reports that productivity drops when working 60-hour weeks compared with 40-hour weeks, and a [Game Developer article on crunch](https://www.gamedeveloper.com/production/crunch-does-it-help-and-how-do-you-know-) says research suggests output can fall below a 40-hour baseline after as little as 3 weeks at 60 hours. Error rates climb, and key people quit or burn out right when you need them most.
 
-The *Fallout: New Vegas* post-mortem touched on this. Obsidian had an 18-month development window for a massive RPG. The crunch was severe. The game shipped with a legendary bug count. More hours went in during the final stretch. More bugs came out.
+*Fallout: New Vegas* shows what a compressed schedule does. [Bethesda gave Obsidian only 18 months to develop the RPG](https://www.pcgamer.com/games/rpg/im-not-worried-about-fallout-new-vegas-2-because-obsidian-knows-how-to-make-the-best-out-of-a-bad-situation/), and PC Gamer reports that the tight deadline and the team's inexperience with the Gamebryo engine led to a very janky game at launch. Pressure to recover time late in a project tends to produce more bugs, not fewer.
 
 The pattern in post-mortems is almost mechanical: team hits a milestone late, management adds crunch to recover, crunch introduces bugs and reduces morale, next milestone slips further, more crunch is added. It's a compression spiral. You can't compress your way out of it.
 
@@ -65,20 +65,20 @@ Most crunch periods are symptoms of a schedule that was never realistic to begin
 
 | Failure Pattern | Root Cause | Example | Core Fix |
 | --- | --- | --- | --- |
-| Scope Creep | Unclear success criteria, no decision framework | Black & White (2002) | Define done: player actions, competitive advantage, half-time cut list |
-| Communication Failure | Information doesn't travel by default | Ultima IX: Ascension (2000) engine changes | Living documentation, task visibility tools, structured standups |
+| Scope Creep | Unclear success criteria, no decision framework | Black & White (Lionhead Studios) | Define done: player actions, competitive advantage, half-time cut list |
+| Communication Failure | Information doesn't travel by default | Engine changes not passed on to level design | Living documentation, task visibility tools, structured standups |
 | Crunch Cycle | Unrealistic initial schedule | Fallout: New Vegas | Reject crunch as recovery; fix the underlying estimate |
 | Estimate Errors | Planning fallacy, optimistic leads, undefined features | Industry-wide pattern | Break to 8-hour tasks, implementer estimates, velocity tracking, pre-mortems |
 
 Ask a programmer how long a feature will take. Double it. Now you're closer. This is a running joke in the industry but it's actually pointing at a real cognitive bias called the planning fallacy: people systematically underestimate task duration even when they have historical data showing they've been wrong before.
 
-Post-mortems consistently show that initial estimates were made by the people who were most excited about the project, during the period when the project was least defined. That combination is almost guaranteed to produce underestimates.
+Initial estimates are often made by the people who are most excited about the project, during the period when the project is least defined. That combination is almost guaranteed to produce underestimates.
 
 Here's what actually works for getting better estimates before production locks in:
 
 1. **Break every feature down to tasks under 8 hours.** If you can't do that, the feature isn't defined well enough to estimate.
 2. **Have the person doing the work give the estimate, not the lead.** Leads are optimistic. Implementers are closer to reality.
-3. **Add a 20% buffer to every sprint, minimum.** Not to absorb laziness. To absorb unknowns, which always exist.
+3. **As a rough planning assumption, add a 20% buffer to every sprint, minimum.** Not to absorb laziness. To absorb unknowns, which always exist.
 4. **Track your estimate accuracy per sprint.** If you're consistently off by 40%, adjust your estimation formula. This is called velocity tracking, and it's standard in agile frameworks for good reason.
 5. **Run a pre-mortem.** Before you commit to a timeline, ask the team: "Assume we shipped late. What caused it?" You'll surface risks nobody was consciously acknowledging.
 
@@ -97,3 +97,10 @@ If you're writing a post-mortem right now, push your team to be uncomfortable in
 ---
 
 The same failures keep appearing in post-mortems because reading about them isn't the same as building systems that prevent them. You can know every pattern in this article and still watch your next project repeat all of them, because production failures aren't knowledge problems. They're habit, incentive, and structure problems. The post-mortem is just the mirror. What you do after you look in it is the actual work.
+
+## Sources
+
+- [Postmortem: Lionhead Studios' Black & White (Game Developer)](https://www.gamedeveloper.com/design/postmortem-lionhead-studios-i-black-white-i-): Three-year project, underestimated story work, game grew very large.
+- [Why Crunch Mode Doesn't Work: Six Lessons (IGDA)](https://igda.org/resources-archive/why-crunch-mode-doesnt-work-six-lessons-2005/): Productivity drops at 60-hour weeks versus 40-hour weeks.
+- [Crunch: does it help and how do you know? (Game Developer)](https://www.gamedeveloper.com/production/crunch-does-it-help-and-how-do-you-know-): Output may fall below 40-hour baseline after about 3 weeks at 60 hours.
+- [I'm not worried about Fallout: New Vegas 2 (PC Gamer)](https://www.pcgamer.com/games/rpg/im-not-worried-about-fallout-new-vegas-2-because-obsidian-knows-how-to-make-the-best-out-of-a-bad-situation/): 18-month schedule and rough launch of Fallout: New Vegas.

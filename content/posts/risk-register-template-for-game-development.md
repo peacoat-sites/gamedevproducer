@@ -27,7 +27,7 @@ faqs:
    a: "A spreadsheet is enough to start, and the free Excel template on this page covers scoring and a heat map. Notion or Airtable work well once you want to link risks to sprint tasks, and Jira teams can use a Confluence risk register template. The best tool is the one your team will open at every review."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 A game risk register is a structured list of the things that could go wrong on your project, each scored for probability and impact and given an owner and a mitigation plan. The free Excel template below works as a risk assessment form for game development, with scoring, a heat map and example risks you can replace with your own. Most game projects don't fail because of bad ideas. They fail because nobody wrote down the thing everyone quietly worried about in week two. A team often knows early that a dependency on a third-party SDK could blow up a milestone, but nobody escalates it, so it lives in someone's head. That's not a communication problem. That's a risk management problem, and a risk register is the tool that solves it.
 
@@ -67,13 +67,13 @@ Most templates treat the risk score column like it's the whole story. It isn't. 
 
 Generic project management templates don't account for how games actually break. Here's what you need to add that a standard PMI framework won't cover:
 
-**Technology and engine risk.** Engine version locks, middleware licensing changes, platform certification requirements that shift mid-development. The Unity pricing announcement in 2023 nearly tanked some studios' entire roadmaps. That's now a risk category that matters.
+**Technology and engine risk.** Engine version locks, middleware licensing changes, platform certification requirements that shift mid-development. Unity's Runtime Fee announcement in September 2023 set off a developer backlash and forced studios to reconsider engine plans they had treated as settled. That's now a risk category that matters.
 
 **[Scope creep from creative iteration](/posts/scope-creep-prevention-in-game-development/).** This one's almost unique to games. The first playtest shows the core loop isn't fun, so the designer wants to rebuild it. That's legitimate creative work, not a failure. But it needs to be in your register with a probability score before the playtest happens, not after.
 
 **Key person dependency.** Games get made by small teams. One programmer might own the entire save system. One designer might be the only person who understands the AI behavior trees. Document it. That's a risk score of 15 on a team of six.
 
-**Platform and certification risk.** Submission windows, first-party review backlogs, rating board requirements. Console certification alone can add four to eight weeks if you fail the first submission. That's not theoretical. That's something you plan for on day one.
+**Platform and certification risk.** Submission windows, first-party review backlogs, rating board requirements. As a rough planning assumption, a failed first console submission can add several weeks to your schedule. That's not theoretical. That's something you plan for on day one.
 
 **External dependency risk.** Licensed IP, audio middleware, backend services, localization vendors. Any dependency you don't control directly belongs here.
 
@@ -106,8 +106,14 @@ Don't let the register bloat forever. If you're adding risks but never closing t
 
 For the register itself, **Notion** with a filtered database view is a good fit for indie and mid-size teams. You can link risks directly to sprint tasks, which creates useful traceability. **Airtable** works similarly. For teams already inside Jira, the Confluence marketplace has risk register templates that integrate cleanly.
 
-If you want to go deeper on the production methodology behind all of this, Heather Maxwell Chandler's *[The Game Production Toolbox](https://www.amazon.com/s?k=the+game+production+toolbox+heather+maxwell+chandler&tag=contentportfo-20)* is a practical book on applied production methods for games specifically. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* also covers risk framing in a way that's actually adapted for creative iteration cycles, not just software engineering contexts.
+If you want to go deeper on the production methodology behind all of this, Heather Maxwell Chandler's *[The Game Production Toolbox](https://www.amazon.com/s?k=the+game+production+toolbox+heather+maxwell+chandler&tag=contentportfo-20)* is a practical book on applied production methods for games specifically, and its [Google Books listing](https://books.google.com/books/about/The_Game_Production_Toolbox.html?id=MPHcDwAAQBAJ) describes it as covering how to plan and execute audio, localization, testing and software ratings. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* also covers risk framing in a way that's actually adapted for creative iteration cycles, not just software engineering contexts.
 
 The best risk registers aren't the most elaborate ones. They're the ones the team actually reads. Start simple, review consistently, and use the postmortem from your last project to seed the register for your next one. The risks that killed your last schedule are almost always lurking in your next one, just wearing different names.
+
+## Sources
+
+- [Unity Apologizes For 'Confusion And Angst' Caused By New Runtime Fee - Kotaku](https://kotaku.com/unity-runtime-fee-news-twitter-developers-godot-unreal-1850848538): Unity announced the Runtime Fee on September 12, 2023; developers reacted angrily.
+- [Game developers criticise Unity for "baffling" new fees - NME](https://www.nme.com/news/gaming-news/game-developers-criticise-unity-for-baffling-new-fees-3497182): Developers debated switching to Unreal or Godot after the Runtime Fee.
+- [The Game Production Toolbox - Heather Chandler - Google Books](https://books.google.com/books/about/The_Game_Production_Toolbox.html?id=MPHcDwAAQBAJ): Book description: production planning for audio, localization, testing and ratings.
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

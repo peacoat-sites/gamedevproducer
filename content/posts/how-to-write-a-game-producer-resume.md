@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Game Producer Resume That Gets Interviews (With Examples)"
 date: 2026-07-19T10:05:45.792249+00:00
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "Learn what game studios want to see on your producer resume, including essential skills, metrics, and formatting tips to land interviews."
 image: "/img/heroes/27559482.jpg"
@@ -37,7 +37,7 @@ It is an easy mistake to make. Process language feels professional, so people bu
 The game industry has specific expectations for producer resumes that are different from generic [project management](/posts/best-project-management-tools-for-game-studios/) resumes, and most of the career advice floating around online was written by people who have never actually hired for a game production role.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Lead every bullet with a shipped title, team size, or dollar figure, vague process language gets filtered out in 30 seconds.</li><li style="margin:5px 0">Game producer resumes need a "shipped titles" section; this is non-negotiable for mid-to-senior roles.</li><li style="margin:5px 0">ATS optimization matters less at most game studios than it does in corporate hiring, a human reads most submissions.</li><li style="margin:5px 0">One page is not the rule; two pages is standard for anyone with 5+ years of experience.</li><li style="margin:5px 0">Tailor the resume per role type: mobile, AAA, indie, and live ops producers all need different emphasis.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Lead every bullet with a shipped title, team size, or dollar figure, because vague process language gets skimmed past on the first pass.</li><li style="margin:5px 0">Game producer resumes need a "shipped titles" section; this is non-negotiable for mid-to-senior roles.</li><li style="margin:5px 0">ATS optimization matters less at most game studios than it does in corporate hiring, a person often reads submissions directly at smaller studios.</li><li style="margin:5px 0">One page is not the rule; two pages is standard for anyone with 5+ years of experience.</li><li style="margin:5px 0">Tailor the resume per role type: mobile, AAA, indie, and live ops producers all need different emphasis.</li></ul></div>
 
 
 ## The Shipped Titles Section Nobody Talks About
@@ -78,11 +78,11 @@ The specificity in the right column isn't bragging. It's information. Hiring man
 
 ## Formatting: What Actually Gets Read
 
-Game studio hiring is messier than people assume. At most studios under 200 people, your resume goes directly to a producer, director, or sometimes the studio head. There's no HR funnel with ATS keyword scoring happening. A human reads it, probably on a laptop while also in a Slack conversation, in under 60 seconds on the first pass.
+Game studio hiring is messier than people assume. At many smaller studios, your resume can go directly to a producer, director, or sometimes the studio head, with no HR funnel or ATS keyword scoring in between. A human reads it, probably on a laptop while also in a Slack conversation, and the first pass is fast: [a 2018 Ladders eye-tracking study](https://www.theladders.com/career-advice/you-only-get-6-seconds-of-fame-make-it-count) found recruiters can make up their mind in 7.4 seconds.
 
 That context changes everything about formatting choices.
 
-One column layouts beat two-column layouts almost always. Two-column formats look clean in a PDF viewer but become a disaster if anyone pastes your resume into an internal tracking tool, which a lot of studios use (Workday, Greenhouse, Lever are common as of 2026). Left-aligned, simple headers, standard fonts (Calibri, Arial, Garamond, not custom fonts that require installation).
+One column layouts beat two-column layouts almost always. Two-column formats look clean in a PDF viewer but become a disaster if anyone pastes your resume into an internal tracking tool, which some studios use (Workday, Greenhouse and Lever are examples of such systems). Left-aligned, simple headers, standard fonts (Calibri, Arial, Garamond, not custom fonts that require installation).
 
 Length: one page for 0-4 years experience. Two pages for 5-12 years. Three pages is almost never justified in games; you are not a research scientist. Cut ruthlessly. A single paragraph of "Professional Summary" at the top is optional, but only include it if you're making a cross-discipline move or if context isn't obvious from your title history.
 
@@ -96,7 +96,7 @@ Mobile live ops: emphasize player metrics, A/B testing involvement, feature velo
 
 AAA linear: emphasize milestone discipline, cross-discipline coordination at scale, first-party certification experience (Sony, Microsoft, Nintendo cert processes are genuinely different and hiring managers want to know you've been through them), and any experience managing external dev relationships.
 
-Indie: here's where the generalist stuff actually helps you. Show range. Localization, porting, community-facing work, wearing multiple hats. Budget ownership matters more at smaller studios; if you managed even a $200K external vendor budget, say so.
+Indie: here's where the generalist stuff actually helps you. Show range. Localization, porting, community-facing work, wearing multiple hats. Budget ownership matters more at smaller studios; if you managed even a modest external vendor budget, say so.
 
 If you are moving from a large studio to an indie, reframe rather than rewrite. Lead with the moments where you made calls without much support structure, managed vendors with little oversight, or shipped features against ambiguous requirements, rather than with methodology and sprint metrics.
 
@@ -110,9 +110,9 @@ For building and managing the actual document, nothing fancy is needed. Google D
 
 For tracking your job search and tailoring notes per application, Notion or Trello work well (Trello is free and more than sufficient). JobScan is useful if you're applying to large studios that do use ATS, but the ROI is often lower in games than in other industries.
 
-If you're trying to sharpen your production vocabulary and framing, Jason Schreier's reporting (particularly "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)") gives real texture to how production decisions get made and talked about inside studios, which can help you write about your own experience more precisely. On the formal training side, the Project Management Institute's CAPM is sometimes listed as a "nice to have" on mid-level postings at larger studios.
+If you're trying to sharpen your production vocabulary and framing, Jason Schreier's reporting (particularly "[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)") gives real texture to how production decisions get made and talked about inside studios, which can help you write about your own experience more precisely. On the formal training side, the Project Management Institute's [CAPM](https://www.pmi.org/certifications/process/~/link.aspx?_id=2F3766C6B52741E2BD044228E8920156&_z=z) is an entry-level certification designed for those with less experience, so it is most useful early in a production career.
 
-List the specific tools you have used in a short skills line, such as Jira, Confluence, Autodesk Flow Production Tracking (formerly ShotGrid) and Perforce. Not because the tools are impressive, but because it saves the recruiter from having to ask. To prepare for what comes after the callback, work through [common game producer interview questions](/game-producer-interview-questions/).
+List the specific tools you have used in a short skills line, such as Jira, Confluence, [Autodesk Flow Production Tracking (formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview) and Perforce. Not because the tools are impressive, but because it saves the recruiter from having to ask. To prepare for what comes after the callback, work through [common game producer interview questions](/game-producer-interview-questions/).
 
 ## Related reading
 
@@ -122,5 +122,11 @@ List the specific tools you have used in a short skills line, such as Jira, Conf
 
 ---
 
+## Sources
+
+- [Autodesk Flow Production Tracking (Formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview): Confirms the ShotGrid to Flow Production Tracking naming and its production-tracking use.
+- [Certified Associate in Project Management (PMI)](https://www.pmi.org/certifications/process/~/link.aspx?_id=2F3766C6B52741E2BD044228E8920156&_z=z): PMI describes CAPM as entry-level, for practitioners with less experience.
+- [You have 7.4 seconds to make an impression: How recruiters see your resume (Ladders)](https://www.theladders.com/career-advice/you-only-get-6-seconds-of-fame-make-it-count): 2018 eye-tracking study: recruiters decide on a candidate in 7.4 seconds.
+- [Blood, Sweat, and Pixels (Google Books)](https://books.google.com/books/about/Blood_Sweat_and_Pixels.html?id=-bK-DQAAQBAJ): Publisher details for Schreier's book on how video games are made.
 
 *Photo: [Minh Phuc](https://www.pexels.com/@mintworkspace) via Pexels*

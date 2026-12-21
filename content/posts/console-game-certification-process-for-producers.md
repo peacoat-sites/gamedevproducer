@@ -27,7 +27,7 @@ faqs:
    a: "Yes. You need an approved developer account and access to the platform's partner portal before you can submit a build. Registration can take weeks, so start it well before you plan to submit."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 ---
 You've just hit your ship date. The build is stable, the team is exhausted, and someone in the room asks, "So how long does cert actually take?" The honest answer is: longer than you budgeted, almost certainly. Each submission takes time, turnaround varies by platform and by season, and a single failure means another round. If you didn't plan for that buffer, you're already in trouble. Console certification is the mandatory approval process where Sony, Microsoft, or Nintendo tests your game against their technical requirements before it can release on their platform. To get through it, you register as a developer, secure age ratings, build a submission-ready binary, test it against the platform's requirements, submit it through the partner portal, and fix any failures. This article is for producers who want to stop being surprised by that timeline.
 
@@ -45,7 +45,7 @@ The late-stage surprise is usually not one big bug. It's the platform edge cases
 
 ## The Cert Requirements Documents You Need to Read Before Your Pre-Alpha
 
-Read the technical requirements documentation now, not six weeks before submission. All three major holders publish their requirements documents through their developer portals. Sony has the Technical Requirements Checklist (TRC). Microsoft has the Xbox Requirements (XR). Nintendo has their Guidelines documentation.
+Read the technical requirements documentation now, not six weeks before submission. All three major holders publish their requirements documents through their developer portals. Sony has the Technical Requirements Checklist (TRC). Microsoft has the [Xbox Requirements (XR)](https://docs.xbox.com/publishing/certification/console-cert-tested-requirements). Nintendo has their Guidelines documentation.
 
 These documents are dense, sometimes hundreds of items long, but they're your actual test plan. The ones that bite studios most often are:
 
@@ -61,13 +61,13 @@ Assign someone on your team the explicit job of tracking your compliance against
 
 This is the part producers actually need to manage. The exact steps vary by platform, but here's the general shape:
 
-1. **Complete your first-party developer registration**: You need an approved developer account and access to the partner portal before you can submit anything. This alone can take weeks if you haven't started the process.
-2. **Obtain your age ratings**: You'll need ratings from ESRB (North America), PEGI (Europe), and any other relevant regional bodies before submission. Apply early. IARC (the unified self-classification tool) speeds this up for digital releases.
+1. **Complete your first-party developer registration**: You need an approved developer account and access to the partner portal before you can submit anything. On Xbox, for example, [certifying a game requires an active Partner Center account](https://docs.xbox.com/publishing/game-publishing/tutorial-xbox-managed/how-to-certify-a-game). This alone can take weeks if you haven't started the process.
+2. **Obtain your age ratings**: You'll need ratings from ESRB (North America), PEGI (Europe), and any other relevant regional bodies before submission. Apply early. [IARC](https://web.iarcservices.com/) (the unified self-classification tool) speeds this up for digital releases, because it lets developers obtain ratings for multiple territories and storefronts at once through a single system.
 3. **Build your submission binary**: This is a cert-specific build, not your debug build. It has to be close to final, with [gold master-level stability](/posts/what-is-a-game-milestone-alpha-beta-gold/).
 4. **Run your internal first-party compliance pass**: Using the requirements documents, your QA team needs to systematically verify your build against every applicable requirement. Use a spreadsheet or a purpose-built test management tool. Zephyr Scale inside Jira or TestRail are both solid choices here.
 5. **Submit your build and documentation through the partner portal**: This includes your submission form, marketing assets, and any required legal agreements. Missing documentation is a fast path to rejection.
 6. **Wait for first-party QA**: The platform holder's team will test your build. Turnaround varies by platform and by season, and queues tend to lengthen ahead of the holidays, so ask for current estimates when you book.
-7. **Address any certification failures (CFs)**: If you fail, you'll get a report. Fix the issues, cut a new build, resubmit. This cycle can repeat.
+7. **Address any certification failures (CFs)**: If you fail, you'll get a report. On Xbox, [Condition for Resubmission (CFR) issues are title-failing issues that must be fixed before resubmission](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide). Fix the issues, cut a new build, resubmit. This cycle can repeat.
 8. **Receive cert approval**: Once you pass, you'll get a cert approval and can schedule your release date.
 
 Plan for at least two submission attempts. Plenty of games don't pass on the first try. That's not a failure of your team; it's the reality of how many requirements exist. The [game development schedule planner](/game-development-schedule-planner/) builds that resubmission window into your dates automatically.
@@ -114,5 +114,12 @@ Before your first submission, run the build through the [console certification r
 ---
 
 Certification isn't the enemy. It's a system you can learn, plan for, and build around. The studios that get blindsided are the ones who treated it as someone else's problem until the last month of development. The ones who ship on time are the ones who made compliance a first-class part of production from the start. That's the whole secret.
+
+## Sources
+
+- [Certification Tested XBOX Requirements for XBOX Games - XBOX Game Development Documentation](https://docs.xbox.com/publishing/certification/console-cert-tested-requirements): Official Xbox Requirements (XR) list used in console certification.
+- [Certification step-by-step guide - Game Publishing Guide](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide): Xbox XR testing stages and CFR failures that block release.
+- [Certify a game - XBOX Game Development Documentation](https://docs.xbox.com/publishing/game-publishing/tutorial-xbox-managed/how-to-certify-a-game): Xbox certification prerequisites, including an active Partner Center account.
+- [IARC](https://web.iarcservices.com/): IARC gives ratings for multiple territories and storefronts via one system.
 
 *Photo: [Polina Tankilevitch](https://www.pexels.com/@polina-tankilevitch) via Pexels*

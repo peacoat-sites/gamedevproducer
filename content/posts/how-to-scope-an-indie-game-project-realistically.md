@@ -23,17 +23,17 @@ faqs:
    a: "It can be, but it's not a magic fix. Early access works when you have a genuinely playable core loop that players find fun, a transparent roadmap, and the discipline to keep shipping updates. It doesn't work as a way to sell an unfinished game while you figure out what you're building. Players remember bad early access launches and the refund rates will show you immediately if you misjudged your readiness."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You've got a game idea. It's good. Maybe it's great. You've been sketching systems on napkins, you've got a Discord server with twelve friends who are "definitely in," and you've already mentally cast the launch trailer. Then someone asks: "How long do you think this will take?" You say six months. Everyone nods. Two years later, you're still in development, three people have quietly quit, and the scope has somehow expanded into something that would make a mid-size studio sweat. It happens to more teams than anyone could count. The problem is rarely passion or talent. It is scope.
 
-To scope an indie game realistically, sort every feature into core, supporting, and nice-to-have buckets, estimate tasks in hours, multiply the total by 2.5, and lock the feature list at the end of pre-production. Realistic scoping isn't about crushing ambition. It's about building something that actually ships.
+To scope an indie game realistically, sort every feature into core, supporting, and nice-to-have buckets, estimate tasks in hours, apply a multiplier (2.5 is a reasonable rough planning assumption), and lock the feature list at the end of pre-production. Realistic scoping isn't about crushing ambition. It's about building something that actually ships.
 
 ---
 
 ## Why Developers Underestimate (And It's Not What You Think)
 
-Most people blame scope creep on disorganization or lack of discipline. That's not really the issue. The actual culprit is something researchers call the planning fallacy: humans estimate how long tasks take based on best-case scenarios, not realistic ones. You picture yourself working smoothly, no bugs, no life interruptions, no three-week void when your lead programmer gets mono.
+Most people blame scope creep on disorganization or lack of discipline. That's not really the issue. The actual culprit is something researchers call the [planning fallacy](https://spsp.org/news-center/character-context-blog/planning-fallacy-inside-view), an optimistic prediction bias in which people underestimate how long a task will take, even when similar tasks have taken longer in the past. You picture yourself working smoothly, no bugs, no life interruptions, no three-week void when your lead programmer gets mono.
 
 Game development makes this problem worse than almost any other software field. Why? Because games require code, art, audio, design, and player feel all converging at once, and player feel is the one variable you can't estimate until you're actually building it. You don't know your combat loop feels floaty until you've built it and played it for a week. You don't know you need to rebuild the inventory system until you've playtested with strangers who do things you never thought of.
 
@@ -67,10 +67,10 @@ Here's a method that is not glamorous but works.
 Anything longer needs to be broken down. "Build the combat system" isn't a task. "Implement basic melee attack with hitbox and animation trigger" is. Granularity forces honesty.
 
 **Step 2: Estimate each task in hours, not days.**
-Days are psychologically deceptive. Eight hours sounds reasonable until you subtract meetings, context switching, debugging rabbit holes, and the fact that most developers get four to five hours of actual focused work per day. Solo projects? You're probably looking at ten to fifteen focused hours a week if you have a day job.
+Days are psychologically deceptive. Eight hours sounds reasonable until you subtract meetings, context switching, debugging rabbit holes, and the fact that, as a rough planning assumption, a developer gets only four to five hours of actual focused work per day. Solo projects? As a rule of thumb, a solo developer with a day job gets ten to fifteen focused hours a week.
 
 **Step 3: Apply a multiplier.**
-Take your total estimated hours and multiply by 2.5. That sounds extreme, but do it anyway. That multiplier tends to land closer to reality than the original estimate. Some teams need 3x. Very few experienced teams with tight scope get away with 2x.
+Take your total estimated hours and multiply by 2.5 as a starting point, then adjust it using your own tracked actuals. That sounds extreme, but do it anyway, because first estimates are usually optimistic. Some teams need 3x. Very few experienced teams with tight scope get away with 2x.
 
 **Step 4: Map it to a calendar.**
 Take your multiplied hours and map them to weeks based on how many hours per week your team can realistically contribute. Not the hours you wish you could. The hours your actual life allows. A 500-hour project with a team doing 20 hours per week collectively? That's 25 weeks of clean work, which means roughly 8-10 months once you factor in holidays, sick days, and the inevitable two-week motivation crash.
@@ -84,9 +84,9 @@ Don't absorb this into your tasks. Keep it as a project-level reserve for unknow
 
 | Aspect | Solo Developer | Small Team (5 people, part-time) | Full-time Team |
 | --- | --- | --- | --- |
-| Realistic focused hours/week | 10-15 | ~20 (collective) | 150+ |
-| Typical shipped project scope | 2-6 hours playtime, <30 content pieces | One core mechanic explored deeply | Multiple mechanics, extensive content |
-| Time multiplier to apply | 2.5x-3x | 2.5x-3x | 2x-2.5x |
+| Focused hours/week (rough planning assumption) | 10-15 | ~20 (collective) | 150+ |
+| Typical shipped project scope | Short playtime, small content count | One core mechanic explored deeply | Multiple mechanics, extensive content |
+| Time multiplier (rough planning assumption) | 2.5x-3x | 2.5x-3x | 2x-2.5x |
 | Coordination overhead | Minimal | High (can exceed output) | Managed but present |
 
 This is what kills the most indie projects: overestimating what your team can actually accomplish.
@@ -95,7 +95,7 @@ Five people sounds significant. But if those five all have day jobs, families, a
 
 Before you scope anything, [build a capacity map](/posts/capacity-planning-for-game-development-teams/). Write down each person's name, their role, and honest hours per week they can commit. Have them tell you themselves. Discount it by 20% because people overestimate their availability. Now you know your actual throughput.
 
-Solo developers have simpler math but sobering conclusions. Projects that ship tend to be genuinely small: 2-6 hours to complete, fewer than 30 distinct content pieces, one core mechanic explored deeply rather than many explored shallowly. *Celeste* started as a four-day jam game. *Vampire Survivors* launched in early access with extremely limited content and a single map. These weren't accidents. They were scoping decisions.
+Solo developers have simpler math but sobering conclusions. Projects that ship tend to be genuinely small, with one core mechanic explored deeply rather than many explored shallowly. As a rough guide, aim for a short playtime and a modest content count. *Celeste* [started as a prototype made in a four-day game jam](https://www.gamedeveloper.com/business/celeste-has-sold-over-500-000-copies-since-january), and the developers later described the full version as [a two-year project](https://techraptor.net/games/celeste) in which they were never realistic with their timeline. *Vampire Survivors* [launched in early access with only one level](https://gameranx.com/features/id/287685/article/vampire-survivors-how-to-unlock-every-map-level/). These weren't accidents. They were scoping decisions.
 
 ---
 
@@ -111,9 +111,9 @@ Here's what separates projects that ship from those that don't:
 | New feature additions | Added freely during development | Evaluated against remaining time budget, most deferred |
 | Team expectations | Assumed, rarely discussed | Documented, revisited monthly |
 | Motivation | High at start, crashes mid-project | More consistent because progress is visible |
-| Shipping probability | Low (most never ship) | Significantly higher |
+| Shipping risk | Higher, because the target keeps moving | Lower, because the target is fixed |
 
-The single biggest predictor of whether an indie game ships is whether the team locked a feature list at the end of pre-production. Not a great engine. Not a big team. A locked list.
+One of the most useful scoping habits is locking the feature list at the end of pre-production. Not a great engine. Not a big team. A locked list.
 
 ---
 
@@ -121,11 +121,11 @@ The single biggest predictor of whether an indie game ships is whether the team 
 
 Scoping isn't a one-time meeting. It's an ongoing production discipline, and the right tools make it dramatically easier to maintain.
 
-For project management, **HacknPlan** was built specifically for game development and uses a task structure that maps naturally to [game production](/game-production-guide/). It's free for small teams. If you want something more flexible, **Linear** is fast, clean, and handles backlogs well. **Notion** works for documentation-heavy teams who want design docs and task tracking in one place.
+For project management, **HacknPlan** was built specifically for game development and uses a task structure that maps naturally to [game production](/game-production-guide/). If you want something more flexible, **Linear** is fast, clean, and handles backlogs well. **Notion** works for documentation-heavy teams who want design docs and task tracking in one place.
 
-For tracking estimates versus actuals, **Toggl Track** is free and simple, and quickly shows you where estimates are wrong. After two or three sprints of tracking real time, your estimates will improve measurably.
+For tracking estimates versus actuals, **Toggl Track** is a simple option that quickly shows you where estimates are wrong. After a few sprints of tracking real time, your estimates should get closer to reality.
 
-For learning fundamentals, Heather Chandler's *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+chandler&tag=contentportfo-20)* is one of the most practical field guides available. For something shorter, GDC's free talks on YouTube include several on choosing and scoping a game you can actually finish.
+For learning fundamentals, Heather Chandler's *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+chandler&tag=contentportfo-20)* is one of the most practical field guides available. For something shorter, GDC talks on scoping and finishing games are worth searching for.
 
 If you want hands-on, indie-focused material, **GameDev.tv** courses cover production alongside technical work. To test your scope against a real calendar, run it through the [game development schedule planner](/game-development-schedule-planner/).
 
@@ -134,3 +134,10 @@ One underrated tool: a simple **weekly check-in template** in Google Docs. Three
 ---
 
 Scoping is ultimately an act of respect: for your team's time, for your own energy, for the players who'll eventually play what you made. The games that change people are rarely the most ambitious ones. They're the ones that committed fully to a smaller vision and executed it with craft. Your idea is worth protecting. The best way to protect it is to build a version of it that actually makes it out the door.
+
+## Sources
+
+- [The Planning Fallacy: An Inside View (SPSP)](https://spsp.org/news-center/character-context-blog/planning-fallacy-inside-view): Defines the planning fallacy as underestimating task time despite past experience.
+- [Celeste has sold over 500,000 copies since January (Game Developer)](https://www.gamedeveloper.com/business/celeste-has-sold-over-500-000-copies-since-january): Celeste prototype was made during a four-day game jam.
+- [Celeste (TechRaptor)](https://techraptor.net/games/celeste): Developers say the full game took two years and timelines were unrealistic.
+- [Vampire Survivors: How To Unlock Every Map (Gameranx)](https://gameranx.com/features/id/287685/article/vampire-survivors-how-to-unlock-every-map-level/): Early access launch had only one level.

@@ -27,7 +27,7 @@ faqs:
    a: "Prioritize dependency tracking across art, code and audio, a way to track asset status through pipeline stages, and milestone management that matches publisher and platform deadlines. The tool should also match your team size so it doesn't add overhead you can't maintain. If your team won't actually use it, the features don't matter."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 Most game studios don't fail because they lack talent. They fail because nobody can answer "what is actually happening right now?" at 9am on a Monday morning. When a studio tracks work in several tools at once and none of them is authoritative, rebuilding a sprint history means digging through Slack threads and whiteboard photos. That's not a planning problem. That's a tooling problem, and it's more common than anyone in this industry likes to admit.
 
@@ -52,11 +52,11 @@ The game-specific needs that most generic tools handle poorly:
 
 | Tool | Best For | Starting Cost | Key Strength for Game Dev |
 | --- | --- | --- | --- |
-| Jira | Teams 15+ | Free for small teams; paid per user | Customizable workflows & dependency tracking |
-| Hacknplan | Teams 5-30 | Free tier available | Built for game pipelines, minimal setup |
-| Shortcut | Engineering-focused teams | Free (10 users) | Flexible workflows + GitHub integration |
+| Jira | Teams 15+ | [Free for up to 10 users](https://www.atlassian.com/software/jira/guides/more/jira-editions); paid per user | Customizable workflows & dependency tracking |
+| Hacknplan | Teams 5-30 | Free Personal plan | Built for game pipelines, minimal setup |
+| Shortcut | Engineering-focused teams | Free (1 to 10 users) | Flexible workflows + GitHub integration |
 | Notion | Solo/small indie (3-5 people) | Free tier | Documentation & quick setup |
-| Sh | - | - | - |
+| ShotGrid (Autodesk Flow Production Tracking) | Large art pipelines and outsourcing | Paid per user; get a quote | Review workflows & asset versioning |
 
 **Jira (with game-dev configuration)**
 
@@ -64,7 +64,7 @@ Jira is the most powerful option on this list and the most likely to make your t
 
 Configured well, it's the strongest choice for teams above 15 people. Custom issue types for features, tasks, bugs, and asset reviews. Custom workflows that match your pipeline stages. Dashboards that give producers a live view of milestone readiness. The Jira + Confluence combination is genuinely hard to beat for mid-to-large studios that need documentation and task tracking under one roof.
 
-Cost: free for small teams, then paid per user. Worth it at scale. Probably overkill below 10 people.
+Cost: [free for up to 10 users](https://www.atlassian.com/software/jira/guides/more/jira-editions), then paid per user. Worth it at scale. Probably overkill below 10 people.
 
 **Hacknplan**
 
@@ -72,7 +72,7 @@ This one was built specifically for game development, and it shows. The concept 
 
 For studios between 5 and 30 people, Hacknplan is often the best answer. It's not as customizable as Jira and the reporting is shallower, but the out-of-the-box experience for game teams is significantly better. You won't spend two weeks configuring it before it's useful.
 
-Cost: free tier available, with paid plans per user.
+Cost: a free Personal plan is available, with paid plans for larger needs.
 
 **Shortcut (formerly Clubhouse)**
 
@@ -150,3 +150,10 @@ Your PM software doesn't exist in isolation. The tools around it matter.
 **Documentation:** Confluence if you're on Jira. Notion if you're not. Google Docs if you refuse to pay for anything. The point is having one place where design decisions, meeting notes, and pipeline documentation live, and everyone knows where that place is.
 
 The best PM tool for your studio is the one your team will actually use, that you can actually maintain, and that gives you a clear answer to "what's happening right now" on demand. Start with the simplest option that fits your scale. Upgrade when it breaks. The instinct to build an elaborate system before you need it is one of the most reliable ways to waste a month of production time on production infrastructure instead of making the game.
+
+## Sources
+
+- [Shortcut pricing](https://www.shortcut.com/pricing): Free and paid plans.
+- [HacknPlan pricing](https://hacknplan.com/pricing/): Plans for the game-specific tracker.
+- [Jira pricing (Atlassian)](https://www.atlassian.com/software/jira/pricing): Current free-plan limits and paid tiers.
+- [What are the different Jira plans? (Atlassian)](https://www.atlassian.com/software/jira/guides/more/jira-editions): Jira Free plan supports up to 10 users, no time limit.

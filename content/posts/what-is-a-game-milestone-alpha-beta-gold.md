@@ -27,7 +27,7 @@ faqs:
    a: "Going gold means the game has passed certification and is approved for manufacturing (for physical copies) or store submission (for digital). It does not mean the game is bug-free, only that it meets the minimum quality bar for release on its target platforms. Many games have a day-one patch already queued by this point."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're three months into production on a mid-sized mobile RPG when the publisher emails asking for your Alpha build delivery date. Your lead programmer looks at you. Your art director looks at you. You look at the calendar. Nobody in the room agrees on what "Alpha" actually means, and now you're negotiating a contractual deadline against a definition your team has never formally discussed. This happens constantly, and it costs studios real money.
 
@@ -51,7 +51,7 @@ Pre-Alpha is the phase most articles skip, but it's where the game actually gets
 
 During Pre-Alpha you're doing foundational work: engine selection, core loop prototyping, pipeline setup, art style validation, and early tech spikes. Your team is small. Content is sparse. The builds you're shipping internally aren't representative of the final product and shouldn't be shown to anyone outside the core team.
 
-The milestone that ends Pre-Alpha is usually called "First Playable" or "Proof of Concept." This is a narrow, polished slice, maybe 10-15 minutes of gameplay, that proves the core mechanic works and the visual style is achievable. Publishers often fund or greenlight based on this deliverable. Don't treat it as a rough prototype. Treat it like a pitch. It's making a promise about what the full game will be.
+The milestone that ends Pre-Alpha is usually called "First Playable" or "Proof of Concept." This is a narrow, polished slice, as a rough planning assumption 10-15 minutes of gameplay, that proves the core mechanic works and the visual style is achievable. Publishers often fund or greenlight based on this deliverable. Don't treat it as a rough prototype. Treat it like a pitch. It's making a promise about what the full game will be.
 
 **Key Pre-Alpha deliverables typically include:**
 
@@ -69,7 +69,7 @@ Every system the game ships with should be code-complete or very close to it by 
 
 What Alpha isn't: bug-free. Content-complete. Polished. Alpha builds are often a mess, and that's expected. QA begins ramping up seriously at Alpha because you now have enough surface area to test methodically. Bug counts typically spike at Alpha acceptance, and that's a healthy sign, not a bad one.
 
-For a 30-person studio shipping a 15-hour action RPG, a realistic Alpha might have:
+As a rule of thumb, an Alpha for a 30-person studio shipping a 15-hour action RPG might look like this:
 
 - 60-70% of final content authored (levels, enemies, items)
 - All core systems functional, with placeholder assets in some areas
@@ -90,7 +90,7 @@ Publishers reviewing an Alpha build are checking whether you've built what you p
 
 Beta is where the game becomes the game. The defining characteristic: **content complete.** Every level is in. Every enemy type is in. Every cutscene, every item, every quest. The end credits play. You can finish the game.
 
-What Beta is not: ship-ready. The Beta phase is a sustained quality campaign. Your QA team is running full regression passes. You're closing bugs, tuning difficulty curves, and stress-testing multiplayer if your game has it. Platform certification requirements (Sony's TRC, the Xbox Requirements or XR, and Nintendo's Lotcheck) become a daily concern.
+What Beta is not: ship-ready. The Beta phase is a sustained quality campaign. Your QA team is running full regression passes. You're closing bugs, tuning difficulty curves, and stress-testing multiplayer if your game has it. Platform certification requirements (Sony's TRC, the [Xbox Requirements or XR](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide), and Nintendo's Lotcheck) become a daily concern.
 
 Larger productions often break the later stages into a more granular sequence:
 
@@ -101,7 +101,7 @@ Larger productions often break the later stages into a more granular sequence:
 | Gold Candidate (RC) | Believed ship-ready | Final cert submission, regression |
 | Gold / RTM | Certified, released | Release, post-launch monitoring |
 
-Turnaround on first-party submissions varies by platform and season, and a failed submission costs you the time to fix, rebuild and resubmit. Build your schedule assuming at least two submission attempts; the [console certification checklist](/console-certification-checklist/) helps you pass the first one. First submissions on complex titles often fail on at least one requirement.
+Turnaround on first-party submissions varies by platform and submission type. Microsoft's [certification guide lists an SLA](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide) of 4 business days for digital base final submissions and 5 business days for disc submissions, and a failed submission costs you the time to fix, rebuild and resubmit. Build your schedule assuming at least two submission attempts; the [console certification checklist](/console-certification-checklist/) helps you pass the first one. First submissions on complex titles often fail on at least one requirement.
 
 ## Gold and RTM: The Finish Line Has Two Flags
 
@@ -129,12 +129,18 @@ Definitions alone aren't enough. You need process structures that make everyone 
 
 Exit criteria documents also protect you in publisher conversations. If a publisher pushes back on a milestone delivery, you're not arguing about opinions. You're comparing a checklist.
 
-**Use a purpose-built project management tool.** For game production, [Jira](https://www.atlassian.com/software/jira) remains the most widely used bug and task tracker in mid-to-large studios. For smaller teams, [Hack n Plan](https://hacknplan.com/) was built specifically for game development and has milestone tracking baked in. [Notion](https://www.notion.so/) works well for your production bible and exit criteria docs. Whatever you use, your milestone definitions should live somewhere the whole team can access, not just in the producer's head.
+**Use a purpose-built project management tool.** For game production, [Jira](https://www.atlassian.com/software/jira) is a common bug and task tracker in mid-to-large studios. For smaller teams, [Hack n Plan](https://hacknplan.com/) was built specifically for game development and has milestone tracking baked in. [Notion](https://www.notion.so/) works well for your production bible and exit criteria docs. Whatever you use, your milestone definitions should live somewhere the whole team can access, not just in the producer's head.
 
 **For producers who want to go deeper on milestone management and production fundamentals,** _The Game Production Handbook_ by Heather Maxwell Chandler is a thorough reference. _Blood, Sweat, and Pixels_ by Jason Schreier is not a how-to manual, but it shows in painful detail what happens when milestone planning breaks down in the real world. Both belong on your shelf.
 
 ---
 
 Milestone definitions won't make your game good on their own, but blurry definitions will absolutely make your project harder than it needs to be. Get your exit criteria written before your next milestone gate (the [game development schedule planner](/game-development-schedule-planner/) generates a starting set with dates), share them with your publisher if you have one, and make sure every department lead can recite what "Beta" means on your project without looking anything up. That single discipline change can prevent a very expensive disagreement at exactly the wrong moment.
+
+## Sources
+
+- [Certification step-by-step guide - Game Publishing Guide (Microsoft Learn)](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide): Xbox certification SLAs (4 and 5 business days) and Xbox Requirements testing.
+- [Certification (Certify) - Game Publishing Guide (Microsoft Learn)](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-overview): Products must be certified before release; time varies by platform and submission type.
+- [Certify a game - Game Publishing Guide (Microsoft Learn)](https://learn.microsoft.com/en-us/gaming/game-publishing/tutorial-xbox-managed/how-to-certify-a-game): How Xbox certification submission works; review time varies by submission type.
 
 *Photo: [Markus Winkler](https://www.pexels.com/@markus-winkler-1430818) via Pexels*

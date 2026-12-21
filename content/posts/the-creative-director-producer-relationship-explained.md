@@ -23,7 +23,7 @@ faqs:
    a: "Watch for these signs: Decisions get made in reasonable timeframes. Both roles show up in relevant meetings and engage substantively. Scope changes come with timeline impact discussion. The team isn't confused about creative direction or schedule. People aren't burning out from constant conflict or unclear goals. Neither role is publicly undermining the other. If you see most of these, you're doing okay. If you see none of them, you've got work to do."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're sitting in a pre-production meeting. The creative director just pitched a radical art direction change three weeks before greenlight. The producer in you sees scope creep and timeline risk. The part of you that hired this CD respects their vision. Nobody says anything for seven seconds. That silence is the relationship problem nobody talks about in game production.
 
@@ -35,9 +35,9 @@ This isn't about hierarchy. It's about role definition, communication cadence, a
 
 Creative directors think in possibilities. Producers think in constraints. This is a feature, not a bug, but it's the source of nearly every conflict between these roles.
 
-A creative director's job is to maintain and evolve the game's artistic vision. They're responsible for the feel, the look, the emotional impact, and the cohesive identity of the game world. They're supposed to push boundaries, question assumptions, and fight for ideas that make the game special. They measure success by how powerful the creative output is.
+A creative director's job is to maintain and evolve the game's artistic vision, and [Into Games describes the creative director](https://intogames.org/news/how-do-you-become-a-creative-director-for-videogames) as typically holding responsibility for the vision of the game. They're responsible for the feel, the look, the emotional impact, and the cohesive identity of the game world. They're supposed to push boundaries, question assumptions, and fight for ideas that make the game special. They measure success by how powerful the creative output is.
 
-A producer's job is to deliver on schedule, within scope, and on budget. They're responsible for realistic timelines, resource allocation, team health, and shipping a complete game. They think about dependencies, risk, and what the team can actually accomplish in the time available. They measure success by shipping.
+A producer's job is to deliver on schedule, within scope, and on budget. The [Producers Guild credits guidance](https://producersguild.org/code-of-credits-video-games/) similarly describes the game producer as responsible for ensuring the game is completed on time, within budget, and to the required quality standards. They're responsible for realistic timelines, resource allocation, team health, and shipping a complete game. They think about dependencies, risk, and what the team can actually accomplish in the time available. They measure success by shipping.
 
 Here's the uncomfortable truth: both perspectives are right. A game shipped on time but creatively hollow is a failure. A game with incredible creative vision that never launches is also a failure. The producer can't ignore the CD's concerns about creative quality. The CD can't ignore the producer's constraints about reality.
 
@@ -113,7 +113,7 @@ When scope creep happens, use this framework:
 
 1. **The CD explains the idea and why it matters to the game's vision.** Not the timeline, not the budget. Just the creative impact.
 
-2. **The producer estimates the work required.** How many people? How many weeks? What other features get delayed?
+2. **The producer estimates the work required, with input from the people doing it.** How many people? How many weeks? What other features get delayed? The [Scrum Guide](https://scrumguides.org/scrum-guide.html) takes a similar approach, giving sizing to the Developers who will do the work while the Product Owner helps them understand and select trade-offs.
 
 3. **They evaluate together.** Does this creative goal justify the production cost? Is there a lighter version? Can we ship it post-launch? Can we cut something else to make room?
 
@@ -129,7 +129,7 @@ Different combinations of CD and producer personalities create predictable frict
 
 **The Visionary CD + The Pragmatist Producer**
 
-This is the classic pairing. The CD has a bold creative vision. The producer keeps it realistic and shippable. If they trust each other, this creates amazing results. If they don't trust each other, you get constant conflict where the producer feels like a creativity blocker and the CD feels micromanaged. Fix this by giving the CD a guaranteed "creative experiment" budget each quarter, maybe 10-15% of team time, where they can try bold ideas without producer pushback.
+This is the classic pairing. The CD has a bold creative vision. The producer keeps it realistic and shippable. If they trust each other, this creates amazing results. If they don't trust each other, you get constant conflict where the producer feels like a creativity blocker and the CD feels micromanaged. Fix this by giving the CD a guaranteed "creative experiment" budget each quarter, where they can try bold ideas without producer pushback. As a rough planning assumption, 10 to 15% of team time is a starting point, adjusted to the project.
 
 **The Consensus CD + The Hierarchical Producer**
 
@@ -192,5 +192,11 @@ This isn't the CD being controlled. It's shared situational awareness.
 ---
 
 The CD-producer relationship is fundamentally about respect for different types of expertise. The best partnerships are built on one foundation: both people believe the other is genuinely trying to make the game better. The CD wasn't trying to blow up the budget. The producer wasn't trying to kill creativity. They were just solving the problem from different angles. When both roles start from that assumption, the hard conversations become collaborative instead of combative.
+
+## Sources
+
+- [Producing Credits for Video Games - Producers Guild](https://producersguild.org/code-of-credits-video-games/): Game producer responsible for on time, on budget, quality delivery.
+- [What does a Creative Director in games do? - Into Games](https://intogames.org/news/how-do-you-become-a-creative-director-for-videogames): Creative director typically holds responsibility for the game's vision.
+- [The 2020 Scrum Guide](https://scrumguides.org/scrum-guide.html): Sizing belongs to those doing the work; trade-offs are shared.
 
 *Photo: [Ron Lach](https://www.pexels.com/@ron-lach) via Pexels*

@@ -1,7 +1,7 @@
 ---
 title: "Bug Triage for Game Development Teams: A Process That Keeps Up"
 date: 2026-07-11T09:56:23.939319+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "How game teams triage bugs without drowning: separating triage from fixing, a severity and priority model, the daily and weekly rhythm, filing standards, and a written policy for ship."
 image: "/img/heroes/27427258.jpg"
@@ -43,7 +43,7 @@ Triage is also not a democracy. When every severity call becomes a committee deb
 
 ## Separate severity from priority
 
-Severity is how bad the bug is. Priority is how soon you will fix it. They are related but not the same: a rare crash in an obscure menu can be high severity and lower priority, while a cosmetic glitch on the title screen can be low severity and high priority.
+Severity is how bad the bug is. Priority is how soon you will fix it. Atlassian's [Data Center bug fix policy](https://confluence.atlassian.com/support/atlassian-data-center-bug-fix-policy-201294573.html) follows the same split: it rates bugs by symptom severity and prioritizes them with a separate metric. They are related but not the same: a rare crash in an obscure menu can be high severity and lower priority, while a cosmetic glitch on the title screen can be low severity and high priority.
 
 | Severity | Meaning | Example |
 |---|---|---|
@@ -74,12 +74,19 @@ Tool choice matters far less than filing discipline. A team with mandatory repro
 
 ## Tools
 
-Jira remains the most common bug tracker at larger studios, with custom fields for severity, platform and certification flags. Linear is faster and lighter for small teams. Hansoft and similar production tools matter when bug data needs to feed straight into the production schedule. Whatever you use, configure the fields once, enforce the template, and keep the workflow simple enough that people actually follow it.
+Jira is one option larger studios use, and a Jira admin can [create custom fields](https://support.atlassian.com/jira-cloud-administration/docs/create-a-custom-field/) for severity, platform and certification flags. Linear is faster and lighter for small teams. Hansoft and similar production tools matter when bug data needs to feed straight into the production schedule. Whatever you use, configure the fields once, enforce the template, and keep the workflow simple enough that people actually follow it.
 
 ## Write the policy down
 
-Most studios have an informal triage culture and no written policy, so the process degrades whenever the person who holds it in their head is away. A one-page triage policy should cover the severity and priority definitions, who owns triage and who is their backup, the meeting rhythm, the filing template, and the ship policy for bugs that will not be fixed.
+Many teams run on an informal triage culture with no written policy, so the process degrades whenever the person who holds it in their head is away. Atlassian's [bug triage guide](https://www.atlassian.com/agile/software-development/bug-triage) notes that clear documentation ensures everyone understands the triage process. A one-page triage policy should cover the severity and priority definitions, who owns triage and who is their backup, the meeting rhythm, the filing template, and the ship policy for bugs that will not be fixed.
 
-That last part matters most near launch. Decide your bug bar for each milestone in advance, as part of the milestone's exit criteria, so that certification and gold decisions are about applying a rule rather than negotiating one. The [console certification checklist](/console-certification-checklist/) covers the issues platform holders test for, and [alpha, beta and gold explained](/posts/what-is-a-game-milestone-alpha-beta-gold/) covers where the bug bar tightens. For the QA side of the pipeline, see [the QA testing workflow for indie games](/posts/qa-testing-workflow-for-indie-games-explained/).
+That last part matters most near launch. Decide your bug bar for each milestone in advance, as part of the milestone's exit criteria, so that certification and gold decisions are about applying a rule rather than negotiating one. The [console certification checklist](/console-certification-checklist/) covers the issues platform holders test for (Microsoft publishes its [Xbox Requirements and certification tests](https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/console/console-certification-requirements-and-tests?view=gdk-2604) for reference), and [alpha, beta and gold explained](/posts/what-is-a-game-milestone-alpha-beta-gold/) covers where the bug bar tightens. For the QA side of the pipeline, see [the QA testing workflow for indie games](/posts/qa-testing-workflow-for-indie-games-explained/).
+
+## Sources
+
+- [Bug Triage: Definition, Examples, and Best Practices (Atlassian)](https://www.atlassian.com/agile/software-development/bug-triage): Triage definition; clear documentation helps everyone follow the process.
+- [Atlassian Data Center Bug Fix Policy](https://confluence.atlassian.com/support/atlassian-data-center-bug-fix-policy-201294573.html): Severity rated by symptom, with priority set by a separate metric.
+- [Create a new field (Jira Cloud administration)](https://support.atlassian.com/jira-cloud-administration/docs/create-a-custom-field/): Jira admins can create custom fields for tracking data.
+- [Certification Tested XBOX Requirements for XBOX Games (Microsoft)](https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/console/console-certification-requirements-and-tests?view=gdk-2604): Xbox certification requirements, including XR-003 title quality.
 
 *Photo: [Seraphfim Gallery](https://www.pexels.com/@seraphfim) via Pexels*

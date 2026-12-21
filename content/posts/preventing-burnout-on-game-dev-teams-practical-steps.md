@@ -27,17 +27,17 @@ faqs:
    a: "The same principles apply: measure actual hours, set a sustainable velocity baseline and negotiate scope against it. Live teams also need explicit on-call coverage and scheduled recovery time, since there is no natural end to the work. Regular one-on-ones that ask directly whether workload is sustainable help you catch problems early."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 Your lead programmer hasn't taken a real day off in eleven weeks. She's still hitting deadlines, her code still ships clean, and when you ask how she's doing, she says "fine." Three weeks later she hands in her notice. You never saw it coming, but you absolutely should have.
 
-Game dev burnout is rarely caused by hard work alone. It comes from sustained overload on unrealistic scope, and it is prevented by tracking real hours, defending a sustainable pace, cutting scope early and watching for the warning signs below. Burnout doesn't announce itself. It accumulates quietly behind "fine" and "almost done" and one more late night that becomes forty. The games industry loses experienced people every year not because the work is too hard, but because the systems around the work are broken. The good news: most of those systems are fixable, and fixing them is squarely in a producer's job description.
+Game dev burnout is rarely caused by hard work alone. It comes from sustained overload on unrealistic scope, and it is prevented by tracking real hours, defending a sustainable pace, cutting scope early and watching for the warning signs below. The [WHO's ICD-11 definition](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases) describes burn-out as a syndrome resulting from chronic workplace stress that has not been successfully managed. Burnout doesn't announce itself. It accumulates quietly behind "fine" and "almost done" and one more late night that becomes forty. The games industry loses experienced people every year, and the [IGDA has stated](https://igda.org/news-archive/igda-statement-on-cdpr-mandatory-overtime/) that crunch is one of the main factors behind a high rate of departures from companies and the industry. The cause is not that the work is too hard, but that the systems around the work are broken. The good news: most of those systems are fixable, and fixing them is squarely in a producer's job description.
 
 ## Why Game Dev Burnout Is Different
 
 Every industry has burnout. Games have a specific flavor of it that makes conventional HR advice almost useless.
 
-Developers in games are often deeply mission-driven. They care about the product in a way that makes it hard to disengage. That passion is exploitable, and studios, sometimes unconsciously, exploit it. "[Crunch culture](/posts/passion-culture-in-games-is-a-production-risk/)" is the obvious villain, but the subtler problem is a chronic low-grade overload: 50-hour weeks that aren't officially crunch, scope that never quite gets cut, feedback cycles that reset work already done. That slow grind does more cumulative damage than a single death-march sprint.
+Developers in games are often deeply mission-driven. They care about the product in a way that makes it hard to disengage. That passion is exploitable, and studios, sometimes unconsciously, exploit it. "[Crunch culture](/posts/passion-culture-in-games-is-a-production-risk/)" is the obvious villain, but the subtler problem is a chronic low-grade overload: 50-hour weeks that aren't officially crunch (in the [IGDA 2023 Developer Satisfaction Survey](https://igda.org/news-archive/press-release-the-igda-and-western-university-release-2023-developer-satisfaction-survey/), 25% of respondents worked long or extended hours not classified as crunch), scope that never quite gets cut, feedback cycles that reset work already done. That slow grind does more cumulative damage than a single death-march sprint.
 
 There's also the seniority trap. Your most experienced people are the ones most likely to say yes to extra load, least likely to flag that they're drowning, and most catastrophic to lose. They've already been burned before. They've got a quiet countdown running.
 
@@ -104,8 +104,15 @@ Burnout prevention is an operational problem, and operations have tooling.
 
 **Notion or Confluence** for documentation that reduces the bus-factor anxiety driving a lot of overtime. When knowledge lives in one person's head, that person can never fully disconnect.
 
-For professional development on this specifically: Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book+jason+schreier&tag=contentportfo-20)* is required reading for understanding how scope and crunch interact at the production level. Less a how-to than a brutal case study collection. For the evidence behind sustainable pace, Evan Robinson's essay "Why Crunch Mode Doesn't Work: Six Lessons," published by the IGDA in 2005, is still the clearest summary.
+For professional development on this specifically: Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book+jason+schreier&tag=contentportfo-20)* is required reading for understanding how scope and crunch interact at the production level. Less a how-to than a brutal case study collection. For the evidence behind sustainable pace, Evan Robinson's essay ["Why Crunch Mode Doesn't Work: Six Lessons,"](https://igda.org/resources-archive/why-crunch-mode-doesnt-work-six-lessons-2005/) published by the IGDA in 2005, is still the clearest summary. The IGDA notes that [the white paper shows](https://igda.org/news-archive/igda-statement-on-cdpr-mandatory-overtime/) long-term useful output is maximized near a five-day, 40-hour workweek.
 
 The best producers treat team sustainability the same way they treat the critical path: something to be actively managed, with clear owners and visible metrics, not left to chance or goodwill. The games that ship well aren't made by teams who grind hardest. They're made by teams that were still functional, still motivated, and still actually there in the final three months when it mattered most.
+
+## Sources
+
+- [Why Crunch Mode Doesn't Work: Six Lessons (2005) (IGDA)](https://igda.org/resources-archive/why-crunch-mode-doesnt-work-six-lessons-2005/): Robinson's 2005 IGDA essay on crunch and productivity.
+- [IGDA Statement on CDPR Mandatory Overtime](https://igda.org/news-archive/igda-statement-on-cdpr-mandatory-overtime/): Crunch drives departures; output peaks near a 40-hour week.
+- [Press Release: The IGDA and Western University Release 2023 Developer Satisfaction Survey](https://igda.org/news-archive/press-release-the-igda-and-western-university-release-2023-developer-satisfaction-survey/): 25% worked long hours not classed as crunch.
+- [Burn-out an "occupational phenomenon": International Classification of Diseases (WHO)](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases): Official ICD-11 definition of burn-out as chronic workplace stress.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

@@ -1,7 +1,7 @@
 ---
 title: "How to Give Feedback to Game Artists: A Producer's Guide to Better Art Reviews"
 date: 2026-07-25T10:04:01.233843+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "How to give feedback to game artists: describe what the art must do, match notes to the asset's stage, prioritize, and end reviews in agreement."
 image: "/img/heroes/8867373.jpg"
@@ -86,7 +86,7 @@ A few habits help:
 
 ## Make written feedback unambiguous
 
-For asynchronous reviews, use a tool that pins notes to a specific area or frame of the asset rather than describing locations in a message thread. Frame.io for video, Milanote or Miro for visual boards, and production tracking tools such as Autodesk Flow Production Tracking (formerly ShotGrid) for asset review all do this. Pinned notes remove a large share of the "which part do you mean?" back-and-forth.
+For asynchronous reviews, use a tool that pins notes to a specific area or frame of the asset rather than describing locations in a message thread. [Frame.io](https://www.adobe.com/creativecloud/business/frameio) supports frame-accurate comments and onscreen annotations for video, and [Autodesk Flow Production Tracking (formerly ShotGrid)](https://blogs.autodesk.com/media-and-entertainment/2026/06/29/new-review-and-collaboration-tools-in-flow-production-tracking/) includes a review experience for capturing feedback. Visual board tools such as Milanote or Miro are another option. Pinned notes cut down the "which part do you mean?" back-and-forth.
 
 ## A quick reference
 
@@ -99,5 +99,11 @@ For asynchronous reviews, use a tool that pins notes to a specific area or frame
 | Written summary | After every review | As the only channel for difficult feedback |
 
 For the wider team side of this, see [managing creative feedback without killing morale](/posts/managing-creative-feedback-without-killing-morale/) and [the creative director and producer relationship](/posts/the-creative-director-producer-relationship-explained/).
+
+## Sources
+
+- [Frame.io for Creative Cloud (Adobe)](https://www.adobe.com/creativecloud/business/frameio): Frame.io offers frame-accurate comments and onscreen annotations on creative work.
+- [Introducing Your New Home for Post-Production Review in Flow Production Tracking (Autodesk)](https://blogs.autodesk.com/media-and-entertainment/2026/06/29/new-review-and-collaboration-tools-in-flow-production-tracking/): Flow Production Tracking, formerly ShotGrid, has a review experience for capturing feedback.
+- [Autodesk Flow Production Tracking (Formerly ShotGrid)](https://www.autodesk.com/ca-en/products/flow-production-tracking/overview): Official product page confirming the Flow Production Tracking, formerly ShotGrid, naming.
 
 *Photo: [Yan Krukau](https://www.pexels.com/@yankrukov) via Pexels*

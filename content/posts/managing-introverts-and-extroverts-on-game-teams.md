@@ -23,7 +23,7 @@ faqs:
     a: "Useful for opening conversations, not for making decisions. I've seen teams use DISC well as a shared language: 'I process better in writing, here's why.' That's valuable. Where assessments go wrong is when people use them to categorize or excuse: 'She's an introvert so she won't want to present.' Run the assessment, use the vocabulary, then watch the actual behavior. The person is always more accurate than the type."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 Your lead engineer hasn't spoken in three standups this week. Your narrative designer won't stop talking in them. Both are doing excellent work. The problem isn't performance. The problem is you've built one communication system and expected two fundamentally different people to thrive in it equally. They won't.
 
@@ -60,7 +60,7 @@ The fix isn't separate teams or special quiet-time standups. It's communication 
 
 **Async-first decision logs.** Use Notion or Confluence to log decisions and open questions before they hit the calendar. Introverts can contribute fully in writing. Extroverts can still react and discuss, just with a documented baseline.
 
-**Structured brainstorms over free-for-alls.** Silent write-first, then share: five minutes of independent ideas before anyone speaks. This is well-studied and it works. It levels the field without silencing anyone.
+**Structured brainstorms over free-for-alls.** Silent write-first, then share: five minutes of independent ideas before anyone speaks. Research on [brainwriting](https://www.psychologicalscience.org/news/minds-business/theres-a-better-way-to-brainstorm.html) suggests that face-to-face group brainstorming can inhibit idea generation, while writing ideas down individually first has the potential to raise group productivity. The method is [designed to address production blocking, evaluation apprehension and free-riding](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11985166/). It levels the field without silencing anyone.
 
 **Rotate who speaks first.** In reviews and retrospectives, don't let whoever's most comfortable dominate the opening. Rotate it. The first voice in a room shapes the conversation.
 
@@ -84,8 +84,15 @@ A few tools worth having:
 
 ## The Crunch Variable
 
-Crunch makes everything worse and this is no exception. Introverts under sustained pressure go quieter and more isolated. Extroverts under pressure get louder and more reactive. Both behaviors read as warning signs, but neither is easy to spot if you're only watching the surface.
+Crunch makes everything worse and this is no exception. It is also common: in the IGDA's 2023 survey, [28% of respondents said their job involved crunch time](https://igda.org/news-archive/press-release-the-igda-and-western-university-release-2023-developer-satisfaction-survey/). Introverts under sustained pressure go quieter and more isolated. Extroverts under pressure get louder and more reactive. Both behaviors read as warning signs, but neither is easy to spot if you're only watching the surface.
 
 Build a check-in cadence that doesn't depend on people self-reporting distress. A simple weekly async mood pulse, a numeric scale, no names required, gives you signal without requiring anyone to perform vulnerability in public. Tools like Parabol or even a Google Form work fine.
 
 Most of this comes down to one habit: design your communication systems for the quietest person on your team, then give your loudest people enough room to still be themselves. You'll get better ideas out of both. The alternative is a team where half the people are constantly performing and the other half are constantly hiding, and you're getting a fraction of what either group is actually capable of.
+
+## Sources
+
+- [There's a Better Way to Brainstorm (Association for Psychological Science)](https://www.psychologicalscience.org/news/minds-business/theres-a-better-way-to-brainstorm.html): Group brainstorming can inhibit ideas; brainwriting may raise group productivity.
+- [Education Research: A Behavioral Intervention to Improve Group-Based Diagnostic Quality (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11985166/): Brain-writing defined; targets production blocking, evaluation apprehension, free-riding.
+- [Press Release: The IGDA and Western University Release 2023 Developer Satisfaction Survey](https://igda.org/news-archive/press-release-the-igda-and-western-university-release-2023-developer-satisfaction-survey/): 28% of respondents said their job involved crunch time in 2023.
+- [Antioch University thesis on introversion and extraversion](https://aura.antioch.edu/cgi/viewcontent.cgi?article=1460&context=etds): Introversion should be differentiated from shyness.

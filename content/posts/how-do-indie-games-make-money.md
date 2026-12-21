@@ -1,7 +1,7 @@
 ---
 title: "How Do Indie Games Make Money? The Main Revenue Models Compared"
 date: 2026-07-12T10:03:33.452968+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "How indie games make money: premium sales, DLC, Early Access, free-to-play, crowdfunding, publisher deals, ports and subscription deals, with the trade-offs of each and how to plan revenue in pre-production."
 image: "/img/heroes/34803969.jpg"
@@ -55,7 +55,7 @@ A few things the table cannot show. Free-to-play needs live operations infrastru
 
 Most indie games that earn real money do it with a single premium price. Four things decide how well that works: demand for the genre on the platform, the price against perceived value, your wishlist count at launch, and your discounting plan afterwards.
 
-On price, underpricing is a more common mistake than overpricing. A cheaper game has to sell many more copies to earn the same amount, and lower prices rarely produce proportionally more sales. Price against comparable games in your genre with similar length and production value, not against what you would personally pay. Then plan your first discounts around Steam's rules: no discounts in the first 30 days except an optional launch discount, and 30 days between discounts, with seasonal sales exempt. The [Steam sale and Next Fest calendar](/steam-sale-dates/) shows which sales your launch date lets you join.
+On price, underpricing is a more common mistake than overpricing. A cheaper game has to sell many more copies to earn the same amount, and lower prices rarely produce proportionally more sales. Price against comparable games in your genre with similar length and production value, not against what you would personally pay. Then plan your first discounts around [Steam's discounting rules](https://partner.steamgames.com/doc/marketing/discounts): no discount within 30 days of release except a launch discount, and 30 days between the end of one discount and the start of the next, with the four seasonal sales exempt from that gap. The [Steam sale and Next Fest calendar](/steam-sale-dates/) shows which sales your launch date lets you join.
 
 ## DLC, ports and the long tail
 
@@ -86,5 +86,12 @@ Public funding is not revenue, but it changes how much revenue you need. Dependi
 ## Tools and further reading
 
 GameDiscoverCo, Simon Carless's newsletter, publishes ongoing analysis of Steam sales and discovery. *The Game Producer's Handbook* by Dan Irish is dated in places, but its fundamentals on scoping and risk hold up. And the GDC Vault has some of the most candid postmortems available, many of them free.
+
+## Sources
+
+- [Discounting (Steamworks Documentation)](https://partner.steamgames.com/doc/marketing/discounts): Launch discount rules, 30-day cooldown between discounts, seasonal sale exemption.
+- [Pricing (Steamworks Documentation)](https://partner.steamgames.com/doc/store/pricing): No discount within 30 days of release, except a launch discount.
+- [Steam :: Steamworks Development :: New Revenue Share Tiers and other updates to the Steam Distribution Agreement](https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838): Valve's revenue share tiers beyond $10M and $50M per game.
+- [Steamworks Development - Discount Cooldowns Will Be 30 Days, Starting Jan 1](https://store.steampowered.com/news/group/4145017/view/3396303599636871314): Valve's 30-day gap between discounts, with seasonal sales exempt.
 
 *Photo: [Daniil Komov](https://www.pexels.com/@dkomov) via Pexels*

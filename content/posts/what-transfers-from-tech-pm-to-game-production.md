@@ -23,11 +23,11 @@ faqs:
    a: "Optimizing for process correctness over team trust. Coming in with a better system than the studio currently uses doesn't matter if you haven't built enough credibility for people to follow it. Fix the culture of your Jira board after you've fixed your relationships."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-07-08
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're three weeks into your new associate producer role at a mid-sized game studio, and your Jira board looks immaculate. Epics nested. Tickets groomed. Velocity tracked. Your engineering lead walks by, glances at the screen, and says "that's cute." Not mean about it. Just... unimpressed. You've run software sprints for five years. You shipped a payments platform used by millions. And somehow, you feel like you're starting from zero. That gap between tech PM confidence and game production reality is real, and it catches almost everyone off guard.
 
-Here's the thing: you're not starting from zero. You're starting from maybe 60%. The question is knowing which 60% actually transfers, which habits will actively hurt you, and what you need to build fast.
+Here's the thing: you're not starting from zero. As a rough planning assumption, you're starting from maybe 60%. The question is knowing which 60% actually transfers, which habits will actively hurt you, and what you need to build fast.
 
 ## Your Process Instincts Are Mostly Right
 
@@ -35,7 +35,7 @@ Scrum. Kanban. Sprint planning. Retrospectives. Stakeholder communication. Risk 
 
 But here's what blindsides people: a lot of game studios are still running pretty chaotic production processes, especially mid-size and indie teams. If you're coming from a disciplined tech environment, your instinct to write clear acceptance criteria or push for a proper milestone definition isn't going to feel foreign to your team. It's going to feel like a relief to half of them and an annoyance to the other half. That ratio shifts in your favor over time.
 
-The tools you already know will serve you. Jira? You'll adapt to Shotgrid, Hansoft, or Hacknplan quickly enough. **Hacknplan** is worth a look specifically if you move into a smaller team, since it's built around game development milestones instead of generic software sprints. For cross-discipline tracking at larger studios, **Shotgrid** (formerly Shotgun) is the industry standard for asset pipelines. Don't wait to learn it. Get the free trial, set up a fake project, break things.
+The tools you already know will serve you. Jira? You'll adapt to [Flow Production Tracking](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html) (formerly ShotGrid), [P4 Plan](https://help.perforce.com/p4-plan/current/Content/user/home-user.htm) (formerly Hansoft), or [HacknPlan](https://hacknplan.com/docs/introduction/what-is-hacknplan) quickly enough. **HacknPlan** is worth a look specifically if you move into a smaller team, since its documentation describes it as a project management tool made for game development, with producers tracking progress against milestones. For cross-discipline tracking at larger studios, **Flow Production Tracking** is worth knowing for asset pipelines. Autodesk [renamed ShotGrid to Flow Production Tracking in March 2024](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html), so older job posts and pipeline docs may still use the ShotGrid name. Don't wait to learn it. Get a trial, set up a fake project, break things.
 
 ## The Creative Dependency Problem
 
@@ -71,11 +71,11 @@ The fastest way to earn trust across disciplines: show up to their standups for 
 
 **"[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell** isn't a production book, but read it anyway. Understanding how game designers think will make you significantly more effective in every conversation you have. Jason Schreier's **"[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)"** is essential reading for understanding the actual human and organizational pressures that blow up game projects. These aren't fluffy reads. They'll change how you see your role.
 
-For online learning, **LinkedIn Learning's Game Production Fundamentals** courses and the **International Game Developers Association (IGDA)** resources are practical starting points. If you want to go deeper, **MasterClass has a game design course from Will Wright** that's worth the time for building your design vocabulary.
+For online learning, **LinkedIn Learning's** game production courses and the **International Game Developers Association (IGDA)** resources are practical starting points. If you want to go deeper, **MasterClass has a game design course from Will Wright** that's worth the time for building your design vocabulary.
 
 ## Your Risk Management Instincts Need Recalibration
 
-Risk registers work in games. Risk tolerance is different. In enterprise software, a two-week slip might mean a missed quarterly metric. In games, a two-week slip to your submission date might mean missing a major platform promotional window worth hundreds of thousands of dollars in visibility. Or it might mean nothing, because your launch date had three weeks of buffer and you knew it.
+Risk registers work in games. Risk tolerance is different. In enterprise software, a two-week slip might mean a missed quarterly metric. In games, a two-week slip to your submission date might mean missing a major platform promotional window, and the value of that window varies widely by platform and deal. Or it might mean nothing, because your launch date had three weeks of buffer and you knew it.
 
 The contextual stakes in game production are wildly variable depending on whether you're indie, AA, or AAA, whether you have a publisher, and whether you have a platform deal. Get clear on the actual cost of delay as early as possible. Don't assume a schedule has the same meaning it did in your previous job.
 
@@ -84,5 +84,12 @@ The contextual stakes in game production are wildly variable depending on whethe
 ---
 
 The skills that made you effective in tech are real assets. The gap isn't in your competence. It's in context, domain vocabulary, and a more nuanced relationship with creativity as a production variable. Close that gap deliberately, stay humble in the places where your experience doesn't map cleanly, and you'll get there faster than you think.
+
+## Sources
+
+- [ShotGrid Rebrand: Frequently Asked Questions (Autodesk)](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html): ShotGrid renamed Flow Production Tracking on March 26, 2024; trial still available.
+- [P4 Plan (formerly Hansoft) Documentation (Perforce)](https://help.perforce.com/p4-plan/current/Content/user/home-user.htm): Hansoft is now P4 Plan, an Agile planning tool.
+- [What is HacknPlan? Documentation](https://hacknplan.com/docs/introduction/what-is-hacknplan): HacknPlan is a project management tool made for game development.
+- [Hansoft is Now Helix Plan (Perforce)](https://www.perforce.com/blog/hns/hansoft-now-helix-plan): Hansoft's rename history under Perforce.
 
 *Photo: [Alena Darmel](https://www.pexels.com/@a-darmel) via Pexels*

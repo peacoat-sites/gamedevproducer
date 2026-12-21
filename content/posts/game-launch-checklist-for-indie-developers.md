@@ -28,10 +28,10 @@ faqs:
  - q: "What should an indie game launch checklist include?"
    a: "An indie game launch checklist should cover four areas. First, a Steam page that goes live early, with capsule art, 5+ screenshots, a trailer and accurate tags. Second, a press kit and personalized outreach to creators, with 30-50 review keys sent about 30 days out. Third, technical testing on a clean machine, plus crash reporting. Fourth, a planned launch day and a plan for the first 72 hours, including bug fixes and monitoring refunds."
  - q: "How many wishlists do I need before launching an indie game?"
-   a: "There is no fixed number, so compare your count with what your budget needs. As a rough guide from the article, about 0.10 to 0.15 first-week sales per wishlist means 2,000 wishlists points to roughly 200 to 300 first-week sales, though results vary by genre."
+   a: "There is no fixed number, so compare your count with what your budget needs. As a rough planning assumption, about 0.10 to 0.15 first-week sales per wishlist means 2,000 wishlists points to roughly 200 to 300 first-week sales, though results vary by genre."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 A game launch checklist for indie developers comes down to four things: a Steam page that is live early, a press kit and outreach to creators, technical testing on clean hardware, and a planned launch day and first 72 hours. The 90-day countdown table below puts each task on a timeline. Most indie games don't fail because they're bad games. They fail because they launched badly. Genuinely good games can sell a handful of copies at launch when the developer treats "upload to Steam and post on social media" as a release strategy. The game sits there, invisible, while the developer refreshes the sales dashboard in quiet despair. The pattern is consistent: the game was fine, sometimes great, but the launch infrastructure was completely missing. A checklist won't save a bad game, but the absence of one has killed plenty of good ones. Knowing your target matters too: the [Steam wishlist calculator](/steam-wishlist-to-sales/) turns a wishlist count into a realistic launch-week sales estimate.
 
@@ -40,7 +40,7 @@ A game launch checklist for indie developers comes down to four things: a Steam 
  <div class="vm-head">90-Day Launch Countdown Checklist</div>
  <div class="vm-body">
  <p class="vm-intro">Use these specific thresholds and deadlines to avoid the most common indie launch failures.</p>
- <table><thead><tr><th>Days Out</th><th>Task</th><th>Completion Threshold</th><th>Why It Matters</th></tr></thead><tbody><tr><td>90 (ideally months earlier)</td><td>Steam page live with all assets</td><td>Capsule art, 5+ screenshots, trailer, tags filled</td><td>Wishlists can't accumulate on an unlisted page</td></tr><tr><td>90-75</td><td>Press kit assembled</td><td>Presskit.html or equivalent with logos, screenshots (PNG+JPG), fact sheet, dev bio</td><td>Journalists skip games that make coverage difficult</td></tr><tr><td>75-60</td><td>First press/creator outreach wave</td><td>Personalized emails sent to outlets and creators who cover your genre</td><td>Long-lead coverage needs 6-8 weeks minimum</td></tr><tr><td>60</td><td>Community hub active</td><td>Discord or forum with at least 3 discussion threads seeded</td><td>Empty spaces deter newcomers from joining</td></tr><tr><td>60-45</td><td>Demo or festival build ready</td><td>15-30 minute vertical slice, polished start-to-finish</td><td>A festival demo is one of the most reliable sources of wishlists</td></tr><tr><td>45</td><td>Wishlist checkpoint</td><td>Compare your count with what your budget needs</td><td>At typical conversion of about 0.10 to 0.15 first-week sales per wishlist, 2,000 wishlists points to roughly 200 to 300 first-week sales</td></tr><tr><td>30</td><td>Review key distribution</td><td>Send 30-50 keys to confirmed-interested creators/press</td><td>Embargo lifts need to align with launch for algorithm boost</td></tr><tr><td>14</td><td>Launch trailer final</td><td>60-90 seconds, hook in first 5 seconds, gameplay-focused</td><td>This is your highest-traffic asset on launch day</td></tr><tr><td>7</td><td>Final launch announcement</td><td>Steam event scheduled, social and community posts drafted</td><td>Steam emails wishlisters automatically when the game releases; make launch day busy everywhere else too</td></tr><tr><td>1</td><td>Launch-day content queued</td><td>Social posts, Discord announcement, dev stream scheduled</td><td>Algorithm rewards concentrated activity in first 48 hours</td></tr></tbody></table>
+ <table><thead><tr><th>Days Out</th><th>Task</th><th>Completion Threshold</th><th>Why It Matters</th></tr></thead><tbody><tr><td>90 (ideally months earlier)</td><td>Steam page live with all assets</td><td>Capsule art, 5+ screenshots, trailer, tags filled</td><td>Wishlists can't accumulate on an unlisted page</td></tr><tr><td>90-75</td><td>Press kit assembled</td><td>Presskit.html or equivalent with logos, screenshots (PNG+JPG), fact sheet, dev bio</td><td>Journalists skip games that make coverage difficult</td></tr><tr><td>75-60</td><td>First press/creator outreach wave</td><td>Personalized emails sent to outlets and creators who cover your genre</td><td>Long-lead coverage needs 6-8 weeks minimum</td></tr><tr><td>60</td><td>Community hub active</td><td>Discord or forum with at least 3 discussion threads seeded</td><td>Empty spaces deter newcomers from joining</td></tr><tr><td>60-45</td><td>Demo or festival build ready</td><td>15-30 minute vertical slice, polished start-to-finish</td><td>A festival demo is one of the most reliable sources of wishlists</td></tr><tr><td>45</td><td>Wishlist checkpoint</td><td>Compare your count with what your budget needs</td><td>As a rule of thumb, 0.10 to 0.15 first-week sales per wishlist means 2,000 wishlists points to roughly 200 to 300 first-week sales</td></tr><tr><td>30</td><td>Review key distribution</td><td>Send 30-50 keys to confirmed-interested creators/press</td><td>Embargo lifts need to align with launch for algorithm boost</td></tr><tr><td>14</td><td>Launch trailer final</td><td>60-90 seconds, hook in first 5 seconds, gameplay-focused</td><td>This is your highest-traffic asset on launch day</td></tr><tr><td>7</td><td>Final launch announcement</td><td>Steam event scheduled, social and community posts drafted</td><td>Steam emails wishlisters automatically when the game releases; make launch day busy everywhere else too</td></tr><tr><td>1</td><td>Launch-day content queued</td><td>Social posts, Discord announcement, dev stream scheduled</td><td>Algorithm rewards concentrated activity in first 48 hours</td></tr></tbody></table>
  <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
  </div>
 </div>
@@ -58,18 +58,18 @@ An indie game launch checklist needs five things: a live Steam page, a press kit
 
 ## The Pre-Launch Window Most Developers Waste
 
-If you're reading this the week of your launch, you're already late on several critical items. The real preparation starts 90 to 120 days out. Steam rewards wishlists accumulated *before* launch day: every wishlister is notified when the game releases, and early sales momentum feeds visibility. Valve also requires a Coming Soon page to be live for at least two weeks before release, and in practice you want it up for months; the [Steam sale and Next Fest calendar](/steam-sale-dates/) has the dates and rules to plan around. Itch.io's community features work better when you've built a following first.
+If you're reading this the week of your launch, you're already late on several critical items. The real preparation starts 90 to 120 days out. Steam rewards wishlists accumulated *before* launch day: every wishlister is notified when the game releases, and early sales momentum feeds visibility. Valve also [requires a Coming Soon page to be live for at least two weeks before release](https://partner.steamgames.com/doc/store/coming_soon), and in practice you want it up for months; the [Steam sale and Next Fest calendar](/steam-sale-dates/) has the dates and rules to plan around. Itch.io's community features work better when you've built a following first.
 
 A common mistake is spending nearly all of your time on the game and very little on everything else, then trying to flip that ratio in the final two weeks. That math doesn't work.
 
 During the 90-day window, focus on this:
 
 - **[Get your store page live](/posts/how-to-build-a-steam-page-that-converts/)** with capsule art, screenshots, a trailer, and a description that leads with what the player actually *does*, not a feature checklist
-- **Build your wishlist** aggressively. Every 1,000 wishlists on Steam roughly correlates with 100-200 day-one sales (the research here is messy and depends heavily on genre, but it's a real signal)
+- **Build your wishlist** aggressively. As a starting point, every 1,000 wishlists on Steam might turn into 100 to 200 early sales, though results vary heavily by genre
 - **Contact press and creators** with a real press kit and a review key offer, not a desperate "please cover my game" message
 - **Set up community spaces** -- a Discord server, a subreddit, or somewhere consistent where people can ask questions
 
-For managing this runway, consider **Trello** or **Notion** with a launch calendar board. Notion's game development templates work particularly well because you can link your asset tracker, press contacts, and milestones in one place. If you want something purpose-built, **HackerNoon's GameTrack** spreadsheet templates are solid and free.
+For managing this runway, consider **Trello** or **Notion** with a launch calendar board. Notion's game development templates work particularly well because you can link your asset tracker, press contacts, and milestones in one place.
 
 {{< take >}}
 A good run of show is a minute-by-minute timeline with an owner for every step. It also needs clear go/no-go checkpoints, a communication channel for every group involved and on-call rotations already staffed. The one thing I always include is rollback and abort triggers agreed in advance, with one named person who makes the call. Making that decision at 2 a.m. during an incident is how small problems become outages. I'd also write the player-facing messages ahead of time, for both the good outcome and the bad one.
@@ -82,10 +82,10 @@ Your store page is a sales page working 24/7. Most developers treat it like an a
 Here's what actually matters on Steam (though this applies everywhere):
 
 **Must have before going live:**
-- Capsule art (616x353px hero capsule, plus the 231x87px small version) -- bad art here tanks your click-through rate
+- Capsule art (per [Steamworks](https://partner.steamgames.com/doc/store/assets/standard), the main capsule is a 616x353 file and the small capsule is uploaded at 462x174, with a readable logo even at tiny sizes) -- bad art here tanks your click-through rate
 - At least 5 screenshots showing actual gameplay, not splash screens or logos
 - A launch trailer (60-90 seconds is ideal; anything longer gets skipped)
-- A short description under 160 characters that answers "what do I do in this game"
+- A short description that is brief and answers "what do I do in this game"
 - Tags that are accurate *and* match what players actually search for
 
 **Strongly recommended:**
@@ -94,7 +94,7 @@ Here's what actually matters on Steam (though this applies everywhere):
 - Content warnings if applicable, missing these can tank your review score
 - A developer email you actually check
 
-Here's what conversion data shows: your short description and first screenshot do most of the work. Players decide in about 3 seconds. Your capsule art gets them to click. Your short description and first screenshot determine if they scroll at all. Put disproportionate effort into those two things.
+As a general rule, your short description and first screenshot do most of the work. Players decide fast. Your capsule art gets them to click. Your short description and first screenshot determine if they scroll at all. Put disproportionate effort into those two things.
 
 For press kits, **presskit()** at dopresskit.com is still the standard. It's free, formats correctly, and journalists expect it. Use it.
 
@@ -107,7 +107,7 @@ This section is what developers skip most often and regret loudest. Technical is
 - Verify where save files live and what happens if they corrupt
 - Test your Steam Achievements or platform-specific features on actual hardware
 - Verify your controller mapping works with [Xbox and PlayStation controllers](https://www.amazon.com/s?k=xbox+playstation+game+controller&tag=contentportfo-20) if you claim controller support
-- Enable crash reporting. Services such as **Sentry** and **Backtrace** support game crash reporting, and Sentry has a free tier for individual developers.
+- Enable crash reporting. Services such as **Sentry** and **Backtrace** support game crash reporting.
 
 **One week before launch:**
 - Submit your build to platform certification queues (Nintendo has brutal review times)
@@ -158,3 +158,10 @@ For post-launch analytics, **Steam's built-in dashboard** covers the basics. For
 ---
 
 Your game took months or years to build. The launch window is measured in days and hours. That brutal asymmetry is the reality of how the market works right now. The developers who handle it well aren't necessarily the ones with the biggest budgets, they're the ones who treated launch as a discipline with the same rigor they gave to game design. Start earlier than feels necessary. Be more systematic than feels natural. And test your save files.
+
+## Sources
+
+- [Coming Soon (Steamworks Documentation)](https://partner.steamgames.com/doc/store/coming_soon): New products need a Coming Soon page up at least two weeks before release.
+- [Release Options (Steamworks Documentation)](https://partner.steamgames.com/doc/store/types): Two-week Coming Soon rule and release date change limits inside 14 days.
+- [Store Graphical Assets (Steamworks Documentation)](https://partner.steamgames.com/doc/store/assets/standard): Main and small capsule specifications and usage.
+- [Onboarding (Steamworks Documentation)](https://partner.steamgames.com/doc/gettingstarted/onboarding): Store review timing and the two-week public Coming Soon requirement.

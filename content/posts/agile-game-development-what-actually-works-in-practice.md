@@ -23,7 +23,7 @@ faqs:
    a: "You're hitting milestones. Team morale isn't declining. You're not shipping crunch regularly. You can see what's blocking progress. You can add new features without cascading failures. If those things are true, your process is working. The goal isn't perfect agile. It's shipping better games with sustainable practices. If your process gets you there, it's working. If it doesn't, change it."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're three weeks into sprint planning, and your tech lead just told you that the animation system needs a complete rebuild. Your art director says they can work around it. Your marketing team says you've already committed to a vertical slice demo next month. Your lead producer looks at you like you're supposed to have an answer. This is where agile meets reality in game development, and it's rarely as clean as the textbooks suggest.
 
@@ -59,7 +59,7 @@ Scrum works well for feature teams whose work splits into small pieces and gets 
 
 ## Sprint Length and Structure for Games
 
-Most game studios that claim to use Scrum actually use a hybrid approach, often without admitting it. The effective sprint length for game development is typically two weeks, sometimes three. Longer than that and external dependencies (waiting on art, waiting on network testing, waiting for publisher feedback) make the sprint feel stale. Shorter than two weeks and you spend more time in ceremonies than shipping work.
+Most game studios that claim to use Scrum actually use a hybrid approach, often without admitting it. The [Scrum Guide](https://scrumguides.org/scrum-guide.html) only caps Sprints at one month or less, so the length is a team choice. As a rough planning assumption for game development, use two weeks, sometimes three. Longer than that and external dependencies (waiting on art, waiting on network testing, waiting for publisher feedback) make the sprint feel stale. Shorter than two weeks and you spend more time in ceremonies than shipping work.
 
 Here's what actually works: run two-week sprints, but separate your sprint planning into at least two tracks. One for engineering, one for art. They'll have different definitions of "done." An engineer's task is done when code is integrated, tested, and doesn't break the build. An artist's task might be done when it's blocked in white box form, or when it's fully textured. Accept this difference instead of fighting it.
 
@@ -81,7 +81,7 @@ Many successful studios use a hybrid: Kanban for the backlog to manage what's co
 
 This is where most game teams struggle. You commit to features, but you also need time to maintain systems. Art debt in game production grows just as fast as technical debt, and both kill velocity if left unmanaged.
 
-The rule that works: reserve 20% of sprint capacity for stabilization, fixes, and debt reduction. Don't call it "buffer." Call it what it is: essential maintenance. If you have 200 points of capacity in a sprint, allocate 160 to new features and 40 to tech debt, bug fixes, and optimization.
+As a rule of thumb, reserve 20% of sprint capacity for stabilization, fixes, and debt reduction. Don't call it "buffer." Call it what it is: essential maintenance. If you have 200 points of capacity in a sprint, allocate 160 to new features and 40 to tech debt, bug fixes, and optimization.
 
 If you don't make this explicit, it happens anyway. Team members work on debt in the evening or weekend, burnout creeps in, and you hit a wall later in production. That's not a culture problem. That's a production failure.
 
@@ -99,7 +99,7 @@ Dependency mapping becomes critical. Before sprint planning, map which features 
 
 ## Ceremonies That Actually Serve the Team
 
-Most game studios run too many meetings. Standups, sprint planning, backlog refinement, sprint review, retrospective. That's five ceremonies per sprint, often running 3-4 hours total. Cut it down.
+Most game studios run too many meetings. Standups, sprint planning, backlog refinement, sprint review, retrospective. That's five ceremonies per sprint, and they add up quickly. The [Scrum Guide](https://scrumguides.org/scrum-guide.html) sets maximums of eight hours for Sprint Planning, four for Sprint Review and three for the Retrospective in a one-month Sprint, and says shorter Sprints usually mean shorter events. Cut it down.
 
 Daily standup: three times a week, five minutes. Monday, Wednesday, Friday. Status and blockers only.
 
@@ -117,7 +117,7 @@ Cut ceremonies ruthlessly. Every meeting should earn its time. If a standup isn'
 
 Game producers need to account for external constraints that most software teams don't face. If you're shipping on console, platform certification is a fixed deadline. You submit, you get feedback, you have a window to fix it. That can't slip into the next sprint casually.
 
-Plan for certification time in your sprint structure. Three weeks before submission, freeze new features. Two weeks before, code lock. One week before, submission day. Your sprints need to feed into these deadlines, not ignore them.
+Plan for certification time in your sprint structure. As a starting point, freeze new features three weeks before submission, lock code two weeks before, and treat one week before as submission prep. Your sprints need to feed into these deadlines, not ignore them.
 
 If you're working with a publisher, milestone delivery dates are non-negotiable. They're not user stories. They're infrastructure around your plan. Your sprints should align to those milestones, not cross them. It's fine to have a sprint that runs partially into two calendar milestones, but try to keep them aligned.
 
@@ -131,7 +131,7 @@ If you're starting fresh or restructuring an existing team, here's a concrete ap
 
 3. Separate engineering and art into two tracks with their own definitions of done. They report status in the same standups but estimate differently.
 
-4. For your first sprint, commit to 70% of what you think you can do. Measure actual velocity. Adjust. This usually takes 3-4 sprints to stabilize.
+4. For your first sprint, as a rough guide, commit to 70% of what you think you can do. Measure actual velocity. Adjust. As a rule of thumb, expect velocity to take 3-4 sprints to stabilize.
 
 5. Reserve 20% of capacity for maintenance. Make it explicit in your sprint commit.
 
@@ -143,10 +143,16 @@ If you're starting fresh or restructuring an existing team, here's a concrete ap
 
 ## Tools That Help
 
-Jira is the industry standard, though small teams often find it heavier than they need. Autodesk Flow Production Tracking (formerly ShotGrid) is built for art and asset pipelines. Monday.com is easier for non-technical teams. Trello works for smaller teams if you're disciplined about workflow states.
+Jira is the industry standard, though small teams often find it heavier than they need. [Autodesk Flow Production Tracking](https://www.autodesk.com/products/flow-production-tracking/overview) (formerly ShotGrid) is a production management and review tool for managing resources and tracking assets. Monday.com is easier for non-technical teams. Trello works for smaller teams if you're disciplined about workflow states.
 
 Azure DevOps is actually better than Jira for cross-disciplinary work if you're on Microsoft stack. It has better dependency tracking and can integrate with GitHub or on-premises Git.
 
 For documentation and ceremony notes, Notion is popular with smaller studios because it is flexible and light; Confluence remains common at larger ones, especially alongside Jira.
 
-Books worth reading: *Agile Game Development: Build, Play, Repeat* by Clinton Keith (second edition, 2020) is the standard reference for applying agile to games. For live-service teams, *Release It!* by Michael Nygard covers the production-stability side that game producers often miss.
+Books worth reading: [*Agile Game Development: Build, Play, Repeat*](https://www.pearson.com/en-us/subject-catalog/p/Keith-Agile-Game-Development-Build-Play-Repeat-2nd-Edition/P200000000362?view=educator) by Clinton Keith (second edition, published by Addison-Wesley Professional in 2020) is a book-length guide to applying Scrum and agile methods to game development. For live-service teams, *Release It!* by Michael Nygard covers the production-stability side that game producers often miss.
+
+## Sources
+
+- [Scrum Guide](https://scrumguides.org/scrum-guide.html): Sprints are one month or less; event timebox maximums.
+- [Agile Game Development: Build, Play, Repeat, 2nd edition (Pearson)](https://www.pearson.com/en-us/subject-catalog/p/Keith-Agile-Game-Development-Build-Play-Repeat-2nd-Edition/P200000000362?view=educator): Publisher page confirming second edition, July 2020, Addison-Wesley.
+- [Autodesk Flow Production Tracking (Formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview): Confirms rename and describes asset tracking and production management.

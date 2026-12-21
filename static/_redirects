@@ -1,5 +1,3 @@
-/authors/:slug/ /:slug/ 301
-/authors/:slug /:slug/ 301
 /waterfall-vs-agile-for-game-development-comparison/ /posts/ 301
 /posts/waterfall-vs-agile-for-game-development-comparison/ /posts/ 301
 
@@ -155,3 +153,6 @@
 /posts/how-to-manage-a-game-development-project-timeline /posts/how-to-create-a-game-development-schedule/ 301
 /posts/milestone-deliverable-documents-what-to-include/ /posts/how-to-write-a-game-production-milestone-document/ 301
 /posts/milestone-deliverable-documents-what-to-include /posts/how-to-write-a-game-production-milestone-document/ 301
+# keep wildcard rules last: Cloudflare counts every rule after the first wildcard toward a 100-rule limit
+/authors/:slug/ /:slug/ 301
+/authors/:slug /:slug/ 301

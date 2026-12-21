@@ -23,7 +23,7 @@ faqs:
    a: "Slow down the operational tempo deliberately and visibly. If the producer is immediately running at the same velocity post-launch, the team reads that as more crunch with a different label. Protect the recovery window. Schedule it. Defend it from stakeholder pressure. Your team will remember that you did."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 Your game ships. Reviews are good. Steam numbers are climbing. The Discord is alive. And then, over the next 90 days, three of your best people hand in their notice.
 
@@ -33,11 +33,11 @@ Why do developers leave after a successful launch? Usually for three reasons: po
 
 ## The Psychological Crash Nobody Plans For
 
-Development is a long, sustained pressure campaign. For most studio projects, that's two to five years of deferred gratification. Every decision, every crunch stretch, every "we'll fix it after ship" conversation is held together by one shared belief: *launch will make this worth it.*
+Development is a long, sustained pressure campaign. For many studio projects, as a rough planning assumption, that's two to five years of deferred gratification. Every decision, every crunch stretch, every "we'll fix it after ship" conversation is held together by one shared belief: *launch will make this worth it.*
 
 Launch arrives. And it's fine. Maybe great. But the emotional payoff doesn't match the emotional debt. The adrenaline drops. The shared purpose evaporates. What's left is exhaustion without a goal attached to it.
 
-Psychologists call this arrival fallacy. Game developers live it hard. The team has been chasing a finish line for years, and crossing it doesn't feel like victory. It feels like a void. For a meaningful percentage of your team, that void is the moment they finally have the bandwidth to ask themselves: "Do I want to keep doing this here?"
+This is the [arrival fallacy](https://www.psychologytoday.com/us/blog/curiosity-code/202511/stop-saving-your-real-life-for-later-start-living-it-today), a term coined by Harvard researcher Tal Ben-Shahar for the belief that happiness will arrive once a milestone is reached. Game developers live it hard. The team has been chasing a finish line for years, and crossing it doesn't feel like victory. It feels like a void. For a meaningful percentage of your team, that void is the moment they finally have the bandwidth to ask themselves: "Do I want to keep doing this here?"
 
 The answer, for many, is no. And it isn't primarily about money.
 
@@ -106,5 +106,12 @@ The pattern is consistent. Studios that retain talent treat the post-launch wind
 ---
 
 Post-launch attrition isn't an industry inevitability. It's a producer problem, which means it's solvable. The studios that consistently ship and retain their core teams aren't doing anything magical: they're treating the post-launch period as seriously as they treat pre-production. That's the whole difference. Start the retention work before you need it, and you might actually get to build something together twice.
+
+## Sources
+
+- [Stop Saving Your Real Life for Later. Start Living It Today (Psychology Today)](https://www.psychologytoday.com/us/blog/curiosity-code/202511/stop-saving-your-real-life-for-later-start-living-it-today): Arrival fallacy term coined by Tal Ben-Shahar; belief fulfillment follows a milestone.
+- [Happiness Myth No. 8: You'll Be Happy As Soon As You... (Gretchen Rubin)](https://gretchenrubin.com/articles/happiness-myth-no-8-youll-be-happy-as-soon-as-you/): Arrival fallacy defined; arriving rarely makes people as happy as expected.
+- [The arrival fallacy: why we should decouple our happiness from our goals (Ness Labs)](https://nesslabs.com/arrival-fallacy): Ben-Shahar coined arrival fallacy in the book Happier; post-goal emptiness.
+- [Blood, Sweat, and Pixels (Google Books)](https://books.google.com/books/about/Blood_Sweat_and_Pixels.html?id=-bK-DQAAQBAJ): Schreier's 2017 book documents crunch and burnout in game development.
 
 *Photo: [hitesh choudhary](https://www.pexels.com/@hiteshchoudhary) via Pexels*

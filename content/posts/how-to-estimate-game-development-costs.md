@@ -23,7 +23,7 @@ faqs:
    a: "At every major milestone, after any significant scope change, and whenever actual velocity diverges from planned velocity for two or more consecutive sprints. Estimates aren't a contract. They're a living forecast. Treating them as fixed after pre-production is one of the most common ways studios walk into production debt without noticing until it's too late."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 **Game development cost depends on scope, team size, location and engine choice, and a producer estimates it as people multiplied by months multiplied by loaded monthly cost, plus everything that is not people.** Non-people costs include software licenses, dev kits, localization, marketing, QA and a contingency buffer. The producer's job is to build that number from task-level estimates and present it as a range with stated assumptions, not a single figure.
 
@@ -33,9 +33,9 @@ The rest of this article covers the main cost categories, a step-by-step estimat
 
 The core problem isn't that developers are bad at math. It's that they're estimating the game they imagine, not the game they'll actually build.
 
-Scope creep is part of it. But the deeper issue is what researchers call the planning fallacy: humans systematically underestimate time and cost for future tasks while overestimating how much they'll get done. In games, this compounds because so much of development is research and development in disguise. You're not building the same thing twice. Every new mechanic is a prototype. Every new engine feature is an experiment. You can't estimate R&D with the same confidence you'd estimate assembling IKEA furniture.
+Scope creep is part of it. But the deeper issue is what researchers call the [planning fallacy](https://arxiv.org/pdf/2202.00125), a term from Kahneman and Tversky for the tendency to underestimate task-completion times, which later work extended to costs and risks. In games, this compounds because so much of development is research and development in disguise. You're not building the same thing twice. Every new mechanic is a prototype. Every new engine feature is an experiment. You can't estimate R&D with the same confidence you'd estimate assembling IKEA furniture.
 
-It is common for a team to estimate a scope at half the time a comparable game actually took elsewhere, even with experienced developers. Not because the team is naive. Because game development compounds in ways that spreadsheets don't capture.
+A team can easily estimate a scope at far less time than a comparable game actually took elsewhere, even with experienced developers. Not because the team is naive. Because game development compounds in ways that spreadsheets don't capture.
 
 The other silent killer: estimation happens before the team has made anything. Before you know your tech, your pipeline, your team's actual velocity. You're pricing a product that doesn't exist yet, built by a team whose working rhythm you haven't measured.
 
@@ -45,15 +45,15 @@ That's the situation. Here's how to work within it honestly.
 
 Before you estimate a number, you need a complete map of what you're estimating. Most incomplete budgets fail because they covered development and forgot everything else.
 
-**People costs** are your largest line item, almost always. These include salaries or contractor day rates for programmers, artists (concept, 2D, 3D, technical), animators, designers, audio, QA, and production. Don't forget benefits if you're hiring employees. Don't forget that a contractor day rate of $600 sounds cheaper than a $90K salary until you do the math on a 12-month project.
+**People costs** are your largest line item, almost always. These include salaries or contractor day rates for programmers, artists (concept, 2D, 3D, technical), animators, designers, audio, QA, and production. Don't forget benefits if you're hiring employees. Don't forget that a contractor day rate can look cheaper than a salary until you do the math on a 12-month project.
 
-**Software and licensing** catches people off guard. Unity and Unreal have different licensing models, and the gap matters at certain revenue thresholds. Middleware like Wwise, FMOD, or SpeedTree costs money. Photoshop, Maya, ZBrush, Substance 3D all carry costs. Don't assume everyone has their own licenses.
+**Software and licensing** catches people off guard. Unity and Unreal have different licensing models, and the gap matters at certain revenue thresholds. [Unity](https://unity.com/products) requires a paid Pro plan once a business has more than $200K in revenue or funding in the last 12 months, while Unreal [charges 5% after a product's first $1 million in lifetime gross revenue](https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9). Middleware like Wwise, FMOD, or SpeedTree costs money. Photoshop, Maya, ZBrush, Substance 3D all carry costs. Don't assume everyone has their own licenses.
 
 **Hardware and infrastructure** includes development kits if you're shipping on console. Development kits are obtained through each platform holder's developer program, with costs and terms covered by your agreement, and you will want more than one. Add workstations, storage, and any cloud build or testing infrastructure.
 
 **Publishing and platform fees** are often completely missing from indie budgets. Platform certification costs time. Localization for additional languages is a real line item: translation, localization QA and the engineering to support it, multiplied by every language you ship. Marketing, trailer production, press outreach, and a launch window advertising push are budget items, not afterthoughts.
 
-**Contingency** is not optional. If your estimate doesn't include a buffer of at least 20 to 25 percent, your estimate is incomplete. Calling it a contingency doesn't mean you expect to use it. It means you're being honest about the fact that you've never made this exact game before.
+**Contingency** is not optional. As a rough planning assumption, start with a buffer of 20 to 25 percent, and treat an estimate with no buffer as incomplete. Calling it a contingency doesn't mean you expect to use it. It means you're being honest about the fact that you've never made this exact game before.
 
 ## The Step-by-Step Estimation Process That Actually Works
 
@@ -66,13 +66,13 @@ Write down every feature, system, and piece of content the game needs. Be exhaus
 "Design combat system" is not an estimable task. "Design initial melee combat flowchart and document," "implement basic attack, block, and dodge," and "iterate on feel based on playtesting: three rounds" are estimable tasks. Break every feature into something small enough that the person doing the work can honestly commit to a time range.
 
 **Step 3: Use three-point estimation.**
-For every task, get three numbers: best case, most likely, and worst case. The weighted average is (best + 4x most likely + worst) divided by 6. This is standard PERT estimation and it's been used in project management for 60 years for a reason. It forces the team to think about failure modes, not just the happy path.
+For every task, get three numbers: best case, most likely, and worst case. The weighted average is (best + 4x most likely + worst) divided by 6. This is standard [PERT-style three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation), which gives the most likely case four times the weight of either extreme. It forces the team to think about failure modes, not just the happy path.
 
 **Step 4: Calculate from actual rates.**
-Once you have hours, multiply by your real loaded cost per hour. For a salaried employee, divide their annual compensation by 1,800 (a realistic billing-hour count after meetings, overhead, and time off). For contractors, use their day rate plus management overhead. Don't use optimistic round numbers.
+Once you have hours, multiply by your real loaded cost per hour. For a salaried employee, divide their annual compensation by about 1,800 hours, as a rule of thumb for productive hours after meetings, overhead, and time off. For contractors, use their day rate plus management overhead. Don't use optimistic round numbers.
 
 **Step 5: Add your buffers.**
-Apply a discipline-level buffer of 15 percent for well-understood work, 30 to 40 percent for anything involving new technology or first-time tasks. Then apply your project-level contingency on top.
+As a starting point, apply a discipline-level buffer of about 15 percent for well-understood work and 30 to 40 percent for anything involving new technology or first-time tasks. Then apply your project-level contingency on top.
 
 **Step 6: Sanity-check against comparables.**
 Research what similar games cost. This is harder than it sounds, but GDC postmortems, public funding announcements, and developer interviews give you real benchmarks. If your estimate for a mid-scope 2D action game comes out at $200K or $4M, both numbers should raise a flag.
@@ -91,11 +91,11 @@ These are rough, illustrative ranges, not survey data, and they are wide on purp
 
 Every production has cost sinkholes that don't show up in the first estimate. Knowing where they live lets you spot them before they're on fire.
 
-**Audio is chronically underestimated.** Music and sound effects feel secondary until they're missing. A full original soundtrack can run to tens of thousands of dollars depending on composer rates and track count. Audio implementation, especially adaptive music systems, takes engineering time that never gets properly scoped.
+**Audio is chronically underestimated.** Music and sound effects feel secondary until they're missing. A full original soundtrack can become a major line item depending on composer rates and track count. Audio implementation, especially adaptive music systems, takes engineering time that never gets properly scoped.
 
 **QA is treated as optional until it's not.** Internal testing is slow and misses things. Professional QA for a console submission isn't cheap, and resubmission fees after certification failures will ruin your launch window. Budget QA from the start or pay for it in the worst possible way later.
 
-**Porting takes longer than you think every single time.** If your roadmap says "PC launch, then console ports 3 months later," revisit that assumption. A well-resourced team with prior porting experience might land in 4 to 6 months per platform. Teams doing it for the first time routinely take 9 to 12. Performance profiling, UI scaling, platform cert requirements, and input handling all add up.
+**Porting takes longer than you think every single time.** If your roadmap says "PC launch, then console ports 3 months later," revisit that assumption. As a rough guide, a well-resourced team with prior porting experience might plan 4 to 6 months per platform, and a team porting for the first time might plan 9 to 12. Performance profiling, UI scaling, platform cert requirements, and input handling all add up.
 
 **Revision cycles on outsourced work.** If you're using art or audio outsourcing, assume two to three revision rounds per deliverable and price accordingly. The first pass from a vendor who doesn't know your visual style is almost never the final pass.
 
@@ -128,3 +128,10 @@ Revisit and reforecast regularly. Studios that reforecast every sprint or every 
 ---
 
 Estimation is uncomfortable because it requires honesty about what you don't know. The teams that get it right aren't the ones who guess correctly. They're the ones who build in the humility to acknowledge uncertainty, measure their actual progress, and adjust before the gap between the plan and reality becomes unfixable. That's the whole skill. Everything else is just math.
+
+## Sources
+
+- [Top Ten Behavioral Biases in Project Management: An Overview](https://arxiv.org/pdf/2202.00125): Planning fallacy origin with Kahneman and Tversky; extended to costs and risks.
+- [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation): Weighted three-point formula (a + 4m + b) / 6.
+- [What's changing in the Unreal Engine EULA with 5.9](https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9): Unreal royalty: 5% after first $1 million lifetime gross revenue.
+- [Unity Plans & Pricing: Pro, Personal, Enterprise, Industry](https://unity.com/products): Unity Pro required above $200K revenue or funding in last 12 months.

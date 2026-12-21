@@ -25,7 +25,7 @@ faqs:
    a: "Generally no. Post-production is for polish, bug fixing, and release preparation, and new features reopen settled systems and restart testing. Save good ideas for a patch, expansion, or sequel unless a change request shows the feature is essential and names what will be cut to fit it."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You greenlit a feature at 9am standup because a designer said it would "only take a day." Three weeks later, that feature has spawned four sub-features, two art revisions, and a backend change that touched six other systems. Your ship date is now a suggestion. Sound familiar? Scope creep doesn't usually announce itself. It accumulates quietly, one reasonable-sounding request at a time, until the project is unrecognizable from what you originally planned.
 
@@ -33,7 +33,7 @@ Many producers treat scope creep like weather: annoying, inevitable, something y
 
 ## Why Scope Creep Happens Even to Experienced Teams
 
-The research on whether better planning actually prevents scope creep is messy. But one pattern shows up consistently in published post-mortems: creep rarely comes from recklessness. It comes from optimism and ambiguity.
+Better planning does not automatically prevent scope creep. In practice, creep rarely comes from recklessness. It usually comes from optimism and ambiguity.
 
 Teams add features because they genuinely believe in them. Designers spot a gap in player experience. Engineers find a more elegant solution that requires rearchitecting something adjacent. Stakeholders play a build and want more. Every individual decision looks reasonable in isolation. The problem is nobody's keeping a running total of the weight.
 
@@ -41,7 +41,7 @@ The second driver is fuzzy initial definitions. If your design doc says "the pla
 
 ## The Document That Will Save Your Ship Date
 
-Surprisingly few teams use a formal [Scope Agreement document](/posts/how-to-write-a-game-production-milestone-document/) or anything equivalent. They have a GDD, maybe a milestone plan, but nothing that explicitly defines what is OUT of this version.
+Many teams do not use a formal [Scope Agreement document](/posts/how-to-write-a-game-production-milestone-document/) or anything equivalent. They have a GDD, maybe a milestone plan, but nothing that explicitly defines what is OUT of this version.
 
 A Scope Agreement is exactly what it sounds like: a written, signed-off document that defines the game's boundaries. Not just what's in, but what's explicitly deferred. Two columns. In scope. Out of scope this version. Both columns matter equally.
 
@@ -52,13 +52,13 @@ Include these elements:
 - A [change request process](/posts/sprint-planning-for-game-development-teams/), even if that process is just a weekly producer review
 - Sign-off from your leads, your director, and if applicable, your publisher
 
-That last point isn't bureaucracy for its own sake. Getting signatures creates psychological commitment. People second-guess themselves before verbally agreeing to change something they've already signed their name to. It's simple friction that buys you time to think.
+That last point isn't bureaucracy for its own sake. Getting signatures makes the boundary harder to wave away. A lead is more likely to pause before agreeing to change something they have already signed off on. It's simple friction that buys you time to think.
 
 ## Building a Change Request Process That Doesn't Kill Creativity
 
 The worst outcome of scope management is a team that stops bringing ideas. Good ideas show up late in development all the time, and occasionally one is worth incorporating. The goal isn't to freeze the game at concept. It's to make change a conscious decision rather than a reflexive one.
 
-Here's a process that works well for teams of 5 to 30 people:
+As a rough planning assumption, this process suits teams of roughly 5 to 30 people:
 
 **Step 1: Write it down.** Any proposed change gets a one-paragraph write-up. What is the feature, why is it needed, which systems does it touch?
 
@@ -106,12 +106,18 @@ A few tools that work well:
 
 | Tool | Best For | Cost |
 |---|---|---|
-| Hacknplan | Small-mid indie teams, milestone planning | Free tier available |
-| Jira | Larger teams, sprint tracking, integrations | Free tier; paid plans per user |
+| Hacknplan | Small-mid indie teams, milestone planning | Free Personal plan available |
+| Jira | Larger teams, sprint tracking, integrations | [Free tier for up to 10 users](https://tech.co/project-management-software/jira-pricing); paid plans per user |
 | Notion | Feature documentation, parking lot management | Free tier available |
 | Productboard | Stakeholder feedback aggregation | Paid plans |
 | Google Sheets | Fast and flexible scope tracking on tiny budgets | Free |
 
 For learning more about production practice, GDC's free talks on YouTube and the GDC Vault include production sessions and postmortems from teams that shipped. To see what a feature costs in calendar time before you agree to it, re-run your dates in the [game development schedule planner](/game-development-schedule-planner/).
+
+## Sources
+
+- [Notion pricing](https://www.notion.com/pricing): Free-plan limits and paid tiers.
+- [HacknPlan pricing](https://hacknplan.com/pricing/): Plans for the game-specific tracker.
+- [Jira Pricing: How Much Does Jira Cost in 2026? (Tech.co)](https://tech.co/project-management-software/jira-pricing): Jira has a free version limited to 10 users, plus paid plans.
 
 *Photo: [nappy](https://www.pexels.com/@nappy) via Pexels*

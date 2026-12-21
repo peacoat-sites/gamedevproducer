@@ -1,7 +1,7 @@
 ---
 title: "Revenue Share vs Salary for Game Contractors: How to Evaluate a Rev Share Offer"
 date: 2026-08-09T09:07:32.230350+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "Should a game contractor take revenue share or a flat fee? How to value the work you are deferring, run the numbers, spot predatory contract terms, and negotiate a fair hybrid deal."
 image: "/img/heroes/6804068.jpg"
@@ -40,7 +40,7 @@ Revenue share flips that. You carry the risk that the game ships late, sells poo
 
 Here is how to test an offer, using an illustration with made-up but plausible inputs.
 
-**Illustration: a composer on a small indie game.** The composer delivers 45 minutes of finished music at a normal rate of $300 per finished minute, so the deferred value is $13,500. The game sells 1,200 copies at $12.99, for $15,588 gross. After Steam's standard 30% share, about $10,912 is left. An 8% share of that is about $873, roughly $12,600 short of the composer's normal fee.
+**Illustration: a composer on a small indie game.** The composer delivers 45 minutes of finished music at a normal rate of $300 per finished minute, a rough planning assumption, since [GameSoundCon's 2025 survey](https://www.gamesoundcon.com/post/gamesoundcon-game-audio-industry-survey-2025) shows freelance per-minute rates vary widely by project size. The deferred value is $13,500. The game sells 1,200 copies at $12.99, for $15,588 gross. After [Steam's standard 30% share](https://techcrunch.com/?p=1753729), about $10,912 is left. An 8% share of that is about $873, roughly $12,600 short of the composer's normal fee.
 
 Nothing about that game is a disaster. It is simply a modest launch, and modest launches are common. Before accepting any offer, run this calculation with realistic sales numbers for the genre and team, not the numbers in the pitch.
 
@@ -99,5 +99,11 @@ If you are on the studio side, structuring deals this way is also how you keep g
 - [Contract basics for indie game developers](/posts/contract-basics-for-indie-game-developers/)
 - [How do indie games make money?](/posts/how-do-indie-games-make-money/)
 - [Steam revenue calculator](/posts/steam-revenue-calculator/)
+
+## Sources
+
+- [Valve changes revenue-sharing tiers on Steam (TechCrunch)](https://techcrunch.com/?p=1753729): Steam takes 30% on sales under $10 million.
+- [New Revenue Share Tiers and other updates to the Steam Distribution Agreement (Steamworks announcement)](https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838): Valve's tiers: 75/25 beyond $10M, 80/20 beyond $50M.
+- [GameSoundCon Game Audio Industry Survey 2025](https://www.gamesoundcon.com/post/gamesoundcon-game-audio-industry-survey-2025): Freelance composers' per-finished-minute rates vary widely by game size.
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

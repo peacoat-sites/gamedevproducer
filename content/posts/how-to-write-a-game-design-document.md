@@ -16,7 +16,7 @@ faqs:
   - q: "Should I write the GDD before or after prototyping?"
     a: "Write a short pitch and core mechanics overview first, then prototype, then expand the GDD based on what you learned. GDDs written entirely before any prototyping tend to describe imaginary games that don't match what actually feels good to play. The document should follow understanding, not substitute for it."
   - q: "What software is best for writing a GDD?"
-    a: "Notion is the most popular choice for indie teams right now and it's genuinely good for the price (free for small teams). Confluence is the standard in larger studios. Google Docs works fine with discipline. Avoid Word or PDFs for anything you expect to keep current; static formats die the moment the game changes."
+    a: "Notion is the most popular choice for indie teams right now and it's genuinely good for the price (free for small teams). Confluence is a common choice in larger studios. Google Docs works fine with discipline. Avoid Word or PDFs for anything you expect to keep current; static formats die the moment the game changes."
   - q: "Do solo developers actually need a GDD?"
     a: "Yes, but a short one. Even if you're the only person on the project, you're not the same person at month eight that you were at month one. A short document that records your core decisions and open questions saves you from relitigating the same design problems repeatedly. Think of it as writing notes to your future, exhausted self."
   - q: "What's the most common GDD mistake?"
@@ -27,7 +27,7 @@ faqs:
     a: "A pitch document is built to convince a publisher or investor, so it leads with the hook, the audience, and the core experience. A GDD is a working tool for the team, so it adds enough mechanical detail that someone could build a prototype from it. The one-page pitch at the top of a GDD can double as the start of a pitch document."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 **To make a game design document, build a short, shared reference from five sections: a one-page pitch, core mechanics, a content inventory, game feel and references, and open questions.** The content inventory is the producer's main scoping tool, and open questions with decision deadlines show which calls still need closing. Length and format depend on the audience: a solo developer needs a decision journal, a team needs something programmers, artists and producers can all read, and a publisher pitch leans toward a pitch deck.
@@ -90,8 +90,14 @@ Use a glossary. Define every piece of jargon the first time it appears and link 
 
 Prototype before you write. That feels backwards, but the GDD for a system you've actually playtested tends to be far more accurate and much shorter than the GDD for a system you've only imagined. If something's in the doc but hasn't been touched in a prototype, flag it with an uncertainty marker. A simple emoji convention works: a question mark for unvalidated assumptions. It keeps everyone honest.
 
-For tools: Machinations is genuinely useful for documenting economy and loop systems visually, and the free tier covers most indie needs. For flowcharts, Miro or even FigJam work well if your team is already in Figma. For the actual writing, Notion suits smaller teams and Confluence makes sense once you're past about fifteen people.
+For tools: Machinations is genuinely useful for documenting economy and loop systems visually, and it offers a [free public plan](https://elearning.champlain.edu/kb/machinations-software/) you can try before paying. For flowcharts, Miro or even FigJam work well if your team is already in Figma. For the actual writing, Notion suits smaller teams, and as a rough planning assumption, Confluence makes sense once you're past about fifteen people.
 
 One last thing. The GDD doesn't make the game. The game makes the game. The document's only job is to get the team building the same thing. If it's doing that, it's a good GDD regardless of how it looks or how long it runs. If it's not doing that, adding more sections won't fix it.
+
+## Sources
+
+- [Notion pricing](https://www.notion.com/pricing): Free-plan limits and paid tiers.
+- [Confluence pricing (Atlassian)](https://www.atlassian.com/software/confluence/pricing): Free-plan limits and paid tiers.
+- [Machinations Documentation for Students (Champlain College Online)](https://elearning.champlain.edu/kb/machinations-software/): Machinations can be used on a free public plan.
 
 *Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*

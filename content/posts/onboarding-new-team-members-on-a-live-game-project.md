@@ -23,11 +23,11 @@ faqs:
    a: "Throwing someone into ownership too fast because the team is stretched thin. I've seen this kill confidence in genuinely strong hires. Two weeks of shadow mode feels like lost time when you're short-staffed. It isn't. The cost of a mistake on a live game with active players is orders of magnitude higher than two weeks of slower ramp-up."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-10-06
+lastmod: 2026-12-21T19:00:00Z
 ---
 Someone just accepted your offer. They start Monday. The game launched eight months ago, it's got 200,000 active players, three live events running in parallel, a hotfix due Thursday, and a Confluence wiki that hasn't been touched since beta. Congratulations. You now have approximately two weeks before this person either clicks into gear or quietly starts wondering if they made a mistake.
 
-Most onboarding advice is written for greenfield projects. Clean slate, fresh repo, nobody's production is on fire. Live games are a different animal entirely. The codebase is scar tissue. The processes evolved under pressure. Half the "why we do it this way" knowledge lives in the heads of three people who were there during the Week One Crisis. Getting someone up to speed without dropping the ball on live ops is one of the hardest producer challenges there is, and most studios treat it like a checkbox.
+Most onboarding advice is written for greenfield projects. Clean slate, fresh repo, nobody's production is on fire. Live games are a different animal entirely. The codebase is scar tissue. The processes evolved under pressure. Half the "why we do it this way" knowledge lives in the heads of three people who were there during the Week One Crisis. Getting someone up to speed without dropping the ball on live ops is one of the hardest producer challenges there is, and it often gets treated like a checkbox. Across all industries, [only 23% of employees strongly agree that the onboarding process for their current job was exceptional](https://www.gallup.com/workplace/323573/employee-experience-and-workplace-culture.aspx), according to Gallup.
 
 ## Build a Live Game Context Document Before They Arrive
 
@@ -35,7 +35,7 @@ Don't wait for day one. Before your new hire logs in, create a single living doc
 
 This isn't a wiki dump. It's a curated narrative. Three to five pages covering: the game's current state by the numbers (DAU, retention curve, revenue trend), the five decisions that most shaped current architecture, the political landmines (that integration your lead engineer hates but the publisher requires), and the communication channels that actually matter versus the ones that exist on paper.
 
-New hires often spend their first two weeks reverse-engineering context that five people in the room already have. Write it down once. Save everyone the time.
+New hires often spend their early weeks reverse-engineering context that five people in the room already have. Write it down once. Save everyone the time.
 
 ## Define a 30/60/90 Plan Built Around Live Cadence, Not Generic Milestones
 
@@ -70,7 +70,7 @@ On live projects, also consider rotating shadowing. Have your new hire spend two
 
 New team members on live games will eventually be in the room when something breaks. If you haven't prepared them for that moment, the first real incident is going to be a terrible experience for everyone.
 
-Run a tabletop review of a past incident during their first two weeks. Walk through an actual postmortem: what broke, how it was detected, who was called, what the communication chain looked like, what the player-facing impact was, and what changed afterward. Real examples beat any process document.
+Run a tabletop review of a past incident during their first two weeks. Walk through an actual postmortem: what broke, how it was detected, who was called, what the communication chain looked like, what the player-facing impact was, and what changed afterward. Real examples beat any process document. Google's SRE book describes a [blameless postmortem culture](https://sre.google/sre-book/lessons-learned/), where the focus is on what went wrong and how to prevent it, which is a useful tone to set for this review.
 
 Also be explicit about escalation thresholds. What severity warrants waking up the technical director at 2am versus handling it in the morning? New producers often either escalate everything or, worse, try to handle something silently because they don't want to look like they can't manage. Clear thresholds eliminate both problems.
 
@@ -86,8 +86,15 @@ A few things that actually help:
 
 **Books worth assigning:** *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell for design philosophy grounding, and *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith for understanding how sprint cadence applies to live ops specifically. For producers who are also managing people dynamics on a tight team, *The Making of a Manager* by Julie Zhuo is genuinely practical.
 
-**Talks:** GDC's free production talks, on YouTube and in the GDC Vault, include live-service postmortems that are good context-setting without pulling senior staff away from their actual work.
+**Talks:** GDC's free production talks, on YouTube and in the GDC Vault, include live-service postmortems, such as the [League of Legends postmortem on the GDC Vault](https://gdcvault.com/play/1014157/LEAGUE-OF-LEGENDS-Postmortem-One), that are good context-setting without pulling senior staff away from their actual work.
 
 ---
 
-The new hire who becomes your best team member in year two is usually the one who had a structured first 90 days. It's not complicated, but it requires someone to actually own the onboarding process the same way they'd own a feature launch. Assign it, resource it, and treat it like it matters, because on a live game, a bad start doesn't just hurt one person. It affects everyone who has to pick up the slack while they find their footing.
+The new hire who becomes your best team member in year two often had a structured first 90 days. It's not complicated, but it requires someone to actually own the onboarding process the same way they'd own a feature launch. Assign it, resource it, and treat it like it matters, because on a live game, a bad start doesn't just hurt one person. It affects everyone who has to pick up the slack while they find their footing.
+
+## Sources
+
+- [Employee Experience: Strategies for Improvement - Gallup](https://www.gallup.com/workplace/323573/employee-experience-and-workplace-culture.aspx): Only 23% of employees strongly agree their onboarding was exceptional.
+- [Gallup's Perspective on Creating an Exceptional Onboarding Journey for New Employees](https://acrip.co/contenidos-acrip/gallup/2020/octubre/gallup-perspective-creating-an-exceptional-onboarding-journey-for-new-employees.pdf): Active manager involvement makes exceptional onboarding 3.4 times as likely.
+- [Google SRE: Lessons Learned from Other Industries](https://sre.google/sre-book/lessons-learned/): Blameless postmortems focus on what went wrong and preventing recurrence.
+- [GDC Vault - LEAGUE OF LEGENDS Postmortem: One Year Later](https://gdcvault.com/play/1014157/LEAGUE-OF-LEGENDS-Postmortem-One): Example live-service postmortem talk in the GDC Vault.

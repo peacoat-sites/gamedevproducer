@@ -27,7 +27,7 @@ faqs:
    a: "Start with your monthly burn rate: salaries or living costs, software licenses, hardware, contractors, and a buffer for unexpected costs. Then add expected income from each revenue model you plan to use and track cash on hand month by month. Update it monthly so your runway stays accurate."
  - q: "How do I value a game studio?"
    a: "Valuation depends on what the studio actually has: shipped titles and their revenue, unreleased projects, intellectual property, team, and contracts or publisher relationships. Early studios with no revenue are usually valued on team and prospects rather than on financials. For a formal valuation, such as for a sale or investment, work with an accountant or advisor who knows the games industry."
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 A game studio business plan comes down to three things: a revenue model, a financial model that tracks your burn rate and runway, and a realistic view of what kind of studio you are. Most people planning one are secretly asking the wrong question. They're asking "how do I make money making games?" when the question that actually needs answering first is "how do I survive long enough to finish one?"
@@ -51,24 +51,24 @@ Be honest about which one you are. Plans tend to fail when founders romanticize 
 | Studio Type | Typical Weekly Hours | Funding Need | Timeline to Ship |
 | --- | --- | --- | --- |
 | Solo dev (nights/weekends) | 15 | Savings only | Variable |
-| Team of 4 (full-time) | 160+ | $360,000-$480,000 | 18-24 months |
+| Team of 4 (full-time) | 160+ | $360,000-$480,000 (example at a $20,000 monthly burn) | 18-24 months |
 | Contract-anchored studio | 160+ | Ongoing client revenue | 18-24 months |
 
 | Revenue Model | Realistic Marketing Budget | Post-Recoup Split | Best For |
 | --- | --- | --- | --- |
-| Premium sales | $50,000-$150,000 | 100% (your game) | Solo/small teams |
+| Premium sales | $50,000-$150,000 (rough planning assumption) | 100% (your game) | Solo/small teams |
 | Work-for-hire | N/A | Per contract | Funding other projects |
-| Publisher advance | N/A | 70/30-80/20 | First-time studios |
+| Publisher advance | N/A | Varies by contract | First-time studios |
 | Licensing/ports | N/A | Per deal | Supplementary income |
 | Games as a service | High | Per terms | Large teams only |
 
 There are more ways to make money as a game studio than the "ship a game and hope" model most people default to. Here are the main options:
 
-**Premium sales** are the simplest to understand and the most brutal to execute. You make a game, you charge $15 to $30 for it on Steam or the eShop, and you hope the marketing math works out. The problem is that the long tail of Steam discovery is genuinely worse today than it was five years ago. A debut title from an unknown studio needs a real marketing budget and plan to get traction, and most indie teams don't budget for marketing at all.
+**Premium sales** are the simplest to understand and the most brutal to execute. You make a game, you charge somewhere in the range of $15 to $30 for it on Steam or the eShop (as a rough planning assumption), and you hope the marketing math works out. The problem is that discovery on Steam is hard for an unknown studio. A debut title from an unknown studio needs a real marketing budget and plan to get traction, and most indie teams don't budget for marketing at all.
 
 **Work-for-hire and co-development contracts** are how a surprising number of healthy indie studios actually pay their bills. You're building someone else's game, or a component of it, under contract. It's not glamorous, but a $200,000 contract can fund your own project for 18 months if you're disciplined about it. Plenty of studios you have never heard of run hybrid models like this for years.
 
-**Publisher funding with an advance** is the path a lot of developers want but few understand the terms of. A typical indie publishing deal gives you an advance that you recoup before seeing backend royalties, anywhere from 70/30 to 80/20 splits post-recoup, and varying degrees of creative control depending on who you're dealing with. Publishers like Devolver, Raw Fury, and Humble Games each have distinct deal structures and relationships. Know what you're signing before you sign it.
+**Publisher funding with an advance** is the path a lot of developers want but few understand the terms of. A typical indie publishing deal gives you an advance that the publisher recoups from revenue before you see backend royalties, with post-recoup splits that vary widely by contract and varying degrees of creative control depending on who you're dealing with. In [PC Gamer's review of indie publishing contracts](https://www.pcgamer.com/what-a-good-and-bad-indie-game-publishing-deal-looks-like/), 42 percent of the contracts examined let the publisher take all of the revenue until the advance was paid back, so read the recoupment terms closely. Publishers like Devolver, Raw Fury, and Humble Games each have distinct deal structures and relationships. Know what you're signing before you sign it.
 
 **Games as a service or live-ops revenue** works, but it's expensive to operate and it's the wrong fit for most small studios. If you don't have the staff to maintain a content cadence, GaaS will eventually become a liability. Only choose it if your game concept genuinely demands it and you have the resources to staff a live team.
 
@@ -84,7 +84,7 @@ A useful game studio business plan is short and practical. It should cover who t
 
 Here's where to push back on something you've probably read elsewhere: the business plan document is mostly not what matters. A 40-page PDF with projected revenue curves isn't going to save you. What matters is a working financial model in a spreadsheet that you actually update monthly.
 
-Start with your burn rate. Add up every expense: salaries or living costs, software licenses (Unity Pro is $2,310 per seat per year from January 2026, Unreal charges a 5% royalty above $1 million in gross revenue, GameMaker's commercial Professional license is a one-time $99.99), tools like Jira or Shortcut for project management, hardware, contractor costs, and a 15% buffer for things you forgot. That number is your monthly burn.
+Start with your burn rate. Add up every expense: salaries or living costs, software licenses (Unity Pro is $2,310 per seat per year from January 12, 2026, Unreal charges [a 5% royalty on worldwide gross revenue over the first $1 million](https://www.unrealengine.com/release), GameMaker's commercial Professional license is [a one-off $99.99](https://gamemaker.io/en/help/articles/gamemaker-faq)), tools like Jira or Shortcut for project management, hardware, contractor costs, and a 15% buffer for things you forgot. That number is your monthly burn.
 
 Then work backwards. If your burn is $20,000 a month and you need 18 months to ship, you need $360,000 in funding, savings, or revenue before you start. If you don't have that, your plan has a gap and you need to address the gap, not ignore it.
 
@@ -100,5 +100,11 @@ You don't need a rigid five-year plan. Those are mostly fiction anyway. What you
 
 ---
 
+## Sources
+
+- [Unreal Engine commercial game deployment guidelines](https://www.unrealengine.com/release): 5% royalty on worldwide gross revenue over the first $1 million.
+- [GameMaker FAQ](https://gamemaker.io/en/help/articles/gamemaker-faq): One-off $99.99 commercial licence for GameMaker Professional.
+- [What a good (and bad) indie game publishing deal looks like](https://www.pcgamer.com/what-a-good-and-bad-indie-game-publishing-deal-looks-like/): Recoupment terms and splits in indie publishing contracts.
+- [Company formation fees: A Guide of Fees by US States](https://stripe.com/resources/more/business-formation-fees-in-the-us-a-guide-costs-in-each-state): State LLC filing fees, from $40 in Kentucky to $500 in Massachusetts.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

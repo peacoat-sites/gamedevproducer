@@ -31,7 +31,7 @@ faqs:
    a: "Start with the milestone's goal, then list deliverables, acceptance criteria, known exclusions, dependencies and risks, and the sign-off process. Each item should be something a reviewer can mark as met or not met. If an item can't be checked yes or no, rewrite it."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T18:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 Game milestones are agreed checkpoints in development, each with a clear definition of what must be true for it to count as done. A milestone document writes that agreement down: the goal, the deliverables, the acceptance criteria, and what happens if you hit or miss it. Many milestone documents are basically vibes dressed up in a table. A date. A vague deliverable name like "Alpha Build Ready." Maybe a sign-off field that nobody fills in. Then everyone proceeds to have completely different ideas about what "Alpha" actually means. Months later, the publisher's furious, the team's demoralized, and the [post-mortem](/posts/how-to-run-a-game-development-retrospective/) will diplomatically describe it as "misaligned expectations." It's avoidable, and a well-written milestone document is one of the cheapest insurance policies in game development. Almost nobody writes one well.
@@ -42,7 +42,7 @@ A milestone document is not a schedule. It's not a Gantt chart. It's not a sprin
 
 Here's why that distinction matters: lots of producers create milestone documents by reverse-engineering their task list. They look at what the team's working on, draw a line at a date, and label it. That's a schedule pretending to be a milestone. A real one starts from outcomes. What does this game need to demonstrate to prove it's on track? What's the minimum viable evidence of that?
 
-The funding model changes the stakes. Publisher-funded projects often have contractual milestones tied to payment tranches, which adds legal teeth to every deliverable. Indie projects have more flexibility but less external accountability. That means milestone documents serve different functions, but they're equally critical either way, they force the hard conversations before the deadline, not during it.
+The funding model changes the stakes. Publisher-funded projects often have contractual milestones that correspond to payment instalments, which adds legal teeth to every deliverable. Indie projects have more flexibility but less external accountability. That means milestone documents serve different functions, but they're equally critical either way, they force the hard conversations before the deadline, not during it.
 
 {{< download file="/downloads/game-milestone-document-template.docx" title="Milestone definition document template" desc="Word template for a single milestone: plain-language description, deliverables with acceptance criteria, exit criteria, out of scope, dependencies and sign-off." format="Word (.docx)" >}}
 
@@ -52,11 +52,11 @@ Good milestone documents tend to share the same structure across genres and team
 
 **A plain-language milestone description.** One paragraph, no jargon, readable by someone outside the team. "By November 15th, the game's core combat loop will be playable from start to a win state in one representative level, without programmer intervention." That's a milestone description. "Combat Alpha" is not.
 
-**Explicit acceptance criteria.** This is the piece almost everyone skips and everyone regrets skipping. Acceptance criteria are specific, testable conditions that must be true for the milestone to count as met. Not "the game is fun" but "a first-time player can complete the tutorial level in under 12 minutes without external guidance." Aim for 5 to 10 per milestone, written so they're falsifiable. If you can't point at it and say yes or no, it's not an acceptance criterion.
+**Explicit acceptance criteria.** This is the piece almost everyone skips and everyone regrets skipping. Acceptance criteria are specific, testable conditions that must be true for the milestone to count as met. Not "the game is fun" but "a first-time player can complete the tutorial level in under 12 minutes without external guidance." As a rough planning assumption, aim for 5 to 10 per milestone, written so they're falsifiable. If you can't point at it and say yes or no, it's not an acceptance criterion.
 
 **Known exclusions.** What's explicitly out of scope? If audio is placeholder, say it. If multiplayer isn't being tested, say it. This protects your team from [scope creep](/posts/scope-creep-prevention-in-game-development/) and protects you from a publisher reviewer who shows up and starts filing bugs against systems you never intended to demonstrate.
 
-**Dependencies and risks.** What has to be true for this milestone to happen? Third-party SDK approvals. Licensed IP sign-off. Hardware certification timelines. Risks aren't admissions of failure, they're proof you've thought things through. A producer who's identified that platform certification takes 6 to 8 weeks and planned accordingly is more trustworthy than one who hasn't mentioned it.
+**Dependencies and risks.** What has to be true for this milestone to happen? Third-party SDK approvals. Licensed IP sign-off. Hardware certification timelines. Risks aren't admissions of failure, they're proof you've thought things through. A producer who has allowed for platform certification, using a rough planning assumption of several weeks per submission round, is more trustworthy than one who hasn't mentioned it.
 
 **Sign-off process.** Who reviews it, how, by when, and what happens if there's a dispute. Even a small indie team benefits from writing this down.
 
@@ -86,7 +86,7 @@ This is the step-by-step part because it's both the hardest skill to develop and
 
 1. **Start with the goal, not the feature.** What does this milestone need to prove? Write that in one sentence before you touch a single criterion.
 
-2. **Use the Given/When/Then format borrowed from software QA.** "Given a new player with no prior exposure to the game, when they load a fresh save, then they should be able to find their way to the first combat encounter without accessing a help menu." This format forces specificity.
+2. **Use the [Given/When/Then format](https://cucumber.io/docs/gherkin/reference/) borrowed from software QA.** "Given a new player with no prior exposure to the game, when they load a fresh save, then they should be able to find their way to the first combat encounter without accessing a help menu." This format forces specificity.
 
 3. **Assign a measurable threshold wherever possible.** Frame rates. Load times. Player test session lengths. Bug counts by severity. Numbers beat adjectives every time. "Stable performance" is an adjective. "Maintains 60fps on target hardware under normal gameplay conditions with fewer than 3 crashes per 2-hour session" is a threshold.
 
@@ -94,7 +94,7 @@ This is the step-by-step part because it's both the hardest skill to develop and
 
 5. **Get the team to draft them, not just you.** Programmers and designers will catch gaps you'll miss. This also builds team ownership of the milestone, which matters when the sprint before delivery gets brutal.
 
-6. **Cap the list.** More than 12 criteria per milestone and you're either defining something too large or drifting into task management. Trim to essentials.
+6. **Cap the list.** As a rule of thumb, more than 12 criteria per milestone suggests you're either defining something too large or drifting into task management. Trim to essentials.
 
 ## Writing Acceptance Criteria for Controller Support, Network Stability and Polish
 
@@ -131,7 +131,7 @@ Include asset or feature counts when they affect the timeline or platform constr
 | Beta | Content complete, polish incomplete | Full game is playable; focus shifts to stability and balance |
 | Gold / Release Candidate | Ship-ready | All acceptance criteria met; certification requirements satisfied |
 
-These definitions are contested. "Alpha" especially means radically different things at different studios. The table reflects common industry usage, but your milestone document should always include a one-paragraph definition of what the term means at your studio, for your project, right now.
+These definitions are contested, and [the meaning of a vertical slice and its acceptance criteria vary by studio and game type](https://vfs.edu/news/game-development-pipeline-from-first-idea-to-launch-and-beyond). "Alpha" especially means radically different things at different studios. The table reflects common usage, such as [beta meaning all content is in and the focus is on bug fixes, balancing and optimization](https://gameworldobserver.com/2023/11/22/game-production-stages-prototype-alpha-beta-ship-tim-cain), but your milestone document should always include a one-paragraph definition of what the term means at your studio, for your project, right now.
 
 ## Tools That Make This Easier
 
@@ -165,3 +165,8 @@ Do not rewrite the document from scratch. Update it to show what shipped and wha
 
 Store the document in a shared place that is linked from the project management tool, such as a wiki page or shared doc. A milestone document buried in chat or email will not be found when it is needed.
 
+## Sources
+
+- [Gherkin Reference (Cucumber)](https://cucumber.io/docs/gherkin/reference/): Given/When/Then steps: initial context and expected outcome.
+- [Game Development Pipeline: From First Idea to Launch and Beyond (VFS)](https://vfs.edu/news/game-development-pipeline-from-first-idea-to-launch-and-beyond): Vertical slice and milestone definitions vary by studio.
+- [9 stages of game production according to Tim Cain](https://gameworldobserver.com/2023/11/22/game-production-stages-prototype-alpha-beta-ship-tim-cain): Beta described as content complete, focused on fixes and balancing.

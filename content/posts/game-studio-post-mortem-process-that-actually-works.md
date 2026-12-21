@@ -12,7 +12,7 @@ slug: "game-studio-post-mortem-process-that-actually-works"
 affiliate_disclosure: true
 faqs:
  - q: "How long should a post-mortem document actually be?"
-   a: "Long enough to be specific, short enough to be read. In practice, that's usually 1,500 to 3,000 words for a project of 12 months or more. If you're writing a 10,000-word document, you've written a history, not a post-mortem. Nobody reads it and nothing changes."
+   a: "Long enough to be specific, short enough to be read. As a rough planning assumption, 1,500 to 3,000 words works for a project of 12 months or more. If you're writing a 10,000-word document, you've written a history, not a post-mortem. Nobody reads it and nothing changes."
  - q: "Should the whole team attend the post-mortem session?"
    a: "For teams under 15 people, yes. For larger teams, run discipline-specific sessions first (engineering, art, design, production), then hold a cross-functional session with leads that focuses on inter-team friction specifically. You get more honest input in smaller groups, and the cross-team session is more focused because the intra-team issues are already resolved."
  - q: "Who should facilitate the post-mortem?"
@@ -23,13 +23,13 @@ faqs:
    a: "The post-mortem document should focus on systems and processes, not individuals. 'The approval chain for art assets required sign-off from four people, which created a 2-week average delay' is something you can fix. 'Person X was a bottleneck' creates defensiveness and doesn't tell you what to change. If a specific personnel issue needs addressing, that's a separate conversation between the right people, not a post-mortem finding. The post-mortem is one of the few moments in a project cycle when the entire team has permission to look honestly at how work actually happened. Most studios waste i"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-07-08
+lastmod: 2026-12-21T19:00:00Z
 ---
 You shipped the game. Or maybe you cancelled it. Either way, the team is exhausted, some people have already moved on to new projects, and someone in leadership is asking for a post-mortem document by end of next week. You open a blank Google Doc and stare at it. You're not sure if you're supposed to write a celebration, a confession, or something in between. Here's the answer: a post-mortem is none of those things. It's a diagnostic tool. And most studios run it wrong, which is why the same mistakes show up project after project.
 
 ## Why Most Post-Mortems Fail Before They Start
 
-The typical studio post-mortem looks like this: a two-hour all-hands meeting where people say polite things, a producer writes up "What Went Well / What Went Wrong" in a shared doc, and that doc gets filed somewhere it will never be read again. Participation is shallow because people don't feel safe being honest. Insights are vague ("communication could have been better"). Nothing changes.
+The typical studio post-mortem looks like this: a two-hour all-hands meeting where people say polite things, a producer writes up "What Went Well / What Went Wrong" in a shared doc (the same format game postmortems have long followed, as in [Game Developer magazine's five rights and five wrongs](https://www.gamedeveloper.com/audio/dissecting-the-postmortem-lessons-learned-from-two-years-of-game-development-self-reportage) and [an analysis of 155 published game postmortems](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/06/washburn-icse-2016-2.pdf)), and that doc gets filed somewhere it will never be read again. Participation is shallow because people don't feel safe being honest. Insights are vague ("communication could have been better"). Nothing changes.
 
 The real problem is treating the post-mortem as a single event instead of a process. By the time you hold that meeting, you've already lost most of the useful data. The specifics have faded. People are in a different emotional headspace. The post-mortem has to start during production, not after it.
 
@@ -47,12 +47,12 @@ When the project ends, you have a longitudinal picture instead of everyone's sel
 
 ## Running the Post-Mortem Session Itself
 
-The session structure matters more than most producers realize. Psychological safety isn't a soft nice-to-have. It's the actual prerequisite for useful data. Here's what actually works:
+The session structure matters more than most producers realize. Psychological safety isn't a soft nice-to-have. It's the actual prerequisite for useful data. Google's [re:Work guide on team effectiveness](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness) lists psychological safety first among its five dynamics of an effective team. Here's what actually works:
 
 1. **Pre-work (3-5 days before the meeting)**: send a structured survey using Google Forms or Typeform. Ask people to identify two specific things that went well, two things that slowed them down, and one change they'd make if they could restart the project. Anonymous responses only.
 2. **Synthesize before the room meets**: the producer or PM reviews all responses, clusters themes, and builds a discussion agenda around the patterns. You're not reading every comment aloud. You're identifying the five most important conversations to have.
 3. **The session (90 minutes max)**: open by acknowledging the team's work without excessive ceremony. Spend about 60 minutes on the top friction areas. Keep it specific. "Builds broke three times during the final sprint because our CI pipeline wasn't maintained" is useful. "QA felt rushed" is not.
-4. **Close with a prioritized action list**: pick three concrete changes for the next project. Not ten. Three. Assign an owner and a deadline to each one.
+4. **Close with a prioritized action list**: pick three concrete changes for the next project. Not ten. Three. Assign an owner and a deadline to each one. Atlassian's [Team Playbook](https://www.atlassian.com/team-playbook/examples/project-management-activities) also frames the end-of-project retrospective as a time to identify ways to improve next time.
 
 ## What to Actually Measure
 
@@ -73,4 +73,11 @@ This is where almost every studio drops the ball. The document gets written, it'
 
 A few things that actually help: keep post-mortem documents in a centralized, searchable location like Confluence or Notion with consistent tagging. Before any new project kicks off, require the production team to review the post-mortems from the two most recent comparable projects. And in your next project's risk register, explicitly reference post-mortem findings. If you identified that your QA pipeline was undersized last time, that's a risk you're now tracking from day one.
 
-For further reading on building sustainable production processes, try Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)* as a grounding read on what shipping actually costs, and Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* for the operational framework. For project management tooling, Jira and Shortcut (formerly Clubhouse) are both used widely in mid-sized studios, and tools like Linear are gaining traction for smaller teams that want less overhead.
+For further reading on building sustainable production processes, try Jason Schreier's *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+book&tag=contentportfo-20)* as a grounding read on what shipping actually costs, and Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* for the operational framework. For project management tooling, Jira and Shortcut (formerly Clubhouse) are both options for mid-sized studios, and Linear is another option for smaller teams that want less overhead.
+
+## Sources
+
+- [What Went Right and What Went Wrong: An Analysis of 155 Postmortems from Game Development](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/06/washburn-icse-2016-2.pdf): Research analysis of 155 game development postmortems.
+- [Dissecting The Postmortem: Lessons Learned From Two Years Of Game Development Self-Reportage](https://www.gamedeveloper.com/audio/dissecting-the-postmortem-lessons-learned-from-two-years-of-game-development-self-reportage): Game Developer postmortems use five rights, five wrongs structure.
+- [Understand team effectiveness (Google re:Work)](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness): Psychological safety listed first among five team effectiveness dynamics.
+- [Next-level Project Management Activities (Atlassian Team Playbook)](https://www.atlassian.com/team-playbook/examples/project-management-activities): Retrospective after delivery to identify improvements for next time.

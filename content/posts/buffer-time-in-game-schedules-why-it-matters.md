@@ -1,7 +1,7 @@
 ---
 title: "Buffer Time in Game Schedules: How Much You Need and Where to Put It"
 date: 2026-07-14T10:16:42.530437+00:00
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "Why game schedules need explicit buffer, the difference between task and milestone buffer, how much to plan by phase, and how to defend buffer when leadership wants it cut."
 image: "/img/heroes/760720.jpg"
@@ -28,7 +28,7 @@ Almost every game schedule looks achievable on paper. It has tasks, milestones a
 
 ## Why estimates run optimistic
 
-Daniel Kahneman and Amos Tversky described the planning fallacy in 1979: people underestimate how long their own tasks will take, even when they have experience with similar tasks. It applies to everyone, and it hits game development especially hard, because so much of the work is discovered while doing it. You cannot fully estimate whether a mechanic is fun until you have built it.
+Daniel Kahneman and Amos Tversky [coined the term planning fallacy in 1979](https://spsp.org/news-center/character-context-blog/planning-fallacy-inside-view): people underestimate how long their own tasks will take, even when they have experience with similar tasks. It applies to everyone, and it hits game development especially hard, because so much of the work is discovered while doing it. You cannot fully estimate whether a mechanic is fun until you have built it.
 
 Buffer is not pessimism and it is not padding to hide slow work. It is calibration: the difference between the schedule you hope for and the one you are likely to get.
 
@@ -42,13 +42,13 @@ I plan roughly 20 to 30% for known types of work, and more for new technology or
 
 **Task-level buffer** is the small reserve inside individual estimates. If a programmer thinks a save system will take four days, the schedule might carry five or six, depending on complexity and that person's track record. The aim is for estimates to reflect a realistic completion time rather than the best case.
 
-**Milestone-level buffer** is a separate block of time before a major gate, held for problems no single task predicts: integration issues that only appear when systems meet, performance problems once content is complete, a platform requirement nobody read, a certification failure.
+**Milestone-level buffer** is a separate block of time before a major gate, held for problems no single task predicts: integration issues that only appear when systems meet, performance problems once content is complete, a platform requirement nobody read, a certification failure. The idea mirrors critical chain scheduling, where a [paper in the PMI library](https://www.pmi.org/learning/library/resource-buffer-management-critical-chain-scheduling-8027) describes a project buffer that protects the promise date and feeding buffers placed where non-critical task chains join the critical chain.
 
 Teams often have one and assume it covers the other. Picture a team with carefully padded task estimates and no milestone buffer heading into console certification. A memory leak surfaces during cert. Every individual task was estimated well, but there is no time set aside for a problem that belongs to no task, so the launch slips, and with it the marketing window. Task buffer would not have helped; milestone buffer would have.
 
 ## How much buffer, and where
 
-Treat these as starting points, not rules. Team experience, technology risk and external dependencies all move them.
+Treat these percentages as a rough planning assumption, not rules or published benchmarks. Team experience, technology risk and external dependencies all move them.
 
 | Phase | Starting milestone buffer | Add more when |
 |---|---|---|
@@ -78,6 +78,12 @@ When you do have to defend it, be specific. "We need buffer" loses. "We are hold
 
 ## Make it visible in your tools
 
-Whether you use Codecks, HacknPlan, Jira or a spreadsheet, put the buffer on the board as its own tracked item rather than a vague hope. The tool matters less than the discipline of recording when buffer gets consumed and why. For the wider scheduling method, see [how to create a game development schedule](/posts/how-to-create-a-game-development-schedule/), and for the risks buffer is protecting against, [risk management in game production](/posts/risk-management-in-game-production-explained/).
+Whether you use Codecks, HacknPlan, Jira or a spreadsheet, put the buffer on the board as its own tracked item rather than a vague hope. Project management guidance on [contingency reserves](https://www.pmlearning.org/project-management-glossary/contingency-reserve) likewise treats them as time or money set aside for identified risks, to be reviewed regularly. The tool matters less than the discipline of recording when buffer gets consumed and why. For the wider scheduling method, see [how to create a game development schedule](/posts/how-to-create-a-game-development-schedule/), and for the risks buffer is protecting against, [risk management in game production](/posts/risk-management-in-game-production-explained/).
+
+## Sources
+
+- [The Planning Fallacy: An Inside View (SPSP)](https://spsp.org/news-center/character-context-blog/planning-fallacy-inside-view): Kahneman and Tversky coined the planning fallacy in 1979; defines the bias.
+- [Analysis of resource buffer management in critical chain scheduling (PMI)](https://www.pmi.org/learning/library/resource-buffer-management-critical-chain-scheduling-8027): Defines project buffer and feeding buffer in critical chain scheduling.
+- [What is a Contingency Reserve? Definition & Example](https://www.pmlearning.org/project-management-glossary/contingency-reserve): Contingency reserve is time or money for identified risks, reviewed regularly.
 
 *Photo: [Bich Tran](https://www.pexels.com/@thngocbich) via Pexels*

@@ -23,15 +23,15 @@ faqs:
    a: "HacknPlan is built for game development and handles milestone-based, non-ticket work better than generic tools. Notion is excellent for decision logs and research documentation. Miro or FigJam work well for visual planning sessions where the team maps dependencies between open questions. For broader production management later in the project, Shotgrid (formerly Ftrack) is the industry standard for larger teams tracking asset pipelines. For learning the underlying skills, the Game Design and Production specialization on Coursera covers phase-specific production planning in detail."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 ---
 Your team just wrapped a killer prototype. The creative director is buzzing, stakeholders are nodding, and someone tapes a sprint board to the wall. Two weeks later, half the tickets are stuck in "In Progress," nobody can agree on what "done" means for a concept exploration task, and the lead designer hasn't touched the board in a week because she's busy writing a 30-page GDD that will probably change three more times before alpha. Sound familiar? That's not a discipline problem. That's Scrum colliding with a phase it was never built for.
 
 ## What Pre-Production Actually Is (and Why It's Different)
 
-Pre-production is a discovery process. You're trying to answer questions you don't fully know how to ask yet. What's the core loop? Does it feel fun? What's the production risk? Can we actually build this with the team and budget we have? The deliverables are fuzzy by design, because the whole point is to reduce uncertainty, not ship increments of a known product.
+Pre-production is a discovery process. You're trying to answer questions you don't fully know how to ask yet. What's the core loop? Does it feel fun? What's the production risk? Can we actually build this with the team and budget we have? The deliverables are fuzzy by design, because the whole point is to reduce uncertainty, not ship increments of a known product. One game development guide describes pre-production as discovering what the game is, proving it can be built and de-risking the unknowns, and describes [a prototype as a way to test and reduce a specific project risk](https://vfs.edu/news/game-development-pipeline-from-first-idea-to-launch-and-beyond).
 
-Scrum was designed for something else entirely. It assumes a stable product backlog, a clear definition of "done," and incremental delivery of working software. It works beautifully when a feature team is implementing a login system, adding weapon skins, or fixing a regression in a lighting system. The work has shape. The output is verifiable.
+Scrum was designed for something else entirely. It is built around a Product Backlog, a [Definition of Done that decides when an Increment exists](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf), and incremental delivery of working software. It works beautifully when a feature team is implementing a login system, adding weapon skins, or fixing a regression in a lighting system. The work has shape. The output is verifiable.
 
 Pre-production breaks those assumptions completely. You might spend three days building a prototype that gets thrown away on purpose. A designer might need two weeks of open-ended play research before she can write a single user story. A technical director might need to spike on three different engine approaches before the team can scope anything at all. None of that maps cleanly to a two-week sprint with defined acceptance criteria.
 
@@ -72,7 +72,7 @@ You don't have to throw out every Agile tool. You just have to be selective.
 | Definition of Done | Explicit "question answered" criteria written before the experiment starts |
 | Daily standup | Shorter, question-focused check-ins: what's blocking a decision? |
 
-**Kanban** is often a better fit than Scrum for at least part of pre-production. It handles variable cycle times naturally and doesn't punish you for work that spills past a two-week boundary. Tools like Jira, HacknPlan, or even a physical board with swimlanes organized by risk category can work here. HacknPlan in particular was built for game development workflows and handles milestone-based planning better than a pure ticket queue.
+**Kanban** is often a better fit than Scrum for at least part of pre-production. The [Kanban Guide](https://prokanban.org/the-kanban-guide) defines cycle time as the elapsed time between a work item starting and finishing, so each item is measured on its own clock. It handles variable cycle times naturally and doesn't punish you for work that spills past a two-week boundary. Tools like Jira, HacknPlan, or even a physical board with swimlanes organized by risk category can work here. HacknPlan in particular was built for game development workflows and handles milestone-based planning better than a pure ticket queue.
 
 **Weekly milestones** work better than sprints during this phase. Define what question you'll answer or what prototype you'll have by end of week, keep the team pointed at that, and run a lightweight retrospective focused on "did we answer the question and what did we learn?" not "did we hit our velocity target?"
 
@@ -111,10 +111,16 @@ Here's a step-by-step approach that works:
 
 If you're unsure whether this applies to your current project, look for these signals:
 
-Your sprint board has more than 20% of tickets in "In Progress" at any given time, and they've been there for more than five days. Your team is spending significant time in backlog grooming sessions but nobody's confidence in the schedule has improved. The same creative questions keep coming up in retrospectives without resolution. Your velocity graph is erratic enough that it provides no forecasting value. And the clearest warning sign of all: your creative director or lead designer has quietly stopped engaging with the process because they feel like the board doesn't reflect what they're actually doing.
+As a rough planning assumption, treat it as a warning sign when more than 20% of tickets sit in "In Progress" at any given time and have been there for more than five days. Your team is spending significant time in backlog grooming sessions but nobody's confidence in the schedule has improved. The same creative questions keep coming up in retrospectives without resolution. Your velocity graph is erratic enough that it provides no forecasting value. And the clearest warning sign of all: your creative director or lead designer has quietly stopped engaging with the process because they feel like the board doesn't reflect what they're actually doing.
 
 That last one is the most dangerous. When your most creative people decouple from the process, you don't lose their productivity immediately. You lose it gradually, and you lose the process's ability to surface creative risk, which is exactly what you need pre-production to do.
 
 Pre-production is where games live or die. Get it wrong and you spend production fixing design problems that should have been caught earlier. That's the most expensive possible time to catch them. The framework you use during this phase should be designed to maximize learning speed and creative clarity, not task completion rate. Scrum is a great tool. It's just not always the right tool for this job, and knowing the difference is one of the things that separates a good producer from a great one.
+
+## Sources
+
+- [The Scrum Guide (2020)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf): Definition of Done, Increment, Product Backlog and Sprint Backlog in Scrum.
+- [Game Development Pipeline: From First Idea to Launch and Beyond](https://vfs.edu/news/game-development-pipeline-from-first-idea-to-launch-and-beyond): Prototypes test and reduce specific risk in pre-production.
+- [ProKanban - The Kanban Guide](https://prokanban.org/the-kanban-guide): Defines Kanban flow metrics including cycle time.
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*

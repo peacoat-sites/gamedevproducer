@@ -1,7 +1,7 @@
 ---
 title: "How to Apply for a Game Development Grant: A Step-by-Step Guide"
 date: 2026-07-22T10:39:06.594011+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "Game development grants fall into three types: competitive grants, tax credits and rebates, and investment deals. See how each works and how to apply."
 image: "/img/heroes/4974916.jpg"
@@ -58,7 +58,7 @@ Eligibility rules eliminate more applications than reviewers do. Check these fir
 
 - **Location and control.** Most public programs require your company to be based in, and often controlled from, the funding country or province.
 - **Stage.** Prototype and development funds want different evidence from production funds. Some funders split streams by stage, such as the Canada Media Fund's Prototyping and Innovation and Experimentation programs, or Ontario Creates' Concept Definition and Production streams.
-- **Minimums and caps.** Germany's federal funding starts at projects of €300,000; Ireland's credit needs at least €100,000 of qualifying spend; New Zealand's rebate needs NZ$250,000 a year.
+- **Minimums and caps.** Several programs set a minimum project budget or minimum qualifying spend, including Germany's federal funding, Ireland's credit and New Zealand's rebate. Check the current threshold in each program's own guidelines before planning around it.
 - **Cultural or content tests.** The UK credit requires your game to be certified British; Ireland's requires a cultural certificate.
 - **Process requirements.** Some funders require a step before the application. Germany's federal games funding, for example, asks for a draft consultation with its project manager before you submit.
 
@@ -84,7 +84,7 @@ The budget is where a plan becomes believable or falls apart. Build it line by l
 - Use realistic rates for your market and show how you got them.
 - Cover the costs teams forget: QA, localization if you claim international ambitions, platform and certification costs, marketing, legal and accounting.
 - Include contingency, and say what it is for.
-- Show your other financing and how the total stays within each program's cap on public funding.
+- Show your other financing and how the total stays within each program's cap on public funding. For example, the [Ontario Creates IDM Fund guidelines](https://www.ontariocreates.ca/uploads/industry_initiatives/eng/content-and-marketing/idm-fund/idm-prodution-and-concept-definition/idm-fund-vid-guidelines.pdf) set a contribution of up to 50% of eligible Ontario expenses, the [Creative Europe MEDIA video games call](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-devvgim_en.pdf) uses a 60% funding rate, and the [CNC's video game fund](https://www.cnc.fr/professionnels/aides-et-financements/jeu-video/fonds-daide-au-jeu-video-fajv_191468) caps aid at 50% of prototyping or production expenses.
 
 The [indie game budget calculator](/indie-game-budget-calculator/) is a quick way to sanity-check the totals before you build the detailed version.
 
@@ -127,5 +127,11 @@ Funding usually comes with obligations: milestone reports, cost reporting, credi
 - [Ontario Creates: Interactive Digital Media Fund](https://ontariocreates.ca/investment-programs/content-creation/idm-fund)
 - [CNC: video game support (France)](https://www.cnc.fr/professionnels/aides-et-financements/jeu-video)
 - [UK Video Games Expenditure Credit](https://www.gov.uk/guidance/claiming-video-games-expenditure-credits-for-corporation-tax)
+
+## Sources
+
+- [Ontario Creates Interactive Digital Media Fund Guidelines](https://www.ontariocreates.ca/uploads/industry_initiatives/eng/content-and-marketing/idm-fund/idm-prodution-and-concept-definition/idm-fund-vid-guidelines.pdf): IDM Fund contribution of up to 50% of eligible Ontario expenses.
+- [Creative Europe Programme (CREA) Call for proposals: Video games and immersive content development](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-devvgim_en.pdf): Video games call uses a 60% funding rate.
+- [Fonds d'aide au jeu vidéo (FAJV) | CNC](https://www.cnc.fr/professionnels/aides-et-financements/jeu-video/fonds-daide-au-jeu-video-fajv_191468): CNC aid capped at 50% of prototyping and production expenses.
 
 *Photo: [olia danilevich](https://www.pexels.com/@olia-danilevich) via Pexels*

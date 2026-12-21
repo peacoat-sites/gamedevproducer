@@ -23,7 +23,7 @@ faqs:
    a: "As early as possible, ideally before pre-production ends. Producers who join mid-production spend months undoing decisions that were made without any production oversight. If you're a solo dev thinking 'I'll add a producer later,' that's the game development equivalent of saying 'I'll add load-bearing walls after the house is built.'"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 **A good video game producer needs clear communication, tight scope control, and early risk management, backed by real attention to team health.** Communication means creating clarity under pressure and listening more than talking. Scope control means knowing what is in, out, or deferred, and showing the cost of every new idea with data. Tool knowledge matters less than these habits, and the right tool depends on the team, from Jira at some studios to Trello or Notion on smaller indie projects.
 
@@ -55,16 +55,16 @@ You don't need a complicated system. A simple table works fine:
 |---|---|---|---|
 | Third-party SDK integration delayed | High | High | Begin integration two sprints early, have fallback ready |
 | Key contractor unavailable at crunch | Medium | High | Document their work weekly, cross-train one team member |
-| Localization turnaround slower than expected | Medium | Medium | Submit text 6 weeks before cert, not 4 |
+| Localization turnaround slower than expected | Medium | Medium | Submit text earlier than cert requires, for example 6 weeks instead of 4 as a rough planning assumption |
 | Performance issues on last-gen platforms | High | High | Platform performance review at end of every milestone |
 
 This table lives in your project management tool, gets reviewed at every milestone, and gets updated when reality changes. That's it. You don't need a 40-page risk document. You need honest answers and a plan.
 
 ## Knowing Your Tools Without Being Enslaved to Them
 
-Good producers know their way around **Jira**, **Flow Production Tracking** (formerly ShotGrid), **Notion**, **Confluence**, or whatever system the team uses. They're not religious about any of them. The tool serves the process, not the other way around. A producer who spends more time building beautiful dashboards than talking to the team is a common failure pattern. The dashboard can't tell you that your senior designer is burned out.
+Good producers know their way around **Jira**, [**Flow Production Tracking**](https://www.autodesk.com/products/flow-production-tracking/overview) (formerly ShotGrid, [renamed in March 2024](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html)), **Notion**, **Confluence**, or whatever system the team uses. They're not religious about any of them. The tool serves the process, not the other way around. A producer who spends more time building beautiful dashboards than talking to the team is a common failure pattern. The dashboard can't tell you that your senior designer is burned out.
 
-For book recommendations: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell isn't a producer book, but every producer should read it to understand how designers think. *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith is the most practical production methodology book specific to games. For practice questions on all of these skills, see [game producer interview questions](/game-producer-interview-questions/).
+For book recommendations: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell isn't a producer book, but every producer should read it to understand how designers think. *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)* by Clinton Keith is a practical production methodology book specific to games, and its [second edition](https://www.oreilly.com/library/view/agile-game-development/9780136204831/) covers Scrum and Kanban. For practice questions on all of these skills, see [game producer interview questions](/game-producer-interview-questions/).
 
 For task tracking on smaller indie projects, **Trello** or **Notion** databases work fine. Don't let anyone tell you you're not a real studio because you're not running Jira.
 
@@ -75,3 +75,10 @@ This gets underweighted. Good producers spend real time on team health. Not team
 Sustainable pace isn't a nice-to-have. It's a retention strategy, a quality strategy, and honestly a schedule strategy. Teams that crunch hard in month four of twelve will be running on empty by month ten, right when you need them most. That's not theory. That's how human bodies work.
 
 The best producers share one trait: they make the team feel like the project is under control even when it isn't quite yet. That's not false confidence. It's about being the person who has actually thought through the contingencies, who knows where the bodies are buried, and who shows up prepared. That combination of genuine care for the team and rigorous attention to what's real is harder to develop than any tool skill, and it's what makes a producer genuinely irreplaceable.
+
+## Sources
+
+- [Autodesk Flow Production Tracking (Formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview): Product is a production management tool for VFX, animation and games teams.
+- [ShotGrid Rebrand: Frequently Asked Questions](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html): ShotGrid renamed Flow Production Tracking on March 26, 2024.
+- [Agile Game Development: Build, Play, Repeat, 2nd Edition (O'Reilly)](https://www.oreilly.com/library/view/agile-game-development/9780136204831/): Clinton Keith's book applies Scrum and Agile methods to game development.
+- [Agile Game Development with Scrum - Mountain Goat Software](https://www.mountaingoatsoftware.com/books/agile-game-development-with-scrum): Keith's book adapts Scrum, XP and Lean practices for game development.

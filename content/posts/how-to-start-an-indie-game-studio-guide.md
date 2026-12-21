@@ -27,7 +27,7 @@ faqs:
    a: "Start with a small, tightly scoped project and a working prototype of the core mechanic. Set up version control and a simple task tracker so work isn't lost. Once the prototype proves fun, build out a milestone plan and start showing the game publicly so you can collect wishlists."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 Most guides about starting an indie studio spend three thousand words telling you to "follow your passion" and "build what you love." They skip the part where you run out of money in month eight and wonder why nobody told you about quarterly estimated taxes.
 
@@ -37,28 +37,28 @@ To start an indie game studio, form a legal entity such as an LLC, get a written
 
 | Setup Type | Cost | Timeline | Notes |
 | --- | --- | --- | --- |
-| LLC (U.S.) | $50-$500 | ~1 afternoon | State filing fees vary |
-| Limited Company (UK) | £100 online (from Feb 2026) | Usually same day to a few days | Via Companies House |
+| LLC (U.S.) | Varies by state | ~1 afternoon | Check your state's filing fee |
+| Limited Company (UK) | [£100 online (from Feb 2026)](https://www.smeweb.com/companies-house-to-double-incorporation-fee-from-50-to-100/) | Usually same day to a few days | Via Companies House |
 | Founders or operating agreement | Varies by lawyer and complexity | Varies | Worth paying a startup lawyer for |
-| Steam Direct | $100 | N/A | Per game; 70/30 revenue split |
+| Steam Direct | [$100](https://partner.steamgames.com/steamdirect/) | N/A | Per game; 70/30 revenue split below $10M |
 | HacknPlan | Free tier; paid plans per user | N/A | Game-specific task tracking |
 | Mercury/Relay Bank Account | Free | ~1 day | Dedicated business account |
 
 Do this first, before you write a single line of code or sign a single contract. Studios collapse over this more often than over bad games: two co-founders with a handshake deal that means nothing the day one of them wants to leave.
 
-Form an LLC. In most U.S. states, it takes about $50-500 in filing fees and an afternoon on your state's Secretary of State website. If you're in the UK, incorporating a limited company online through Companies House costs £100 (the fee rose in February 2026). Yes, you can technically operate as a sole proprietor. Don't. The liability protection alone is worth the paperwork.
+Form an LLC. Filing fees vary by state, so check your state's Secretary of State website for the current amount. The filing itself often takes about an afternoon. If you're in the UK, incorporating a limited company online through Companies House costs [£100, up from £50 as of 1 February 2026](https://www.smeweb.com/companies-house-to-double-incorporation-fee-from-50-to-100/). Yes, you can technically operate as a sole proprietor. Don't. The liability protection alone is worth the paperwork.
 
 Co-founders need a [written operating agreement](/posts/contract-basics-for-indie-game-developers/) before any work begins. This covers the important stuff: who owns what percentage, how decisions get made when you disagree, what happens if someone leaves in year one versus year three, who gets the IP if the studio dissolves. A startup lawyer, or a service built for founder agreements, will handle this properly. Cheap templates exist, but this is the document you will rely on when things go wrong.
 
 Open a dedicated business bank account. Mercury is free and works well for indie studios. Relay is another solid option. Mixing personal and business finances is how you create an audit nightmare and also how you accidentally pierce your liability protection.
 
-Tax stuff: if you're in the U.S. and you're making any money, you're paying quarterly estimated taxes. Miss those and you'll owe penalties on top of what you already owe. Set aside a fixed share of every payment you receive, often 25 to 30%, in a separate savings account and pretend that money doesn't exist. Your accountant can tell you the right figure.
+Tax stuff: if you're in the U.S. and you're making any money, you're paying quarterly estimated taxes. Miss those and you'll owe penalties on top of what you already owe. Set aside a fixed share of every payment you receive in a separate savings account, using 25 to 30% as a rough planning assumption, and pretend that money doesn't exist. Your accountant can tell you the right figure.
 
 ## Structuring Ownership and Roles Before You Need To
 
 The co-founder conversation that goes worst is the one that never happens until it is too late. Two developers start a studio, never talk about equity, never talk about what "equal partners" means operationally, and then one of them is doing 80% of the production work while the other is "busy with other things." By month six there's resentment. By month twelve there's a lawyer.
 
-Here's a sensible approach: start with a conversation about contribution rather than ownership. Who's bringing what, when, and for how long? Sweat equity is real but it needs to be defined. Vesting schedules on founder equity (typically four years with a one-year cliff) are standard in tech startups for a reason, and they apply to games too.
+Here's a sensible approach: start with a conversation about contribution rather than ownership. Who's bringing what, when, and for how long? Sweat equity is real but it needs to be defined. Vesting schedules on founder equity are standard in tech startups for a reason, and they apply to games too. Ask your lawyer which schedule fits your team.
 
 For solo founders, this is simpler, but you still need to decide whether you're bringing on contractors, revenue-share partners, or employees, and what the paperwork looks like for each. Contractors require 1099s in the U.S. Revenue share agreements need to be in writing with clear definitions of what "revenue" actually means (gross? net? after platform fees? after what costs?).
 
@@ -68,9 +68,9 @@ The first game you ship matters more than the second or third. Not because it ne
 
 Scope is the single most reliable predictor of whether an indie studio makes it to a second project. Not talent. Not funding. Scope. A studio with three people who ship a tight $8 puzzle game in fourteen months will outlast a studio of five people who spend three years on an RPG that never makes it out of pre-production.
 
-Take your honest estimated timeline and double it. Take your honest estimated budget and add 40%. If you can still say yes to the project at those inflated numbers, you have a shot. If the only way the project makes sense is if everything goes perfectly, you're already in trouble.
+As a rule of thumb, double your honest estimated timeline and add 40% to your honest estimated budget. If you can still say yes to the project at those inflated numbers, you have a shot. If the only way the project makes sense is if everything goes perfectly, you're already in trouble.
 
-Platform choice matters early. PC via Steam is still the most accessible entry point for most indie studios. [Steam Direct](/posts/how-to-get-your-game-on-steam/) costs $100 per game, the revenue split is 70/30 until you hit $10M in sales, and the audience is large enough that even a modest game can find buyers if it has a clear identity. Mobile is a different business entirely, closer to performance marketing than game development, and most first studios should steer away from it unless they have explicit experience there. Console ports are worth thinking about but they're not a day-one decision.
+Platform choice matters early. PC via Steam is still the most accessible entry point for most indie studios. [Steam Direct](/posts/how-to-get-your-game-on-steam/) costs [$100 per game](https://partner.steamgames.com/steamdirect/), the revenue split is 70/30 until you hit $10M in sales, and the audience is large enough that even a modest game can find buyers if it has a clear identity. Mobile is a different business entirely, closer to performance marketing than game development, and most first studios should steer away from it unless they have explicit experience there. Console ports are worth thinking about but they're not a day-one decision.
 
 Pick a genre with a proven audience and a gap you can fill. This isn't selling out. It's product thinking. "Cozy farming sim with base-building" is specific enough to market. "A unique experience that blends many genres" is not a game description, it's a warning sign.
 
@@ -100,14 +100,21 @@ Most indie studios don't fail because the game was bad. They fail because they r
 
 The financial model for a first-time indie studio is usually one of three things: self-funded (savings, part-time day jobs, low burn rate), revenue from contract work alongside original IP development, or a publishing deal. Each has real tradeoffs.
 
-Self-funded is the most common and the hardest. Your runway is your personal savings minus your monthly burn. If you and a co-founder are both working part-time on this while keeping day jobs, your burn might be $1,000/month for software licenses and assets. If you've both quit your jobs to go full-time, you're burning $8,000-15,000/month just on living expenses depending on where you live. Know this number. Write it down.
+Self-funded is the most common and the hardest. Your runway is your personal savings minus your monthly burn. If you and a co-founder are both working part-time on this while keeping day jobs, your burn might be around $1,000/month for software licenses and assets, as a starting point. If you've both quit your jobs to go full-time, living expenses will dominate, and $8,000-15,000/month is a rough planning assumption that varies widely depending on where you live. Know this number. Write it down.
 
 Contract work, meaning paid work-for-hire on other games or adjacent projects, is how a lot of studios stay alive between original titles. It's not glamorous but it's real money. The risk is scope creep on the contract side eating into your IP development time. Some studios find the contract work keeps the lights on so well that they never ship their own game. If you go this route, ring-fence your IP development time and treat it as non-negotiable.
 
 Publishing deals give you an advance, which is really a recoupable loan against future royalties, plus marketing support and sometimes platform relationships. Publishers vary considerably in deal terms, and advances depend on the project, the team's track record and the publisher's needs, with recoupment before you see royalties. For how recoupment math works, see [how indie games make money](/posts/how-do-indie-games-make-money/). Read any publishing contract carefully. The IP reversion clauses matter most.
 
-Wishlist building on Steam should start the moment your game's concept is solid enough to show. Not when you're close to launch. The algorithm rewards wishlists at launch, and the time to build that audience is during development. Steam Next Fest (happens twice a year) is genuinely valuable for demo exposure if your game is far enough along.
+Wishlist building on Steam should start the moment your game's concept is solid enough to show. Not when you're close to launch. The algorithm rewards wishlists at launch, and the time to build that audience is during development. Steam Next Fest (Valve's 2026 calendar lists [editions in February, June and October](https://steamcommunity.com/groups/steamworks/announcements/detail/493837645658461608)) is genuinely valuable for demo exposure if your game is far enough along.
 
 ---
 
 Starting a studio is a production problem before it's a creative one. Get the foundation right, scope ruthlessly, and ship something you can learn from. The studios that succeed aren't always the most talented ones. They are the ones that keep moving.
+
+## Sources
+
+- [Steamworks Partner Program (Steam Direct)](https://partner.steamgames.com/steamdirect/): Valve's $100 per product Steam Direct fee.
+- [New Revenue Share Tiers and other updates to the Steam Distribution Agreement](https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838): Valve's revenue share changes to 75/25 beyond $10M per game.
+- [Announcing the Steam events scheduled in the 2nd half of 2026](https://steamcommunity.com/groups/steamworks/announcements/detail/493837645658461608): Next Fest editions in February, June and October 2026.
+- [Companies House to double incorporation fee from £50 to £100](https://www.smeweb.com/companies-house-to-double-incorporation-fee-from-50-to-100/): UK digital incorporation fee rose to £100 on 1 February 2026.

@@ -23,7 +23,7 @@ faqs:
    a: "Unclear ownership. When two projects share a producer and something goes wrong, both teams assume the other project got the attention. Document your ownership model explicitly. Who owns what decision, on which project, and what requires your escalation. Ambiguity at the producer level spreads into every team below it."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're staring at three different project boards, each one representing a game in active development. Team A needs a sprint review. Team B's lead just flagged a critical blocker. Team C is two weeks from a publisher milestone and someone just quit. This is multi-title production, and if nobody warned you it would feel like this, you're not alone.
 
@@ -82,11 +82,17 @@ When you get a Slack saying "we need to talk about the combat system," that's no
 If you want to go deeper on the systems side:
 
 - **"[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell** won't teach you production directly, but it builds the design literacy that makes you a better partner across titles.
-- **"[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)" by Clinton Keith** is the closest thing to a textbook for this environment. Practical and honest.
-- **Project Management Professional (PMP) certification** or, more specifically for games, **the PMI-ACP** track covers portfolio management concepts that transfer well.
+- **"[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)" by Clinton Keith** is the closest thing to a textbook for this environment. Practical and honest. The second edition adds [a section on large-scale Agile and live games](https://www.pearson.com/en-us/subject-catalog/p/Keith-Agile-Game-Development-Build-Play-Repeat-2nd-Edition/P200000000362?view=educator).
+- **Project Management Professional (PMP) certification** or, more specifically for agile game teams, **the [PMI-ACP](https://www.pmi.org/certifications/agile-acp)** track. PMI says it covers methodologies including Scrum, Lean and Kanban, which transfer well to game production.
 - **MasterClass on Game Design by Will Wright** gives you design context that helps you ask smarter scope questions.
-- **GDC Vault** has multiple sessions on production at scale. Free, searchable by topic.
+- **GDC Vault** hosts [thousands of recorded GDC sessions, with some free and others limited to subscribers](https://gdconf.com/article/head-to-gdc-vault-to-watch-thousands-of-gdc-sessions/). Search by topic to find talks on production at scale.
 
 ---
 
 Multi-title production doesn't have to be controlled chaos. It's a learnable discipline built on systems, clear communication, and the willingness to say "that's not a P1" out loud, even when people wish it were. Start with the portfolio view. Protect your shared resources. Build the deputy relationships before you need them. The teams depending on you deserve a producer who can see the whole board, not just the loudest square on it.
+
+## Sources
+
+- [Head to GDC Vault to Watch Thousands of GDC Sessions](https://gdconf.com/article/head-to-gdc-vault-to-watch-thousands-of-gdc-sessions/): GDC Vault has thousands of sessions, some free, others subscriber-only.
+- [Agile Certified Practitioner (PMI-ACP) Certification](https://www.pmi.org/certifications/agile-acp): PMI-ACP covers Scrum, Lean, Kanban and other agile methodologies.
+- [Agile Game Development: Build, Play, Repeat, 2nd edition (Pearson)](https://www.pearson.com/en-us/subject-catalog/p/Keith-Agile-Game-Development-Build-Play-Repeat-2nd-Edition/P200000000362?view=educator): Second edition adds large-scale Agile and live games coverage.

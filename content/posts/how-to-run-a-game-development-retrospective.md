@@ -27,7 +27,7 @@ faqs:
    a: "A retrospective is a recurring meeting, usually at the end of each sprint or milestone, focused on adjusting how the team works going forward. A post-mortem looks back at a whole project or release to document what went right and wrong. Both use similar techniques, but retros drive short-term process changes while post-mortems capture lessons for future projects."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 A game development retrospective is a time-boxed meeting where the team reviews how it worked during a sprint, milestone, or project, picks a few specific problems, and commits to owned action items. To run one well, build psychological safety first, keep it to 60 to 90 minutes, use a format like 4Ls, and track every action item in your project management tool. Too many retros end up as group therapy sessions where the team vents, someone fills a board with [sticky notes](https://www.amazon.com/s?k=sticky+notes+pack&tag=contentportfo-20), and nothing actually changes. The problem usually isn't the format. It's that producers treat retros as a ceremony to complete rather than a tool to use. A good retro can be the single most valuable hour of your sprint, and a bad one actively damages trust. Here's how to run one that does real work.
 
@@ -43,7 +43,7 @@ Before you choose a format or book a room, ask yourself honestly: does your team
 
 ## The Setup That Actually Matters
 
-Keep your retros time-boxed at 60 minutes for a two-week sprint. 90 minutes if you're closing out a full milestone. More than that and attention collapses. Schedule it within 48 hours of the sprint ending, not a week later when context has faded.
+The [Scrum Guide](https://scrumguides.org/scrum-guide.html) sets the sprint retrospective timebox at a maximum of three hours for a one-month sprint, so keep yours time-boxed at 60 minutes for a two-week sprint. 90 minutes if you're closing out a full milestone. More than that and attention collapses. Schedule it within 48 hours of the sprint ending, not a week later when context has faded.
 
 Get the right people in the room. For a small indie team that's everyone. For a larger project, run discipline-specific retros (design, engineering, art) and then a leads retro. Mixing 20 people into one session produces a handful of brave voices and a lot of nodding.
 
@@ -78,7 +78,7 @@ For most sprint-level game dev retros, **4Ls** is a good default. It forces more
 ## Running the Session Step by Step
 
 {{< ib "steps" >}}
-1. **Open with the Prime Directive (2 minutes).** Read it aloud: "Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand." This isn't fluff. It sets tone.
+1. **Open with the Prime Directive (2 minutes).** Read the Prime Directive written by Norm Kerth aloud: "Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand." This isn't fluff. It sets tone.
 
 2. **Individual reflection, silent writing (8 minutes).** Everyone adds cards to the board simultaneously. No talking. This prevents groupthink and gives introverts equal voice.
 
@@ -125,5 +125,10 @@ Morale tends to improve quickly when you do this consistently, not because the p
 - The Game Production Masterclass series on Udemy has solid content for producers new to agile ceremonies
 
 The teams that get the most out of retrospectives aren't the ones with the fanciest process. They're the ones where running a retro is treated as seriously as a sprint review or a milestone build. The ceremony matters less than the commitment: we are going to look honestly at how we work, and we're going to actually change something. One small, specific, owned action item per retro, applied consistently, compounds over the life of a project into something that genuinely ships better games.
+
+## Sources
+
+- [The 2020 Scrum Guide](https://scrumguides.org/scrum-guide.html): Sprint retrospective purpose and three-hour maximum for one-month sprints.
+- [GitHub - ParabolInc/parabol](https://github.com/parabolinc/parabol): Parabol retrospective features and Jira and GitHub integrations.
 
 *Photo: [Quyn Phạm](https://www.pexels.com/@quyn-ph-m-255082234) via Pexels*

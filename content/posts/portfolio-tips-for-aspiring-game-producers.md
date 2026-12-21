@@ -23,11 +23,11 @@ faqs:
    a: "Notion is genuinely good for this and costs nothing. It handles documents, embedded spreadsheets, links to build demos, and looks clean enough to share. If you want something more formal, a PDF sent via email still works fine. Don't overthink the tool."
  - q: "How do I show production skills if I've never been officially the producer on a project?"
    a: "Look at what you actually did. Did you run standups? Track tasks? Write a post-mortem? Coordinate with an audio contractor? Any of those is producer work. Retroactively document it clearly and own the contribution. A lot of people have been producing without the title. The portfolio is where you name it."
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 ---
 Almost every aspiring game producer has the same question, and few phrase it right. They ask "what should I put in my portfolio?" when the real question is "what does a hiring producer actually need to see before they'll trust me with a team and a budget?" Those are very different questions, and answering the second one changes everything about how you build your portfolio.
 
-Consider both sides of this. Candidates submit production portfolios cold to studios they badly want to work at, while the person reading is skimming fifty applications trying to find someone who actually understands what producing is. The portfolios that stand out are rarely the flashiest ones. They're the ones where a reader can see, in five minutes, that the person understands the job.
+Consider both sides of this. Candidates submit production portfolios cold to studios they badly want to work at, while the person reading is skimming a large stack of applications trying to find someone who actually understands what producing is. The portfolios that stand out are rarely the flashiest ones. They're the ones where a reader can see, in five minutes, that the person understands the job.
 
 ## What Producers Actually Do (and Why Your Portfolio Probably Misses It)
 
@@ -82,14 +82,20 @@ Skip the list of adjectives like "collaborative" and "detail-oriented". Show the
 
 ## The Networking Layer You Can't Skip
 
-Your portfolio doesn't get evaluated in a vacuum. It lands in someone's inbox, or it gets pulled up because someone you met at a conference remembered your name and searched for you. The production track is smaller than people think, and most mid-level and senior roles in studios don't get posted publicly at all.
+Your portfolio doesn't get evaluated in a vacuum. It lands in someone's inbox, or it gets pulled up because someone you met at a conference remembered your name and searched for you. The production track is smaller than people think, and, as a rough planning assumption, a meaningful share of mid-level and senior roles in studios are filled through referrals and never get posted publicly.
 
-Start showing up where producers talk. The Game Developers Conference is obvious, but it's also expensive. The hallway conversations at smaller regional events like Midwest GameFest or local IGDA chapter meetups are often more accessible and more useful. Discord communities matter too, specifically ones organized around game dev: the Game Dev League server is active, and the Indie Game Developers server has a production-specific channel worth lurking in.
+Start showing up where producers talk. The Game Developers Conference is obvious, but it's also expensive. The hallway conversations at smaller regional video game events or local IGDA chapter meetups are often more accessible and more useful. Discord communities matter too, specifically ones organized around game dev: the Game Dev League server is active, and the Indie Game Developers server has a production-specific channel worth lurking in.
 
 What to do right now: find three producers working at studios you respect, look at their LinkedIn or personal sites, and do the work of reading what they've written or said publicly. Then, if you have a genuine reason to reach out (not "can you review my portfolio please"), do it. A specific question about a project they shipped is a reasonable cold message. "Can you mentor me?" to a stranger is not.
 
 ---
 
 The producers who get hired are the ones who make it easy for a hiring manager to say yes. That means a portfolio that's specific, honest about process, and shows evidence of the actual job. Build that, and the rest follows.
+
+## Sources
+
+- [Join the Game Dev League Discord Server!](https://discord.com/invite/0TYNJfCU4DcqiMuD): Game Dev League is an active Discord community for game developers.
+- [Discord servers that game devs should join](https://accelerator.xsolla.com/blog/discord-servers-that-game-devs-should-join): Game Dev League is a general game dev server with social and jam channels.
+- [15 Discord Servers for Game Design and Development](https://gamedesignskills.com/game-design/discord-servers/): Discord servers for game dev career advice and portfolio feedback.
 
 *Photo: [Pew Nguyen](https://www.pexels.com/@nguyendesigner) via Pexels*

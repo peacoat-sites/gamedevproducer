@@ -23,7 +23,7 @@ faqs:
    a: "A few I regularly recommend: the Game Developers Conference (GDC) Vault has years of production talks available for free or cheap, and the project management content there is specifically game-industry-applicable. Coursera and LinkedIn Learning both have project management courses covering agile and scrum fundamentals that translate well to game dev. And if you want something structured, the Scrum.org Professional Scrum Master certification gives you a rigorous foundation in sprint-based planning that you can ada"
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You sat down on a Sunday with a fresh cup of coffee, opened a spreadsheet, and built out what looked like a perfectly reasonable development schedule. Six months to alpha. Three more to beta. Ship by the holidays. It felt good. Organized. Achievable. Then two months in, you're already three weeks behind, your lead programmer just told you the save system is "more complex than expected," and that holiday launch date is starting to feel like a joke you told at your own expense. If that sounds familiar, you're not alone. The problem almost never starts with laziness or incompetence. It starts with how the milestones were set in the first place. Realistic game dev milestones are defined by concrete deliverables with clear acceptance criteria, estimated from your team's own historical data, padded with a buffer at the milestone level, and reviewed for risk at the start of each one.
 
@@ -31,7 +31,7 @@ You sat down on a Sunday with a fresh cup of coffee, opened a spreadsheet, and b
 
 Most teams build schedules around how long they *want* things to take, not how long they actually will. There's a psychological pull toward optimism in creative work, and games are especially vulnerable to it because so much of the work is novel. You've never built *this* combat system before. You've never tuned *this* economy before. Every game is, in some meaningful sense, a prototype of itself.
 
-The research backs this up. Studies on planning fallacy, the cognitive bias identified by Kahneman and Tversky, show that people consistently underestimate task duration even when they have direct experience doing similar work. In software development, the "90% done" trap is infamous: the last 10% of a project regularly takes as long as the first 90%. Games have their own version of this. Polish, bug fixing, platform certification, and localization almost always blow estimates by 40 to 70 percent.
+The research backs this up. Research on the [planning fallacy](https://spsp.org/news-center/character-context-blog/planning-fallacy-inside-view), a bias named by Kahneman and Tversky in 1979, describes people underestimating how long a task will take even though they know similar tasks took much longer in the past. In software development, the "90% done" trap is infamous. The [ninety-ninety rule](https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule), attributed to Tom Cargill of Bell Labs, jokes that the remaining 10 percent of the code accounts for another 90 percent of the development time. Games have their own version of this. Polish, bug fixing, platform certification, and localization are common places for estimates to blow out, so as a rough planning assumption they deserve extra margin.
 
 You might wonder: is the answer just to pad everything? Add 50% to every estimate and call it done? Not quite. Padding without structure just delays the reckoning. You need a different foundation.
 
@@ -49,17 +49,17 @@ For indie teams, write milestone definitions in a shared doc (Notion and Conflue
 
 ## Use Historical Data, Even If You Don't Have Much
 
-| Estimation Multiplier | When To Use | Applied To |
+| Estimation Multiplier (rough planning assumption) | When To Use | Applied To |
 | --- | --- | --- |
 | 1.5x | Work your team has done before | Familiar task estimates |
 | 2.5x | Genuinely new work | Novel or first-time tasks |
 | +15-20% | Buffer at milestone level | Overall milestone timeline |
 
-Your best predictor of how long something takes is how long similar things took you before. The problem is most indie teams don't track this. When it's time to estimate, they're guessing from nothing.
+Your best predictor of how long something takes is how long similar things took you before. [This overview of the planning fallacy](https://arxiv.org/pdf/2202.00125) describes Kahneman and Tversky's point that people focus on the specifics of the current problem instead of the distribution of outcomes in similar cases. The problem is most indie teams don't track this. When it's time to estimate, they're guessing from nothing.
 
 Start now, even mid-project. Jira, Shortcut (formerly Clubhouse), or a simple Airtable base can capture how long tasks actually take versus your estimates. After two or three sprints of honest tracking, you'll see your team's velocity. You'll also spot where you consistently underestimate, and it's almost always the same: audio implementation, UI polish, anything involving third-party APIs or platform SDKs.
 
-If you're starting fresh with no data, try this heuristic. Take your first instinct on a task, multiply it by 1.5 for work your team has done before, and by 2.5 for genuinely new work. Then add a 15 to 20 percent buffer at the milestone level, not the task level. This sounds aggressive. It's usually still optimistic.
+If you're starting fresh with no data, try this heuristic. As a rule of thumb, take your first instinct on a task, multiply it by 1.5 for work your team has done before, and by 2.5 for genuinely new work. Then add a 15 to 20 percent buffer at the milestone level, not the task level. Replace these numbers with your own tracked data as soon as you have it. This sounds aggressive, but it may still prove optimistic for novel work.
 
 *Ship It* by Jared Richardson and William Gwaltney and *The Art of Agile Development* by James Shore are solid for velocity-based estimation. For games specifically, *Game Development Essentials: Game Project Management* by John Hight and Jeannie Novak translates these concepts to our industry directly.
 
@@ -79,7 +79,7 @@ Here's a framework that works:
 
 **Step 5: When a risk materializes, update the milestone definition immediately.** Don't pretend the timeline is still valid. Adjust visibly, communicate the change, explain the reasoning. Stakeholders handle schedule changes far better than silence followed by a missed date.
 
-This takes maybe two hours per milestone cycle. It saves weeks. Teams that skip it tend to spend those weeks in panic mode, which costs far more than two hours ever would.
+As a starting point, this takes about two hours per milestone cycle, which is small next to the schedule slips it can help catch early. Teams that skip it tend to spend those weeks in panic mode, which costs far more than two hours ever would.
 
 ## The Milestone Types That Actually Work for Game Dev
 
@@ -111,3 +111,9 @@ For community communication, apply the same principle. "We're targeting Q3" is a
 ---
 
 Setting realistic milestones isn't about being pessimistic or lowering your ambitions. It's about building the kind of schedule that actually gets you to ship, with your team intact and your players getting the game they were promised. The goal was never the milestone. The goal was always the game. Get the milestones right, and you give the game a real chance.
+
+## Sources
+
+- [The Planning Fallacy: An Inside View (SPSP)](https://spsp.org/news-center/character-context-blog/planning-fallacy-inside-view): Planning fallacy named by Kahneman and Tversky in 1979; underestimation persists.
+- [Top Ten Behavioral Biases in Project Management: An Overview](https://arxiv.org/pdf/2202.00125): Inside view versus distribution of outcomes in similar cases.
+- [Ninety-ninety rule](https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule): Cargill's aphorism on the last 10 percent taking 90 percent of time.

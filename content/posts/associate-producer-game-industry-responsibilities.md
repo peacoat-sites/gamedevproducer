@@ -1,7 +1,7 @@
 ---
 title: "What Does an Associate Producer Do in Games? Career Path"
 date: 2026-07-13T11:33:46.906442+00:00
-lastmod: 2026-12-10
+lastmod: 2026-12-21T19:00:00Z
 draft: false
 description: "An associate producer in games tracks schedules and reports risk to senior producers. See a realistic week and how the role changes by studio type."
 image: "/img/heroes/933245.jpg"
@@ -81,12 +81,19 @@ Two habits compound. First, make risk discussable: a short weekly review where l
 
 ## Tools and reading
 
-Jira remains the default at mid-size and large studios, Notion is common at smaller ones, and Autodesk Flow Production Tracking (formerly ShotGrid) is widespread where asset pipelines are heavy. Fluency in all three makes you more hireable.
+Jira is common at mid-size and large studios, and production teams there often pair it with Confluence, as in [an Atlassian case study of a Sega studio's production team](https://www.atlassian.com/blog/archives/game_development_software_tools_sega_20100430d$). Notion is common at smaller ones. [Autodesk Flow Production Tracking (formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview) is a production management and review toolset for VFX, animation and games teams, which makes it a fit where asset pipelines are heavy. Fluency in all three makes you more hireable.
 
-Three books earn their place: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)* by Jesse Schell for design fundamentals; *Slack* by Tom DeMarco, which explains why slack in a schedule is how functional teams survive rather than a sign of dishonest estimates; and *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* by Clinton Keith, the closest thing the industry has to a production field manual. The GDC Vault's postmortems are also worth time, because they show how real projects went wrong.
+Three books earn their place: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell&tag=contentportfo-20)* by Jesse Schell for design fundamentals; *Slack* by Tom DeMarco, which explains why slack in a schedule is how functional teams survive rather than a sign of dishonest estimates; and *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* by Clinton Keith, the closest thing the industry has to a production field manual. The [GDC Vault's postmortems](https://www.gdcvault.com/play/1024403) are also worth time, because they cover what went well and what went poorly on real projects.
 
 ## What comes next
 
 The step from AP to producer comes when you can run a process end to end, own a milestone, and represent your team's risks to leadership without being prompted. For what that transition involves, read [associate producer to producer: how to level up](/posts/game-producer-career-path-from-associate-to-executive/), and for the long view, [the game producer career path from associate to executive](/posts/game-producer-career-path-from-associate-to-executive/).
+
+## Sources
+
+- [Autodesk Flow Production Tracking (Formerly ShotGrid)](https://www.autodesk.com/products/flow-production-tracking/overview): Tool is a production management toolset for VFX, animation and games teams.
+- [ShotGrid Rebrand: Frequently Asked Questions](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html): ShotGrid was renamed Autodesk Flow Production Tracking on March 26, 2024.
+- [(Case Study) Sega On Game Development Software - Work Life by Atlassian](https://www.atlassian.com/blog/archives/game_development_software_tools_sega_20100430d$): Game studio production team uses Jira and Confluence for task tracking.
+- [GDC Vault - Micro-Postmortems](https://www.gdcvault.com/play/1024403): GDC Vault postmortems cover what went well and poorly in development.
 
 *Photo: [Karol D](https://www.pexels.com/@karoldach) via Pexels*

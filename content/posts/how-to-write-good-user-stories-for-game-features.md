@@ -27,13 +27,13 @@ faqs:
     a: "The standard format is \"As a [type of player], I want [some goal] so that [some reason].\" For games, the \"so that\" clause should describe the player experience you are aiming for, not just the function. That clause is where designers, engineers, and QA find out why the feature matters."
   - q: "What makes a user story good for a game?"
     a: "A good game user story names a specific player type, states a goal, and gives a reason tied to how the player should feel or behave. It is small enough to build and test, and it comes with acceptance criteria covering function, player experience, and edge cases. If the story only restates the feature name, it is not doing its job."
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 Most user stories written for game features are useless. Not because the format is wrong, but because whoever wrote them forgot that games are fundamentally about *feeling something*, and they wrote requirements instead.
 
 Here's what that looks like. Plenty of teams write stories like this: "As a player, I want a save system so that I can save my game." Does that tell your engineer anything meaningful? Does it tell your designer what matters? Does it tell QA what to test against? No. It tells everyone exactly what they already knew.
 
-The user story format comes from software development, and it works brilliantly for transactional software, the kind where users have tasks they want to complete. Games aren't that. Games are experiences with tasks nested inside them. That distinction is everything, and getting it right is what separates a backlog that actually helps your team ship from one that just makes your Jira board look busy.
+The [user story format](https://www.atlassian.com/agile/project-management/user-stories) comes from agile software development, and it works brilliantly for transactional software, the kind where users have tasks they want to complete. Games aren't that. Games are experiences with tasks nested inside them. That distinction is everything, and getting it right is what separates a backlog that actually helps your team ship from one that just makes your Jira board look busy.
 
 ## The Format Is Just the Frame
 
@@ -75,10 +75,17 @@ That's a story you can build, QA, and close. The vague version just generates me
 
 Vertical slicing gets preached constantly in agile circles, and it's correct, but in game development it requires a specific kind of discipline. You want each story to be shippable in isolation, but game systems don't always cooperate.
 
-A workable approach is to distinguish between a **feature story** (the full intended experience) and **slice stories** (the incremental builds toward it). The feature story lives in the backlog as the north star. The slice stories are what actually get pointed and scheduled. Your sprint board should be slice stories. Your product backlog should hold both.
+A workable approach is to distinguish between a **feature story** (the full intended experience) and **slice stories** (the incremental builds toward it). The feature story lives in the backlog as the north star. The slice stories are what actually get pointed and scheduled. Your sprint board should be slice stories. Your [product backlog](https://scrumguides.org/scrum-guide.html), the ordered list of what is needed to improve the product, should hold both.
 
 For something like a crafting system, your feature story might be: "As an exploration-focused player, I want to combine found materials into useful items so that I feel like my scavenging has tangible, creative payoff." Your slice stories might start with basic recipe lookup with hardcoded outputs, then dynamic ingredient substitution, then the discovery mechanic that lets players find new recipes organically. Each slice is testable. None of them are confused for the finished thing.
 
-Linear, Shortcut (formerly Clubhouse), and Notion all handle this differently. Shortcut's Epic/Story/Task hierarchy maps onto this approach pretty cleanly if you're willing to be disciplined about which level each item lives at.
+Linear, Shortcut (formerly Clubhouse), and Notion all handle this differently. In Shortcut, [Epics are collections of Stories and Stories can be broken into Sub-tasks](https://www.shortcut.com/help/getting-started/quick-start/), which maps onto this approach pretty cleanly if you're willing to be disciplined about which level each item lives at. Atlassian describes [epics as large bodies of work broken into smaller user stories for incremental delivery](https://www.atlassian.com/agile/project-management/epics), which is the same idea as a feature story with slice stories.
+
+## Sources
+
+- [User Stories With Examples and a Template (Atlassian)](https://www.atlassian.com/agile/project-management/user-stories): User stories as a core part of agile software development.
+- [Agile epics: definition, examples, and templates (Atlassian)](https://www.atlassian.com/agile/project-management/epics): Epics are broken into smaller user stories for incremental delivery.
+- [Scrum Guide](https://scrumguides.org/scrum-guide.html): Product Backlog definition and Definition of Done.
+- [Quick Start (Shortcut Help Center)](https://www.shortcut.com/help/getting-started/quick-start/): Shortcut hierarchy of Stories, Sub-tasks, Epics and Objectives.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

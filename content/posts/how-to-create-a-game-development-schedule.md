@@ -31,7 +31,7 @@ faqs:
    a: "Start top-down: set your ship date or funding runway, benchmark scope against similar games from teams of similar size, and define phase gates. Then size features, convert them to time ranges, and map them to people to see what your team can actually deliver. Your time estimate and team size together drive the budget, so a vertical slice is useful for checking both before you commit to the full production plan."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T18:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 Most game development schedules are wrong the moment you finish writing them. Not slightly off: games routinely ship well past their original internal estimates, at good studios as well as bad ones. It is easy to mistake this for a discipline problem, a planning problem, or a "we just need better tools" problem. The underlying problem is a fundamental misunderstanding of what a game development schedule is supposed to do. To create one that holds up, start with the big shape of the project (ship date, scope benchmarks, phase gates), break work into features, size them as time ranges, plot them against milestones, and build buffer in at each gate. The sections below walk through each step.
 
@@ -55,9 +55,9 @@ Before you open Jira or Hansoft or whatever tool you're using, you need to rough
 
 Start with three anchor points:
 
-**Your ship date (or funding runway).** Work backward from this. If you have 18 months of runway, you do not have 18 months to develop the game. You need 2-3 months of buffer for submission, certification, marketing asset delivery, and the inevitable crunch that happens when you think you're done but aren't.
+**Your ship date (or funding runway).** Work backward from this. If you have 18 months of runway, you do not have 18 months to develop the game. As a rough planning assumption, set aside 2-3 months of buffer for submission, certification, marketing asset delivery, and the inevitable crunch that happens when you think you're done but aren't.
 
-**Your genre and scope benchmarks.** Look at games similar to yours made by teams of similar size. How long did they actually take, not their announced schedule, but the real timeline? For a 2-4 person indie team, a polished single-mechanic mobile game might be 8-12 months. A narrative RPG with 6 hours of content from a team of 10 might be 2-3 years. If your internal estimate is half the industry benchmark for your scope, someone is lying to themselves.
+**Your genre and scope benchmarks.** Look at games similar to yours made by teams of similar size. How long did they actually take, not their announced schedule, but the real timeline? As rough planning assumptions, a polished single-mechanic mobile game from a 2-4 person indie team might take 8-12 months, and a narrative RPG with 6 hours of content from a team of 10 might take 2-3 years. If your internal estimate is half the industry benchmark for your scope, someone is lying to themselves.
 
 **Your phase gates.** Broadly: pre-production, production, alpha, beta, gold. These mean different things at different studios, so define them explicitly for your project. "Alpha" can mean "all features in but rough" at one studio and "content complete" at another. Write it down. Make everyone agree.
 
@@ -76,10 +76,10 @@ Start at the feature level: "Enemy AI patrol behavior," "main menu and settings 
 S, M, L, XL. This is fast, low-friction estimation. Get your leads in a room (or a call) and size each feature together. Disagreements here are gold, they surface misaligned assumptions early.
 
 **Step 3: Convert sizes to time ranges, not point values.**
-An S item might be 1-3 days. M is 3-8 days. L is 1-3 weeks. XL is 3-6 weeks. If something is bigger than XL, break it down further. You don't have enough clarity on it yet to schedule it.
+As a rule of thumb, an S item might be 1-3 days, M 3-8 days, L 1-3 weeks and XL 3-6 weeks. Adjust the ranges to your own team. If something is bigger than XL, break it down further. You don't have enough clarity on it yet to schedule it.
 
 **Step 4: Add a complexity multiplier.**
-For anything involving new tech, untested design concepts, or external dependencies (voice recording, outsource partners, platform certification), multiply your estimate by 1.5-2x. This isn't pessimism. It's pattern recognition.
+For anything involving new tech, untested design concepts, or external dependencies (voice recording, outsource partners, platform certification), multiply your estimate by 1.5-2x as a starting point. This isn't pessimism. It's pattern recognition.
 
 **Step 5: Plot features against milestones, not calendar dates.**
 Assign features to milestones (pre-production complete, vertical slice, alpha) before you assign them to weeks. This way, if a milestone slips, you can see what moves with it rather than just watching dates cascade.
@@ -88,7 +88,7 @@ Assign features to milestones (pre-production complete, vertical slice, alpha) b
 Map features to people and check for overloads. One artist can't simultaneously own environment art, UI, and VFX for the same milestone. This sounds obvious. You'd be amazed how often it happens.
 
 **Step 7: Build in explicit buffer at the milestone level.**
-At least 15-20% buffer time before each major milestone. Not padding every individual task, that creates slack that gets filled with scope creep. Buffer at the gate level, where you can protect and manage it deliberately.
+As a rough guide, hold 15-20% buffer time before each major milestone. Not padding every individual task, that creates slack that gets filled with scope creep. Buffer at the gate level, where you can protect and manage it deliberately.
 
 ## Build a Feature Budget for Each Phase, Not One Buffer at the End
 
@@ -123,7 +123,7 @@ Let's talk tools, because producers always want to know what to use.
 | **Trello** | Very small teams, early pre-production | Falls apart fast above 4-5 people or complex schedules |
 | **Spreadsheets (Sheets/Excel)** | Fast top-level milestone planning, reporting to execs | Doesn't scale, version control nightmare |
 
-My honest take: for teams under 8 people, a well-maintained spreadsheet combined with Trello or Notion gets you 80% of the way there. For teams above 15, you need something like Jira or Hansoft because the coordination cost of informal systems starts eating everyone's time.
+My honest take: for teams under 8 people, a well-maintained spreadsheet combined with Trello or Notion gets you most of the way there. For teams above 15, you need something like Jira or Hansoft because the coordination cost of informal systems starts eating everyone's time.
 
 If you want to go deeper on production methodology, a book worth starting with is *Game Production Toolbox* by Heather Maxwell Chandler. It's dense and practical, not theoretical. Clinton Keith's *[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith&tag=contentportfo-20)* is also worth reading if you want to understand how to actually adapt Scrum and Kanban to game teams, which is different from adapting it to software teams in ways that matter.
 
@@ -135,9 +135,9 @@ Building the schedule is the easy part. Maintaining it is where most producers b
 
 Weekly actuals tracking makes the biggest difference. Every week, each feature lead reports what was completed, what's in progress, and what's blocked. Don't ask what percentage done something is, because percentage complete is a lie people tell themselves. Ask one question: is this feature shippable right now? If yes, it's done. If no, it's not done. Binary.
 
-When actuals diverge from plan by more than 10-15% two weeks running, don't wait. You have three choices: cut scope, add time, or add resources (which often adds time, as Brooks' Law famously points out). There is no fourth option where you "make up the time." Game teams rarely make up significant time. They almost always make it up with crunch, which costs you quality, team health, and future velocity.
+As a rough trigger, when actuals diverge from plan by more than 10-15% two weeks running, don't wait. You have three choices: cut scope, add time, or add resources (which often adds time, as [Brooks's Law](https://en.wikipedia.org/wiki/Brooks's_law) points out). There is no fourth option where you "make up the time." Game teams rarely make up significant time. They almost always make it up with crunch, which costs you quality, team health, and future velocity.
 
-The evidence on crunch points the same way. Evan Robinson's widely cited 2005 IGDA paper, "Why Crunch Mode Doesn't Work: Six Lessons," pulls together decades of research showing that extended overtime buys a short burst of output, then productivity and quality fall, often wiping out the gain within weeks. The human cost is real. Sustainable pace isn't a soft concept. It's a schedule integrity concept.
+The evidence on crunch points the same way. Evan Robinson's widely cited 2005 [IGDA paper, "Why Crunch Mode Doesn't Work: Six Lessons"](https://igda.org/resources-archive/why-crunch-mode-doesnt-work-six-lessons-2005/), notes that crunch can raise output over the short term but, used long-term, slows development and creates more bugs than 40-hour weeks. The IGDA's [summary of the paper](https://igda.org/news-archive/igda-statement-on-cdpr-mandatory-overtime/) says productivity drops as soon as overtime starts, and at approximately eight 60-hour weeks the total work done equals eight 40-hour weeks. The human cost is real. Sustainable pace isn't a soft concept. It's a schedule integrity concept.
 
 Reschedule early and visibly. The studios that handle this best have a culture where re-estimating is normal and expected, not a sign of failure. The studios with the worst crunch cultures tend to be the ones where acknowledging schedule risk feels career-threatening.
 
@@ -179,6 +179,13 @@ Here's the thing most new producers don't realize: the time you invest in pre-pr
 
 A good vertical slice solves this. Not a vertical slice as a demo for investors (though it can serve that purpose), but a vertical slice as a production reality check. One level, fully representative of all your art, design, and tech systems. Time how long it actually took. Use that data to extrapolate your full production schedule. This is one of the most accurate scheduling methods for games, because it's based on real measured velocity rather than theoretical estimates.
 
-It is common for a vertical slice to show that the original production estimate was off not by 10 or 20 percent but by much more. Better to know that at month 3 than month 12.
+It is common for a vertical slice to show that the original production estimate was off by far more than the team expected. Better to know that at month 3 than month 12.
 
 Getting a game development schedule right isn't about finding the perfect template or the best tool. It's about building a system where you learn fast, communicate clearly, and make scope and timeline decisions based on what's actually happening rather than what you hoped would happen. The schedule is never going to be perfectly accurate. The goal is for it to be useful.
+
+## Sources
+
+- [Why Crunch Mode Doesn't Work: Six Lessons (2005)](https://igda.org/resources-archive/why-crunch-mode-doesnt-work-six-lessons-2005/): Robinson paper: long-term crunch slows development and adds bugs versus 40-hour weeks.
+- [IGDA Statement on CDPR Mandatory Overtime](https://igda.org/news-archive/igda-statement-on-cdpr-mandatory-overtime/): IGDA summary: eight 60-hour weeks equal eight 40-hour weeks in total output.
+- [Crunch, Unsustainable Work, and Management Abuse Definitions and Standards](https://igda.org/resourcelibrary/crunch-unsustainable-work-and-management-abuse-definitions-and-standards/): IGDA: output maximized near a 40-hour week; overwork reduces decision making.
+- [Brooks's law](https://en.wikipedia.org/wiki/Brooks's_law): Adding manpower to a late software project makes it later.

@@ -23,17 +23,17 @@ faqs:
    a: "Track completed story points per sprint and average over at least 6 sprints before you trust the number for forecasting. Earlier than that, you're averaging noise. Also track carryover points separately. A team that completes 40 points but carries 15 into the next sprint doesn't have 40-point velocity. They have a carryover problem disguised by a velocity number."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're three sprints into your new project, the board looks clean, velocity feels steady, and then a senior animator drops a task that reads "character rig polish" estimated at 3 points. Two weeks later it's still open, now flagged at 11 points, and the feature it was blocking has slipped. Nobody lied. Nobody was lazy. The estimate was just wrong in a way nobody caught during planning. That's not an execution problem. That's a sprint planning problem.
 
-Sprint planning for a game development team is a short meeting where the team agrees on what it can finish in the next sprint, usually one to two weeks, based on real capacity, mapped dependencies, and flagged risks. It breaks differently than it does in software. The work is more ambiguous, the dependencies are weirder, and the creative unpredictability is real. It's tempting to assume that standard Scrum planning is basically fine with a few tweaks. That assumption tends to cost game teams more than they expect.
+Sprint planning for a game development team is a short meeting where the team agrees on what it can finish in the next sprint, usually one to two weeks (the [Scrum Guide](https://scrumguides.org/scrum-guide.html) sets a maximum of one month), based on real capacity, mapped dependencies, and flagged risks. It breaks differently than it does in software. The work is more ambiguous, the dependencies are weirder, and the creative unpredictability is real. It's tempting to assume that standard Scrum planning is basically fine with a few tweaks. That assumption tends to cost game teams more than they expect.
 
 ## Why Standard Sprint Planning Falls Apart for Game Dev
 
 Most Scrum literature was written by and for software engineers building defined systems. The inputs are clear, the outputs are testable, and "done" means the same thing to everyone in the room. Game development has art, design, narrative, engineering, and audio all colliding inside the same sprint. A gameplay feature isn't done when the code ships. It's done when it feels right, and "feels right" is a moving target that shifts every time a creative director looks at it.
 
-The research here is mixed on exactly how much creative variance adds to schedule overrun. The pattern is still consistent. Teams that apply Scrum verbatim without adapting it to creative work tend to suffer higher [mid-sprint scope change](/posts/scope-creep-prevention-in-game-development/) and more carryover than teams that build their planning sessions around that creative unpredictability upfront.
+How much creative variance adds to schedule overrun differs from team to team, but the risk is predictable. Teams that apply Scrum verbatim without adapting it to creative work tend to suffer higher [mid-sprint scope change](/posts/scope-creep-prevention-in-game-development/) and more carryover than teams that build their planning sessions around that creative unpredictability upfront.
 
 ## What Actually Goes Into a Game Dev Sprint Planning Session
 
@@ -41,7 +41,7 @@ Most teams treat sprint planning as a backlog grooming meeting that accidentally
 
 A well-run planning session for a game dev team has three distinct phases.
 
-**Phase 1: Capacity check.** Not just headcount. Actual available hours accounting for meetings, reviews, playtests, and the reality that creative workers don't sustain 8-hour deep work days. A 10-person team does not have 400 hours per 2-week sprint. Budget 60-70% of raw hours as a realistic ceiling until your team's actual velocity proves otherwise.
+**Phase 1: Capacity check.** Not just headcount. Actual available hours accounting for meetings, reviews, playtests, and the reality that creative workers don't sustain 8-hour deep work days. A 10-person team does not have 400 hours per 2-week sprint. As a rough planning assumption, budget 60-70% of raw hours as a realistic ceiling until your team's actual velocity proves otherwise.
 
 **Phase 2: Dependency mapping.** Before you commit a single task, trace the chain. If the environment artist can't texture a level until the level designer locks the blockout, and the level designer is waiting on a design review that's scheduled for day 9 of the sprint, you've already broken the sprint before it started. Tools like Jira's dependency tracking or even a simple physical board with string can expose these chains fast.
 
@@ -67,11 +67,11 @@ The better version can be estimated. It can be blocked or unblocked. It has a cl
 
 Sprint planning doesn't end at the planning meeting. What kills more sprints than estimation errors is uncontrolled mid-sprint additions from leadership. A creative director plays a build on day 6 and drops three new requests into the board. This isn't malicious. It's how creative people engage with their work.
 
-Build a formal swap protocol. New work in means old work out, with the same point weight, agreed by the team not just the producer. Document the swap in your project management tool so velocity data stays accurate. Jira, Shortcut (formerly Clubhouse) and HacknPlan all support this without much friction. HacknPlan is specifically built for games and handles this better than generic PM tools.
+Build a formal swap protocol. New work in means old work out, with the same point weight, agreed by the team not just the producer. Document the swap in your project management tool so velocity data stays accurate. Jira, Shortcut (formerly Clubhouse) and HacknPlan all support this without much friction. [HacknPlan](https://hacknplan.com/docs/introduction/what-is-hacknplan) is a project management tool made specifically for game development, which makes it a natural fit for tracking swaps.
 
 ## Books and Courses That Actually Help
 
-*[Agile Game Development](/posts/agile-game-development-what-actually-works-in-practice/)* by Clinton Keith is the closest thing the industry has to a canonical reference. Keith led agile adoption as a studio CTO before becoming a coach and trainer, and writes with real production credibility.
+*[Agile Game Development](/posts/agile-game-development-what-actually-works-in-practice/)* by Clinton Keith is the closest thing the industry has to a canonical reference. Keith worked as a studio CTO and director of product development, [introduced the video game industry to Agile practices, and now trains and coaches game teams](https://www.informit.com/authors/bio/2fa060ea-509a-46af-80a4-7f13a22db796), so he writes with real production credibility.
 
 For broader production fundamentals, *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* by Heather Maxwell Chandler covers planning and workflows for teams of every size.
 
@@ -80,3 +80,10 @@ On tools: Hack'n'Plan is worth a serious look for any team under 50 people. Jira
 ---
 
 The teams that ship on time and within scope usually aren't the ones with the best tools or the most disciplined Scrum adherence. They're the ones that take sprint planning seriously enough to adapt it to how game development actually works, run sessions with real discipline, and treat estimation not as a formality but as a risk conversation. That's the difference between a board that looks clean and a game that actually ships.
+
+## Sources
+
+- [Scrum Guide](https://scrumguides.org/scrum-guide.html): Sprints are fixed length, one month or less; planning timeboxes scale with sprint length.
+- [How Scrum Event Timeboxes make your Team More Effective](https://www.scrum.org/resources/blog/how-scrum-event-timeboxes-make-your-team-more-effective): A two-week sprint team might spend about two hours in planning.
+- [Clinton Keith (InformIT author bio)](https://www.informit.com/authors/bio/2fa060ea-509a-46af-80a4-7f13a22db796): Keith's CTO background, Agile introduction to games, and coaching work.
+- [What is HacknPlan? Documentation](https://hacknplan.com/docs/introduction/what-is-hacknplan): HacknPlan is a project management tool made for game development.

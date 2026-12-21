@@ -27,7 +27,7 @@ faqs:
    a: "A game producer plans and tracks the schedule, manages scope and budget, removes blockers for the team, and coordinates between art, design, engineering, and QA. They also communicate progress and risk to leadership and publishers. The exact mix varies by studio size and project stage."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T19:00:00Z
 ---
 You've spent ten years producing indie films. You know how to wrangle a crew, manage a shooting schedule, and sweet-talk a distributor into taking your finished product. Then someone offers you a senior producer role at a mid-sized game studio, and you think: "How different can it be?" 
 
@@ -41,7 +41,7 @@ A film producer's primary job is to get a project *made*. That means assembling 
 
 A game producer's job is closer to running a small software company inside a larger one. You're not just getting something made. You're coordinating continuous, iterative development across disciplines that often have conflicting priorities and working rhythms. If you want a grounded picture of what that actually looks like day to day, this breakdown of what a game producer actually does captures the breadth of the role. The scope is wider, the feedback loops are tighter, and the project rarely just "ends" cleanly.
 
-A game can ship and then enter two more years of live service updates. A film producer doesn't have an equivalent of a post-launch content patch.
+A game can ship and then enter years of live service updates. A film producer doesn't have an equivalent of a post-launch content patch.
 
 ## Creative Control and Collaboration Look Completely Different
 
@@ -79,7 +79,7 @@ Live service games add another layer. Revenue isn't a single theatrical release 
 
 Film production runs on a mature, standardized toolset. Call sheets, script breakdowns, script supervisor reports, standardized budget templates. These have been industry standard for decades. Move between productions and the tools look familiar.
 
-[Game production](/game-production-guide/) tooling is more fragmented and studio-specific. Some studios run Jira with custom workflows. Others use Hansoft, Shotgun, or elaborate Notion setups. Agile frameworks like Scrum and Kanban are common but applied inconsistently. Before you assume Scrum is the right choice, it's worth understanding when Kanban actually outperforms Scrum for game teams, because the answer isn't as obvious as most people assume.
+[Game production](/game-production-guide/) tooling is more fragmented and studio-specific. Some studios run Jira with custom workflows. Others use [P4 Plan (formerly Hansoft)](https://www.perforce.com/products/p4/p4-plan/whats-new-hansoft), [Autodesk Flow Production Tracking (formerly Shotgun and ShotGrid)](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html), or elaborate Notion setups. Agile frameworks like Scrum and Kanban are common but applied inconsistently. Before you assume Scrum is the right choice, it's worth understanding when Kanban actually outperforms Scrum for game teams, because the answer isn't as obvious as most people assume.
 
 The iterative nature of game development also means the process methodology matters enormously. Film has a locked script as its north star. Games don't. Features change. Systems get cut or redesigned based on playtesting feedback. A producer who is used to executing against a fixed plan will struggle when the plan is a living document.
 
@@ -111,20 +111,27 @@ If you're making the transition from film to game production (or just trying to 
 
 **Project management software:**
 - **Jira** is the default at most mid-to-large studios. Learn its workflow customization options, not just the basics.
-- **Hansoft** is common at larger studios and worth understanding if you're targeting AAA.
+- **P4 Plan**, which was previously called Hansoft, is a planning tool still used at some larger studios and worth understanding if you're targeting AAA.
 - **Notion** or **Linear** are popular at smaller indie teams where flexibility matters more than enterprise features.
 
 **Books:**
 - "[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)" by Jesse Schell gives game producers key context on what designers are actually trying to accomplish.
-- "Producing Games" by D.S. Cohen and Zack Manrique is one of the few books that directly addresses the producer role with practical detail.
+- Cohen and Sergio A. Bustamante II is one of the few books that directly addresses the producer role with practical detail.
 - "[Agile Game Development](https://www.amazon.com/s?k=agile+game+development+clinton+keith+book&tag=contentportfo-20)" by Clinton Keith is essential if you're working in any Scrum or Kanban environment.
 
 **Online courses:**
-- The Game Producer Masterclass courses available through platforms like Udemy and Coursera vary in quality, but focus on ones that teach scheduling, risk management, and milestone planning specifically.
+- Game production courses on platforms like Udemy and Coursera vary in quality, so focus on ones that teach scheduling, risk management, and milestone planning specifically.
 - IGDA (International Game Developers Association) offers professional development resources and community access that's genuinely useful for producers in transition.
 
 ---
 
 The gap between film production and game production is real, but it's not uncrossable. The skills that make a great film producer, clear communication, team leadership, financial fluency, conflict resolution, are all valuable in games. What changes is the context around those skills: more technical, more iterative, longer-term, and more organizationally complex. Go in with clear eyes about that gap, do the homework to close it, and the transition is genuinely achievable.
+
+## Sources
+
+- [What's New: P4 Plan](https://www.perforce.com/products/p4/p4-plan/whats-new-hansoft): Perforce states Hansoft is now P4 Plan.
+- [ShotGrid Rebrand: Frequently Asked Questions](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/2KsDSlB4vujU8fFgbHRc5T.html): Autodesk renamed ShotGrid to Flow Production Tracking on March 26, 2024.
+- [Producing Games (ScienceDirect)](https://www.sciencedirect.com/book/9780240810706/producing-games): Lists D.S. Cohen and Sergio A. Bustamante II as authors.
+- [Autodesk Flow Production Tracking and Flow Capture launch](https://adsknews.autodesk.com/en/news/flow-production-tracking-flow-capture/): Autodesk announcement of the ShotGrid rename to Flow Production Tracking.
 
 *Photo: [Donald Tong](https://www.pexels.com/@donaldtong94) via Pexels*
