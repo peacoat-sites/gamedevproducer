@@ -22,6 +22,18 @@ If you run a small team, this matters more than the argument about whether AI is
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">House House said well under 0.1% of Big Walk's code came from generative AI, yet still drew heavy criticism.</li><li style="margin:5px 0">Storefront AI tags now work as a sorting system that players use to filter games.</li><li style="margin:5px 0">Some Indie Game Festival jurors won't vote on AI-assisted games for the 2027 awards.</li><li style="margin:5px 0">Write an AI policy before launch, not after the first angry thread.</li><li style="margin:5px 0">Track AI use per asset and per file so your disclosure is accurate.</li></ul></div>
 
+## What was the Big Walk backlash about?
+
+The Big Walk backlash began in early November, when House House, the Australian studio behind Untitled Goose Game, revealed it had used AI while building Big Walk. The game had already come out in August, so the disclosure arrived about three months after release.
+
+Key facts from the reporting:
+
+- **What the studio said:** well under 0.1% of the game's code could be attributed to generative AI, and chatbots were used to work through particularly difficult coding problems.
+- **Why it still drew heavy criticism:** audiences reacted to the category, not the percentage. AI was involved, and it was admitted by a studio whose reputation rests on handmade charm.
+- **Why timing mattered:** disclosing months after launch can read as something that surfaced, not something stated up front, even if that wasn't the intent.
+
+The wider point, drawn from The Conversation's December 6 piece, is that the same tools draw different tolerance depending on who uses them. Large studios can absorb this kind of reaction. Small teams with only a few releases have far less room, since one product is effectively all they have in market.
+
 ## What actually happened with Big Walk
 
 The facts are narrow. The game shipped in August. The disclosure came in early November, about three months later. The team described chatbot help on hard coding problems and put the share of generative AI code at well under 0.1%.

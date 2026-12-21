@@ -1,9 +1,9 @@
 ---
 title: "How to Apply for a Game Development Grant: A Step-by-Step Guide"
 date: 2026-07-22T10:39:06.594011+00:00
-lastmod: 2026-10-06
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "How to apply for a game development grant: check eligibility, answer the funder's mandate, write a credible production plan and budget, and submit on time. With a verified list of 22 programs."
+description: "Game development grants fall into three types: competitive grants, tax credits and rebates, and investment deals. See how each works and how to apply."
 image: "/img/heroes/4974916.jpg"
 categories: ["budgeting"]
 tags: ["funding and grants", "indie business"]
@@ -24,11 +24,25 @@ faqs:
     a: "Tell the funder before you change it. Programs generally have a process for approving changes to scope, budget, platforms or key personnel. Changing course without telling them is the fastest way to put the rest of your funding at risk."
   - q: "Do I need a registered company to apply?"
     a: "For nearly every public program, yes, and many also require the company to be based in, and controlled from, the funding country or province. Check the ownership and control rules early, because restructuring a company takes longer than writing an application."
+  - q: "Are there grants for video game development outside the US?"
+    a: "Yes. The article covers programs in Canada, the UK, the EU, Ireland, France, Germany, the Nordics, Australia and New Zealand. Most public programs require the company to be based in, and often controlled from, the funding country or province."
 ---
 
 Most game grants are not lotteries. A funder is buying an outcome: a game that serves its mandate, made by a team that can deliver it, for a budget that holds up. The applications that succeed make that easy to see. The ones that fail usually describe a game the applicant loves without answering what the funder actually asked.
 
 This guide walks through an application step by step. If you are still deciding where to apply, start with the [game development grants database](/game-development-grants/): 22 verified grants, tax credits and rebates across the US, Canada, the UK, the EU, Ireland, France, Germany, the Nordics, Australia and New Zealand, with amounts and current windows.
+
+## What game development grants are available?
+
+Game development grants come in three forms: competitive grants, tax credits and rebates, and investment or publishing deals. Only the first two are funding you do not pay back, and each needs different preparation.
+
+- **Competitive grants** are assessed against the funder's criteria. Examples in the article are the UK Games Fund, Canada Media Fund, Creative Europe MEDIA, France's CNC, Germany's federal games funding and Epic MegaGrants. Unity for Humanity is a charitable grant focused on social impact.
+- **Tax credits and rebates** pay a percentage of qualifying spend if the rules are met. Examples are the UK's Video Games Expenditure Credit, Ireland's Section 481A credit and Australia's Digital Games Tax Offset. A studio qualifies rather than competes, and claims after spending.
+- **Investment and publishing deals** are not grants. They involve recoupment, revenue share or equity, so the terms should be read as a deal.
+
+The linked database lists 22 verified grants, tax credits and rebates across the US, Canada, the UK, the EU, Ireland, France, Germany, the Nordics, Australia and New Zealand.
+
+Before choosing a program, check location and control requirements, project stage, minimum spend or project size, and any cultural or content tests. Eligibility rules eliminate more applications than reviewers do.
 
 ## Know what kind of money you are asking for
 

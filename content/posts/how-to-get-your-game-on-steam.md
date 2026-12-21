@@ -2,7 +2,7 @@
 title: "How Much Does It Cost to Publish a Game on Steam?"
 date: 2026-11-18T17:22:31.854715+00:00
 draft: false
-description: "Publishing a game on Steam costs $100 per app through the Steam Direct fee, the only required upfront cost. Valve takes 30% of sales by default."
+description: "Publishing a game on Steam costs $100 per app (Steam Direct fee), credited back at $1,000 in revenue. Valve then takes 30% of sales by default."
 image: "/img/heroes/13450798.jpg"
 categories: ["publishing"]
 tags: ["steam", "indie business"]
@@ -29,7 +29,9 @@ faqs:
     a: "Valve credits the $100 back to your developer account once your game earns $1,000 in adjusted gross revenue. If the game never reaches that amount, you do not get the fee back."
   - q: "What does it cost to publish a game on Steam beyond the $100 fee?"
     a: "Beyond the $100 Steam Direct fee there is no other required upfront cost to publish. The ongoing cost is Valve's default 30% revenue cut, which drops to 25% after $10M in lifetime sales on Steam and 20% after $50M. Steamworks tax and banking setup costs time rather than money, and verification can take a week or more."
-lastmod: 2026-12-14T16:00:00Z
+  - q: "Does it cost anything to put a Steam page up as Coming Soon?"
+    a: "No. Setting the release status to 'Coming Soon' is free once your store page and capsule art are finished, and it lets players start wishlisting the game right away. The $100 Steam Direct fee is the only required upfront cost."
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 **Publishing a game on Steam costs $100 per app, paid as the Steam Direct fee, and it is the only required upfront cost.** Valve credits it back to the developer account once the game earns $1,000 in adjusted gross revenue, so a producer only loses it if the game earns nothing. The ongoing cost to budget for is Valve's default 30% revenue cut, which falls on larger sales tiers.
@@ -39,6 +41,25 @@ The rest of the article covers what a producer needs to schedule: Steamworks acc
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The Steam Direct fee is $100 per app; Valve recoup it once your game earns $1,000 in revenue.</li><li style="margin:5px 0">Valve's review period after your first build submission is typically 2-5 business days, but can extend.</li><li style="margin:5px 0">You need a Steamworks account, a legal entity or individual with tax info on file, and a completed store page before your game can go live.</li><li style="margin:5px 0">Setting your release date to "Coming Soon" before you're ready is free and starts building your wishlist immediately.</li><li style="margin:5px 0">Steam takes a 30% revenue cut by default; this drops to 25% after $10M in lifetime sales on Steam, and 20% after $50M.</li></ul></div>
 
+
+## How much does it cost to publish a game on Steam in total?
+
+The only required upfront cost is the $100 Steam Direct fee per app. After that, the main cost is Valve's revenue share, which is 30% of sales by default.
+
+| Cost | Amount | When it applies |
+|---|---|---|
+| Steam Direct fee | $100 per app | Upfront, before you build the store page |
+| Fee credit | Credited back at $1,000 in adjusted gross revenue | Only if the game earns that much |
+| Revenue share | 30% by default, 25% after $10M and 20% after $50M in lifetime Steam sales | Taken from sales |
+| "Coming Soon" page | Free | Can go live as soon as the store page and capsule art are finished |
+
+Beyond the fee, the other costs are mostly time and preparation:
+
+- **Account setup:** the tax interview (W-9 or W-8 forms) and banking verification can take a week or more, especially for international developers.
+- **Store page assets:** capsule art, at least 5 gameplay screenshots, descriptions, tags and system requirements.
+- **Build review:** typically 2 to 5 business days after the first submission, and it can run longer.
+
+You do not need a registered company to publish, since individuals and sole proprietors can submit. A business entity can have tax and liability advantages, so check with an accountant who works with games.
 
 ## Setting Up Your Steamworks Account
 

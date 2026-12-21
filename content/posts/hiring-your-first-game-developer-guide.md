@@ -2,7 +2,7 @@
 title: "How to Hire a Game Developer and Pick the Right First Role"
 date: 2026-06-11T12:26:14.180801+00:00
 draft: false
-description: "Hire the game developer whose role fixes your biggest blocker, and start with a contractor. Learn where to find talent, vet portfolios, and set pay."
+description: "Hire game developers by matching your biggest blocker to one role, starting with a contractor. Find candidates, vet portfolios, and set fair pay."
 image: "/img/heroes/36706460.jpg"
 categories: ["team management"]
 tags: ["hiring", "contracts"]
@@ -21,9 +21,11 @@ faqs:
    a: "Hiring a generalist when they need a specialist. 'Someone who can do everything' is tempting when budget is tight, but generalists who claim to do everything usually do three things adequately and six things poorly. Know the one or two specific gaps that are blocking you and hire for exactly those."
  - q: "How long should a trial contract be?"
    a: "Sixty days is a reasonable starting point for most first hires on an indie project. Long enough for both of you to understand the working rhythm and see real output. Short enough that a bad fit doesn't cost you four months of runway. Structure it around a defined deliverable rather than just time: 'complete the movement system and first enemy AI by this date' beats 'work for sixty days.'"
+ - q: "Where is the best place to find game developers to hire?"
+   a: "Discord communities such as Game Dev League and the Unity and Godot servers are a strong first move, along with the Itch.io jobs board and r/gamedev. LinkedIn suits senior or mid-level people, and Handshake suits recent graduates."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **Hire the role that removes your biggest blocker to shipping, and make that first hire a contractor unless you have meaningful funding.** A producer should write down the three things that, if undone, mean the game does not ship, then match them to a role such as a generalist programmer, artist or audio specialist. A full-time employee with equity only makes sense with funding of $500,000 or more and a team of five-plus.
 
@@ -38,6 +40,21 @@ The rest of this article covers where to find candidates, how to read portfolios
  <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
  </div>
 </div>
+
+## How do you hire game developers for an indie studio?
+
+Start by naming the role that removes your biggest blocker to shipping, then hire that person as a contractor unless you have meaningful funding. A full-time employee with equity only makes sense with $500,000 or more in funding and a team of five-plus.
+
+A practical order of steps:
+
+1. **Write down the three things that, if undone, mean the game does not ship.** That list is your real job description, not a wish list for a senior engineer who does everything.
+2. **Match the blocker to a role.** Fragile prototype code points to a mid-level generalist programmer, a placeholder art problem to a 2D or 3D artist, and missing sound three months from release to an audio generalist.
+3. **Search where indie developers actually look.** Itch.io's jobs board, Discord servers such as Game Dev League and the Unity and Godot communities, r/gamedev and r/gamedevclassifieds, LinkedIn for mid or senior people, and Handshake for recent graduates.
+4. **Vet the portfolio.** Ask what technical problem the candidate personally solved, check GitHub commit history, and look for work that shipped in a real game.
+5. **Run a small paid test.** For programmers, $150-300 for 3-5 hours on a scoped problem shows how the person works.
+6. **Sign IP terms first.** Every contractor or employee agreement needs a clear work-for-hire or IP assignment clause before any file is created.
+
+Be upfront about budget in every listing. If pay is below market, say so and explain the trade, such as equity or revenue share, so the right people self-select.
 
 ## Know What You're Buying Before You Shop
 

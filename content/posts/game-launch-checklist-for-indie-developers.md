@@ -2,7 +2,7 @@
 title: "Game Launch Checklist for Indie Developers: 90-Day Plan"
 date: 2026-05-30T10:55:01.025563+00:00
 draft: false
-description: "A game launch checklist for indie devs covers a live Steam page, press kit, creator outreach, clean-hardware testing and a plan for the first 72 hours."
+description: "An indie game launch checklist: live Steam page, press kit, outreach, clean-hardware testing and a 72-hour plan, laid out on a 90-day timeline."
 image: "/img/heroes/6557550.jpg"
 categories: ["publishing"]
 tags: ["launch planning", "steam", "marketing"]
@@ -27,9 +27,11 @@ faqs:
    a: "Lock your build 24 hours before release and avoid pushing new builds unless something is critically broken. Have a patch ready in case a serious issue appears, and queue your social posts, Discord announcement and any stream in advance. Then monitor your Steam discussion page and community channels closely for the first 48 hours."
  - q: "What should an indie game launch checklist include?"
    a: "An indie game launch checklist should cover four areas. First, a Steam page that goes live early, with capsule art, 5+ screenshots, a trailer and accurate tags. Second, a press kit and personalized outreach to creators, with 30-50 review keys sent about 30 days out. Third, technical testing on a clean machine, plus crash reporting. Fourth, a planned launch day and a plan for the first 72 hours, including bug fixes and monitoring refunds."
+ - q: "How many wishlists do I need before launching an indie game?"
+   a: "There is no fixed number, so compare your count with what your budget needs. As a rough guide from the article, about 0.10 to 0.15 first-week sales per wishlist means 2,000 wishlists points to roughly 200 to 300 first-week sales, though results vary by genre."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T16:00:00Z
 ---
 A game launch checklist for indie developers comes down to four things: a Steam page that is live early, a press kit and outreach to creators, technical testing on clean hardware, and a planned launch day and first 72 hours. The 90-day countdown table below puts each task on a timeline. Most indie games don't fail because they're bad games. They fail because they launched badly. Genuinely good games can sell a handful of copies at launch when the developer treats "upload to Steam and post on social media" as a release strategy. The game sits there, invisible, while the developer refreshes the sales dashboard in quiet despair. The pattern is consistent: the game was fine, sometimes great, but the launch infrastructure was completely missing. A checklist won't save a bad game, but the absence of one has killed plenty of good ones. Knowing your target matters too: the [Steam wishlist calculator](/steam-wishlist-to-sales/) turns a wishlist count into a realistic launch-week sales estimate.
 
@@ -42,6 +44,17 @@ A game launch checklist for indie developers comes down to four things: a Steam 
  <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
  </div>
 </div>
+
+## Indie game launch checklist: the short version
+
+An indie game launch checklist needs five things: a live Steam page, a press kit, creator outreach with review keys, testing on clean hardware, and a plan for launch day and the first 72 hours. Everything else is detail on top of those.
+
+- **90 days out or earlier:** Get the Steam page live with capsule art, 5+ screenshots, a trailer and filled tags. Assemble a press kit with logos, screenshots, a fact sheet and a dev bio.
+- **75 to 60 days out:** Send personalized outreach to outlets and creators who cover your genre. Long-lead coverage needs 6 to 8 weeks minimum. Open a Discord or forum and seed a few threads.
+- **60 to 45 days out:** Prepare a 15 to 30 minute demo or festival build, then compare your wishlist count with what your budget needs.
+- **30 days out:** Send 30 to 50 review keys to creators and press who have confirmed interest.
+- **14 to 7 days out:** Finish a 60 to 90 second launch trailer, test the gold master on a clean machine and on minimum spec hardware, sign the .exe, turn on crash reporting and schedule the Steam event.
+- **Launch day and after:** Lock the build 24 hours before release, keep a patch ready to ship within 2 hours, watch the Steam discussion page and Discord for the first 48 hours, and track the refund rate.
 
 ## The Pre-Launch Window Most Developers Waste
 
