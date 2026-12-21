@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "count": 36,
   "items": [
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "Sony avoided a lawsuit over tariffs in the US — Microsoft as well",
+      "url": "https://gameworldobserver.com/2026/12/21/sony-avoided-a-lawsuit-over-tariffs-in-the-us-microsoft-as-well",
+      "date": "2026-12-21"
+    },
     {
       "source": "Game Developer",
       "title": "007 First Light sequel announced in conjunction with Amazon MGM",
@@ -141,24 +165,6 @@
       "date": "2026-12-16"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
-      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles",
-      "url": "https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles",
-      "date": "2026-12-16"
-    },
-    {
       "source": "Game World Observer",
       "title": "Official: Electronic Arts and Savvy Games Group Announce Merger",
       "url": "https://gameworldobserver.com/2026/12/16/official-electronic-arts-and-savvy-games-group-announce-merger",
@@ -211,12 +217,6 @@
       "title": "CD PROJEKT RED is open to acquiring other companies but does not plan to sell itself",
       "url": "https://gameworldobserver.com/2026/12/07/cd-projekt-red-is-open-to-acquiring-other-companies-but-does-not-plan-to-sell-itself",
       "date": "2026-12-07"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "BALL x PIT, Big Walk, and others — Apple has announced the winners of the App Store Awards 2026",
-      "url": "https://gameworldobserver.com/2026/12/04/ball-x-pit-big-walk-and-others-apple-has-announced-the-winners-of-the-app-store-awards-2026",
-      "date": "2026-12-04"
     }
   ]
 }
