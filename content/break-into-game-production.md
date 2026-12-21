@@ -61,7 +61,7 @@ Then package it. [Five steps to a producer portfolio](/posts/portfolio-tips-for-
 
 Rewrite your experience as production outcomes: what you planned, who you coordinated, what shipped and what you cut to get there. [How to write a game producer resume](/posts/how-to-write-a-game-producer-resume/) has examples.
 
-For interviews, practice with the [interview question bank](/game-producer-interview-questions/), which explains what each question tests and what a strong answer covers, and read [15 key producer interview questions](/posts/interview-questions-for-game-producer-roles/).
+For interviews, practice with the [interview question bank](/game-producer-interview-questions/), which explains what each question tests and what a strong answer covers, and read [15 key producer interview questions](/game-producer-interview-questions/).
 
 {{< cta-row "/posts/how-to-write-a-game-producer-resume/" "Fix your resume" "/game-producer-interview-questions/" "Practice interview questions" >}}
 

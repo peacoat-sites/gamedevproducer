@@ -6,7 +6,6 @@ game producer career path from associate to executive,role identity,medium
 agile game development what actually works in practice,pm frameworks,medium
 passion culture in games is a production risk,team psychology,medium
 the creative director producer relationship explained,role identity,medium
-milestone deliverable documents what to include,pm frameworks,medium
 why game developers leave after a successful launch,team psychology,medium
 scope creep prevention in game development,pm frameworks,medium
 managing creative feedback without killing morale,team psychology,medium
@@ -45,7 +44,6 @@ executive producer vs producer vs associate producer explained,role identity,low
 gold master submission what producers need to prepare,pm frameworks,low
 developer relations and team motivation in game studios,team psychology,low
 Unity runtime fee crisis what it means for production planning,industry intel,low
-how to manage a game development project timeline,project management,high
 how to scope an indie game project realistically,project management,high
 how to build a game development roadmap,project management,high
 best project management tools for game studios,project management,high
@@ -73,7 +71,6 @@ associate producer game industry responsibilities,careers,medium
 portfolio tips for aspiring game producers,careers,medium
 game production degree vs self taught path,careers,medium
 how to write a game producer resume,careers,medium
-interview questions for game producer roles,careers,medium
 executive producer role in game studios explained,careers,low
 how to grow from producer to studio lead,careers,low
 how to write a game design document,production,high
@@ -105,11 +102,11 @@ how to create a game development schedule,planning,high
 buffer time in game schedules why it matters,planning,medium
 seasonal content planning for live games,planning,low
 how to plan a games as a service roadmap,planning,medium
-best documentation tools for game studios,tools,medium
-notion vs confluence for game production,tools,low
-how to track milestones in a spreadsheet,tools,low
-perforce vs git for game version control,tools,medium
-how to set up continuous integration for a game,tools,low
+best documentation tools for game studios,production,medium
+notion vs confluence for game production,production,low
+how to track milestones in a spreadsheet,production,low
+perforce vs git for game version control,production,medium
+how to set up continuous integration for a game,production,low
 what is kpi tracking in game production,metrics,low
 how to plan a game studio business model,strategy,medium
 how to start an indie game studio guide,strategy,high

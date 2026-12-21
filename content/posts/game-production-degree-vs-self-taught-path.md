@@ -73,6 +73,6 @@ Community college programs and certificates can be good value: structure and pee
 - **Choose the self-taught path** if you are already working (especially in QA, design or project management), can hold yourself to deadlines, and are willing to produce real projects in public.
 - **Either way:** Ship something, document it, and be able to explain what you would do differently.
 
-For what the job pays once you get there, see [game producer salary ranges by studio size and role](/posts/game-producer-salary-ranges-by-studio-size-and-role/), and for the interview itself, [game producer interview questions](/posts/interview-questions-for-game-producer-roles/).
+For what the job pays once you get there, see [game producer salary ranges by studio size and role](/posts/game-producer-salary-ranges-by-studio-size-and-role/), and for the interview itself, [game producer interview questions](/game-producer-interview-questions/).
 
 *Photo: [Vlad Bagacian](https://www.pexels.com/@vladbagacian) via Pexels*

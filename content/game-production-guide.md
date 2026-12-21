@@ -88,7 +88,7 @@ Documents exist to get everyone building the same game; pipelines exist so that 
 
 - [How to write a game design document](/posts/how-to-write-a-game-design-document/)
 - [How to document game systems for your team](/posts/how-to-document-game-systems-for-your-team/)
-- [How to write a milestone document](/posts/how-to-write-a-game-production-milestone-document/) and [what deliverable documents should include](/posts/milestone-deliverable-documents-what-to-include/), with a free [milestone template](/downloads/game-milestone-document-template.docx)
+- [How to write a milestone document](/posts/how-to-write-a-game-production-milestone-document/) and [what deliverable documents should include](/posts/how-to-write-a-game-production-milestone-document/), with a free [milestone template](/downloads/game-milestone-document-template.docx)
 - [How to set up a build pipeline](/posts/how-to-set-up-a-build-pipeline-for-a-game/)
 - [Perforce vs. Git for game version control](/posts/perforce-vs-git-for-game-version-control/)
 - [The best project management tools for game studios](/posts/best-project-management-tools-for-game-studios/)
@@ -152,7 +152,7 @@ Producers come from everywhere. What gets you hired is evidence: shipped work, d
 - [The producer career path from associate to executive](/posts/game-producer-career-path-from-associate-to-executive/)
 - [Writing a game producer resume](/posts/how-to-write-a-game-producer-resume/)
 - [Building a producer portfolio](/posts/portfolio-tips-for-aspiring-game-producers/)
-- [Preparing for producer interviews](/posts/interview-questions-for-game-producer-roles/), and the [interview question bank](/game-producer-interview-questions/) for practice
+- [Preparing for producer interviews](/game-producer-interview-questions/), and the [interview question bank](/game-producer-interview-questions/) for practice
 - [What producers earn by level and studio size](/posts/game-producer-salary-ranges-by-studio-size-and-role/)
 - [Degree vs. self-taught](/posts/game-production-degree-vs-self-taught-path/)
 - [What transfers from tech project management](/posts/what-transfers-from-tech-pm-to-game-production/)

@@ -11,6 +11,10 @@ author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevP
 slug: "how-to-create-a-game-development-schedule"
 affiliate_disclosure: true
 faqs:
+ - q: "How detailed should the schedule be during pre-production?"
+   a: "Keep it loose by design. Pre-production is when the team works out what the game is, so a detailed task-level schedule is mostly theater. Set a firm end date for pre-production, such as when the vertical slice will be ready, and plan in detail only for the phase currently underway."
+ - q: "How do you schedule a game with a part-time or volunteer team?"
+   a: "Treat availability as a hard constraint. Work out the real hours each person can give per week, not the hoped-for hours, and use those numbers in capacity planning and sprint planning. Part-time teams need tight scope and very clear milestones to stay on track."
  - q: "How long should a game development schedule actually be for an indie game?"
    a: "Depends heavily on scope and team size, but here's a rough framework. Solo developer making a small arcade-style game: 6-12 months. 2-4 person team making a mid-scope narrative or platformer: 18-30 months. Team of 6-10 making something with substantial content (RPG, open world lite, etc.): 2-4 years. If your timeline is shorter than these, check your scope assumptions carefully. If it's longer, check your team structure. Small teams that scope beyond about three years face real completion risk, largely from team and motivation dynamics over that long a stretch"
  - q: "What's the difference between a milestone schedule and a sprint schedule?"
@@ -27,7 +31,7 @@ faqs:
    a: "Start top-down: set your ship date or funding runway, benchmark scope against similar games from teams of similar size, and define phase gates. Then size features, convert them to time ranges, and map them to people to see what your team can actually deliver. Your time estimate and team size together drive the budget, so a vertical slice is useful for checking both before you commit to the full production plan."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T18:00:00Z
 ---
 Most game development schedules are wrong the moment you finish writing them. Not slightly off: games routinely ship well past their original internal estimates, at good studios as well as bad ones. It is easy to mistake this for a discipline problem, a planning problem, or a "we just need better tools" problem. The underlying problem is a fundamental misunderstanding of what a game development schedule is supposed to do. To create one that holds up, start with the big shape of the project (ship date, scope benchmarks, phase gates), break work into features, size them as time ranges, plot them against milestones, and build buffer in at each gate. The sections below walk through each step.
 
@@ -86,6 +90,26 @@ Map features to people and check for overloads. One artist can't simultaneously 
 **Step 7: Build in explicit buffer at the milestone level.**
 At least 15-20% buffer time before each major milestone. Not padding every individual task, that creates slack that gets filled with scope creep. Buffer at the gate level, where you can protect and manage it deliberately.
 
+## Build a Feature Budget for Each Phase, Not One Buffer at the End
+
+A common planning pattern is to list every feature, add up the estimates, cut a few items when the total looks scary, and then tack a single "buffer month" onto the end. That buffer rarely survives. It gets used up early in production, and the team spends the rest of the project unsure whether the ship date is real.
+
+A sturdier approach is a feature budget for each phase between milestones.
+
+### How to build one
+
+1. List every feature, system and piece of content needed to reach the next milestone.
+2. Estimate the time for each item.
+3. Total the person-weeks the team has for that phase.
+4. Reduce that total to a realistic capacity figure. Not every person-week goes to planned features. Bugs, iteration, meetings, sick days and the general friction of creative technical work all take a share.
+5. Compare the feature list to the reduced capacity.
+
+If the list does not fit, the problem is scope, not estimation. Cutting before the work starts is far cheaper than cutting after everything is half-built.
+
+This also keeps buffer where it belongs: inside each phase and in front of each gate, rather than as one rescue fund at the end of the project.
+
+A shared, living document the whole team can see works better than a private spreadsheet, because visible budgets create accountability. Small teams can run this from a few well-structured tabs in a spreadsheet. The habit of updating it matters more than the tool.
+
 ## The Tools That Actually Help (and What They're Not Good For)
 
 Let's talk tools, because producers always want to know what to use.
@@ -116,6 +140,38 @@ When actuals diverge from plan by more than 10-15% two weeks running, don't wait
 The evidence on crunch points the same way. Evan Robinson's widely cited 2005 IGDA paper, "Why Crunch Mode Doesn't Work: Six Lessons," pulls together decades of research showing that extended overtime buys a short burst of output, then productivity and quality fall, often wiping out the gain within weeks. The human cost is real. Sustainable pace isn't a soft concept. It's a schedule integrity concept.
 
 Reschedule early and visibly. The studios that handle this best have a culture where re-estimating is normal and expected, not a sign of failure. The studios with the worst crunch cultures tend to be the ones where acknowledging schedule risk feels career-threatening.
+
+## A 20-Minute Weekly Timeline Review
+
+Tracking actuals works best when it sits inside a fixed weekly ritual. Twenty minutes is enough if it happens every week without exception.
+
+### What to check each week
+
+- **Phase budget:** Is the team ahead or behind on the current phase's feature budget?
+- **Blocked work:** Are any dependencies stuck?
+- **Scope changes:** Has anything been added since last week? Feature creep usually comes from enthusiasm, which makes it hard to refuse.
+- **Capacity:** What is the team's real availability next week compared with what the plan assumed?
+
+Teams that ship on time or close to it tend to have some version of this routine. Teams without one tend to drift, and the drift only shows up at a milestone, when it is expensive to fix.
+
+### Solo developers
+
+A solo developer has no one else to catch scope creep or optimism bias. Both compound quickly when left unexamined for even a couple of months, so the weekly review matters more, not less, on a one-person project.
+
+## The Catch-Up Trap: Do Not Quietly Compress Later Phases
+
+When a project falls behind, the tempting fix is to squeeze the remaining phases to make up the lost time. It feels rational, like catching up. In practice it borrows time from phases that will likely run long themselves. Eventually the team is far behind with nothing left to compress and a ship date that cannot move.
+
+If the plan has slipped, make the slip visible and choose an actual response: cut scope, move the milestone, add people or accept a short burst of extra hours.
+
+### Notes on each option
+
+- **Cutting scope** is usually the right call and the one people resist most. A game with a tighter, more polished feature set beats one that never ships. Content can be added after launch, but a missed launch window cannot be recovered.
+- **Moving a milestone** is legitimate, especially early when the schedule is still soft. It gets much harder once a ship date is committed.
+- **Adding people** costs onboarding time and is often slower in the short term. It only pays off for discrete work that can be done in parallel.
+- **Working more hours** can be justified for short bursts, but chronic crunch damages quality and people alike. If it is the default answer every time, the timeline has a structural problem that more hours will not fix.
+
+In most cases, cut scope and adjust the milestone, then find out why the team fell behind so the same slip does not recur in a few weeks.
 
 ## Pre-Production Is Where the Schedule Is Actually Won or Lost
 

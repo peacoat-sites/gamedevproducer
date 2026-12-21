@@ -11,6 +11,10 @@ author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevP
 slug: "how-to-write-a-game-production-milestone-document"
 affiliate_disclosure: true
 faqs:
+ - q: "Should a milestone document include exact asset counts and feature lists?"
+   a: "Include them when the numbers affect the timeline or platform constraints, such as a stated number of enemy types or a specific memory budget. Leave out counts that do not influence any decision."
+ - q: "Is one master milestone document enough, or does each milestone need its own?"
+   a: "A single document updated for each milestone can work for a small team. Larger studios, or projects with external parties such as publishers or certification boards, are better served by a separate document per milestone that can be referenced on its own."
  - q: "How long should a milestone document be?"
    a: "Long enough to eliminate ambiguity, short enough that people actually read it. In practice, a well-written milestone document for a single milestone is usually 1 to 3 pages. If you're writing a full project milestone plan covering all major checkpoints from concept to ship, 8 to 15 pages is normal. The length problem I see most often is the opposite of what you'd expect: documents are too short, not too long, because producers skip the acceptance criteria section."
  - q: "What's the difference between a milestone document and a GDD?"
@@ -27,7 +31,7 @@ faqs:
    a: "Start with the milestone's goal, then list deliverables, acceptance criteria, known exclusions, dependencies and risks, and the sign-off process. Each item should be something a reviewer can mark as met or not met. If an item can't be checked yes or no, rewrite it."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-11-26
+lastmod: 2026-12-21T18:00:00Z
 ---
 
 Game milestones are agreed checkpoints in development, each with a clear definition of what must be true for it to count as done. A milestone document writes that agreement down: the goal, the deliverables, the acceptance criteria, and what happens if you hit or miss it. Many milestone documents are basically vibes dressed up in a table. A date. A vague deliverable name like "Alpha Build Ready." Maybe a sign-off field that nobody fills in. Then everyone proceeds to have completely different ideas about what "Alpha" actually means. Months later, the publisher's furious, the team's demoralized, and the [post-mortem](/posts/how-to-run-a-game-development-retrospective/) will diplomatically describe it as "misaligned expectations." It's avoidable, and a well-written milestone document is one of the cheapest insurance policies in game development. Almost nobody writes one well.
@@ -56,6 +60,26 @@ Good milestone documents tend to share the same structure across genres and team
 
 **Sign-off process.** Who reviews it, how, by when, and what happens if there's a dispute. Even a small indie team benefits from writing this down.
 
+## Build Information, Test Matrix and Known Issues for a Milestone Review
+
+A milestone document is more useful months later if it records exactly what was delivered and how it was checked. Three additions make that possible.
+
+### Build information
+
+Record the specific commit hash or tag the milestone was delivered from, and note the build server if one was used. Someone will eventually ask what was in the build shown at a conference or review. Without a recorded reference, nobody can recreate it.
+
+### Test matrix
+
+List the platforms, configurations and devices the milestone was actually validated on. A line such as "Tested on Windows 10 and 11 with named CPU and GPU minimums and DirectX 12" is useful. "Fully tested" is not. The more specific the matrix, the less room there is for a dispute about whether the milestone was really met.
+
+### Known issues
+
+Write down issues that exist at sign-off but did not block the milestone. For example, a memory leak that only affects certain GPUs can be listed with a note that it is being addressed after the milestone. This is transparency, not an excuse. It stops reviewers from treating a known problem as a surprise and shows the team has the issue under control.
+
+### Scope by discipline
+
+When listing what is included, split it by discipline: design, engineering, art, audio, narrative and QA. Name concrete content where it matters, such as which playable characters or how many dungeons are in an alpha. The aim is that someone who missed every meeting can still understand what the milestone contains.
+
 ## How to Write Acceptance Criteria That Actually Work
 
 This is the step-by-step part because it's both the hardest skill to develop and the highest-impact one.
@@ -71,6 +95,31 @@ This is the step-by-step part because it's both the hardest skill to develop and
 5. **Get the team to draft them, not just you.** Programmers and designers will catch gaps you'll miss. This also builds team ownership of the milestone, which matters when the sprint before delivery gets brutal.
 
 6. **Cap the list.** More than 12 criteria per milestone and you're either defining something too large or drifting into task management. Trim to essentials.
+
+## Writing Acceptance Criteria for Controller Support, Network Stability and Polish
+
+Sorting criteria into categories helps make sure nothing is missed. Four groups cover most milestones:
+
+- **Functionality:** do the features work?
+- **Performance:** frame rate targets, load time maximums, memory footprints.
+- **Polish:** animation completeness, UI responsiveness, visual finish.
+- **Quality assurance:** which platforms were tested and what bug severity threshold must be met.
+
+### Controller support
+
+"Controller support implemented" cannot be checked. A testable version reads: all gameplay, menu navigation and cutscene skipping work with standard Xbox and PlayStation controllers, on-screen button prompts match the controller in use, and no gamepad input drops occur on any of three test units during 2-hour play sessions.
+
+### Network stability
+
+For a multiplayer milestone, tie each criterion to something that can be measured, such as matchmaking time with a stated number of simultaneous players, server uptime across a stress test, or no disconnections during a continuous play session of a set length. State the numbers your project actually needs and the conditions they are measured under.
+
+### Subjective areas like polish
+
+Make them as objective as possible. "The menu looks polished" becomes: all menu buttons have hover states, all text fits within UI bounds at 1080p and 4K, and menu transitions complete in under 300ms. The question to ask is whether a reviewer could mark it met or not met without needing to ask what the author meant.
+
+### Counts and numbers
+
+Include asset or feature counts when they affect the timeline or platform constraints. "40 unique enemy types implemented and animated" is more useful than "all enemy types ready." Skip numbers that do not influence any decision.
 
 ## Common Milestone Types in Game Development
 
@@ -89,3 +138,30 @@ These definitions are contested. "Alpha" especially means radically different th
 You don't need specialized software to write a good milestone document, but certain tools make it significantly faster and more collaborative. [Notion](https://www.notion.so/) is excellent for this because it lets you embed tables, link to sprint boards, and comment inline without losing version history. If you're already in Atlassian's ecosystem, [Confluence](https://www.atlassian.com/software/confluence) paired with [Jira](https://www.atlassian.com/software/jira) epics gives you traceability from milestone criteria down to individual tickets.
 
 For deeper grounding, Heather Maxwell Chandler's *[The Game Production Handbook](https://www.amazon.com/s?k=the+game+production+handbook+heather+maxwell+chandler&tag=contentportfo-20)* remains genuinely practical for milestone planning in a publisher context. For applied examples, the production-focused sessions on [GDC Vault](https://gdcvault.com/), many of them free, show how real teams planned, and missed, milestones on shipped projects. For tracking your own work and milestone prep, [Todoist](https://todoist.com/) or [Linear](https://linear.app/) handle personal production task management without the overhead of enterprise tools.
+
+
+## Before Review: Checklist, Sign-Off Notes and Updating After a Slip
+
+### Pre-review checklist
+
+Run these checks before sending the document out:
+
+- **Clarity:** can someone who skipped the daily standups understand the scope from the document alone?
+- **Testability:** can each acceptance criterion be measured and proven? If the answer is "maybe," rewrite it.
+- **Completeness:** is every feature discussed in sprint planning either listed in scope or listed as deferred?
+- **Sign-off readiness:** have the leads who will sign (engineering, art, QA) read the criteria and agreed the targets are realistic? A lead who is surprised by a criterion is a sign to revise before the milestone, not after.
+- **Timeline:** is there a specific date, such as "September 28" rather than "end of Q3," and are dependencies flagged early enough?
+- **Assumptions:** what is assumed to go smoothly? List the three biggest risks and how each is being handled.
+
+### Recording sign-off
+
+Sign-off works best with initials, a date and an optional one-line caveat. "Approved, with note that shader optimization is ongoing but frame rate targets are met on the specified hardware" tells later readers the work is accepted without implying that nothing remains.
+
+### If the milestone slips
+
+Do not rewrite the document from scratch. Update it to show what shipped and what slipped, add the new delivery date, move deferred work into the next milestone document, and note why the slip happened. That record becomes valuable input for a postmortem.
+
+### Keep it findable
+
+Store the document in a shared place that is linked from the project management tool, such as a wiki page or shared doc. A milestone document buried in chat or email will not be found when it is needed.
+

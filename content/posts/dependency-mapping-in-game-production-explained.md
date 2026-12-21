@@ -60,7 +60,7 @@ Start with your critical path. You're not mapping every task to every other task
 
 A practical order of operations:
 
-1. Pull your [milestone deliverable](/posts/milestone-deliverable-documents-what-to-include/) list. What must ship, and by when?
+1. Pull your [milestone deliverable](/posts/how-to-write-a-game-production-milestone-document/) list. What must ship, and by when?
 2. For each deliverable, ask: "What is the last thing that must be true before this is done?" That's your direct predecessor.
 3. Repeat recursively until you hit either raw resource tasks (asset creation, writing, R&D) or external dependencies (platform cert, middleware delivery, third-party integration).
 4. Flag any dependencies that cross discipline boundaries. Those are your highest-risk nodes.
