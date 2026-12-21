@@ -2,7 +2,7 @@
 title: "Game Producer and Game Developer Interview Questions: 50 With Answer Guides"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-12-10
+lastmod: 2026-12-21
 slug: "game-producer-interview-questions"
 categories: ["careers"]
 tool: true
@@ -25,7 +25,7 @@ faqs:
   - q: "How do I answer if I have no production experience yet?"
     a: "Use the closest real experience you have, such as a game jam, a mod team, a student project or project work in another field, and be specific about what you planned, what went wrong and what you would change. A small, honest example beats a hypothetical answer."
   - q: "Are these questions for the GameMaker engine?"
-    a: "No. These questions are for game producer roles, which focus on scheduling, scope, stakeholder management and team coordination. They are not technical questions about any specific engine or the GameMaker tool. If you are preparing for a programming or engine-specific interview, you would need a different resource."
+    a: "Partly. Most of this bank is for game producer roles, but the GameMaker section covers the engine questions studios ask most: the event order, objects versus instances, structs, performance, saving and project organization. The game developer filter in the question bank adds engine questions for Unity, Unreal, Godot and GameMaker."
   - q: "What should I ask the interviewer at the end of a game producer interview?"
     a: "Ask what a producer owns on the team versus only influences, how producers and directors share decisions, and how the last milestone went. Asking how the team handles crunch is also revealing, since an evasive answer tells you something about the studio. These questions show how you think about production while helping you judge the job."
   - q: "What is a good answer to a game producer interview question about cutting a feature?"
@@ -65,6 +65,21 @@ Spend most of your time on the decision. Interviewers already know that mileston
 | What wins the room | Reliability, curiosity, clear communication | Judgment under constraint, with real examples | Evidence that you make other people more effective |
 
 If you are interviewing a level up, prepare at least two stories that show you already operating at that level.
+
+## GameMaker interview questions
+
+Studios hiring for GameMaker projects (programmers, gameplay designers and producers on small teams) ask a handful of engine questions alongside the general ones above. These come up most often.
+
+| Question | What it tests | A strong answer covers |
+|---|---|---|
+| Walk me through the event order in a GameMaker object. | Whether you know when code runs | Create runs once when the instance is created; Begin Step, Step and End Step run every frame; Draw events run after the step events; Destroy and Clean Up run when the instance is removed |
+| What is the difference between an object and an instance? | Core engine model | The object is the template; instances are the copies placed in a room or created with instance_create_layer, each with its own variables |
+| When would you use a struct instead of an object? | Modern GML (2.3 and later) | Structs hold data and methods without the per-frame event overhead of an instance, so they suit inventory items, stats and state machines |
+| How do you keep a GameMaker game running smoothly with many instances? | Performance judgment | Fewer active instances (deactivate off-screen ones), less work in the Step event, cheaper collision checks, and profiling with the debugger before optimizing |
+| How do you handle saving and loading? | Shipping experience | Serializing game state to JSON with json_stringify and json_parse, saving with buffers or file functions, and versioning the save format |
+| How do you organize a large GameMaker project for a team? | Team readiness | Folder conventions in the asset browser, scripts for shared functions, source control with Git, and clear naming for rooms, objects and sprites |
+
+For a producer role on a GameMaker team, expect the same questions at a lighter depth: the interviewer wants to know you can talk to engineers about where time goes, not write the code yourself.
 
 ## Questions to ask the interviewer
 
