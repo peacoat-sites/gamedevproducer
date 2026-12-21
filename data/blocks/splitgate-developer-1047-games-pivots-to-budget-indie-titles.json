@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Choose your path",
+  "intro": "Answer two checks based on your own situation.",
+  "start": "live_crowd",
+  "nodes": {
+   "live_crowd": {
+    "q": "Does your game need a large active player base to feel alive?",
+    "hint": "Think about content cadence, matchmaking and servers.",
+    "options": [
+     {
+      "label": "Yes, it needs a crowd",
+      "next": "crowd_risk"
+     },
+     {
+      "label": "No, it can stand alone",
+      "next": "breakeven_check"
+     }
+    ]
+   },
+   "crowd_risk": {
+    "tone": "stop",
+    "tag": "Rethink the bet",
+    "title": "Fixed costs need a crowd",
+    "text": "A game that needs a large, active population has a minimum viable crowd. If you fall below it, the experience degrades. Treat that as the main risk before committing.",
+    "cost": ""
+   },
+   "breakeven_check": {
+    "q": "Can sales at your price cover your monthly cost?",
+    "hint": "Count all costs, including your own time.",
+    "options": [
+     {
+      "label": "Likely yes",
+      "next": "prototype_first"
+     },
+     {
+      "label": "Not sure yet",
+      "next": "run_numbers"
+     },
+     {
+      "label": "No",
+      "next": "wont_fix"
+     }
+    ]
+   },
+   "prototype_first": {
+    "tone": "ok",
+    "tag": "Test cheap ideas",
+    "title": "Prototype before committing",
+    "text": "Decide upfront what each prototype must prove, and by when. Without that, prototypes drift into full productions and recreate the old risk.",
+    "cost": ""
+   },
+   "run_numbers": {
+    "tone": "warn",
+    "tag": "Run the numbers",
+    "title": "Check breakeven first",
+    "text": "Work out your all-in monthly cost, honest months to ship, and units needed after platform fees and taxes. Do this before committing.",
+    "cost": ""
+   },
+   "wont_fix": {
+    "tone": "stop",
+    "tag": "Rethink the price",
+    "title": "A lower price won't fix it",
+    "text": "If the units needed are not plausible without a large player base or ongoing marketing spend, a lower price won't fix it.",
+    "cost": ""
+   }
+  }
+ }
+}
