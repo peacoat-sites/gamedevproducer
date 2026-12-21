@@ -153,6 +153,9 @@
 /posts/how-to-manage-a-game-development-project-timeline /posts/how-to-create-a-game-development-schedule/ 301
 /posts/milestone-deliverable-documents-what-to-include/ /posts/how-to-write-a-game-production-milestone-document/ 301
 /posts/milestone-deliverable-documents-what-to-include /posts/how-to-write-a-game-production-milestone-document/ 301
+# old URLs still requested (GA4, 2026-12-21)
+/tools-for-game-producers/ /tools/ 301
+/tools-for-game-producers /tools/ 301
 # keep wildcard rules last: Cloudflare counts every rule after the first wildcard toward a 100-rule limit
 /authors/:slug/ /:slug/ 301
 /authors/:slug /:slug/ 301

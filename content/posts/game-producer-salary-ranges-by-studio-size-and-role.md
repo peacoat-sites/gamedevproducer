@@ -27,9 +27,13 @@ faqs:
    a: "In the estimates above, a Director of Production earns roughly $110K or more at an indie studio, $170K to $220K at a mid-size studio, and $220K to $400K or more in total compensation at a AAA studio. Bonus and equity at large companies account for much of the top end."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-21T20:00:00Z
 ---
 You just got an offer for an Associate Producer role and the number feels low. Or you are a Senior Producer watching your LinkedIn fill with job posts that never list a salary. Either way, you are trying to find out what this job actually pays, and almost nobody in games likes to say the number out loud. Both sides of the table matter here: the person negotiating their own pay and the hiring manager making offers. Here is the real picture, built from public salary data and from how studios typically handle compensation.
+
+## How much does a game producer make?
+
+As a rough estimate, a game producer in the US earns a base salary of $60,000 to $165,000, depending mostly on studio size. Associate producers at indie studios start around $45,000, and senior producers at AAA studios can reach about $210,000. See the [full breakdown by level and studio size](#what-producers-earn-by-studio-tier).
 
 ## The numbers are all over the place, and that tells you something
 

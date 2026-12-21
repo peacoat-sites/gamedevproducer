@@ -2,7 +2,7 @@
 title: "Steam Wishlist to Sales Calculator: Estimate First-Week Sales"
 hide_title: true
 date: 2026-06-10
-lastmod: 2026-11-26
+lastmod: 2026-12-21T20:00:00Z
 slug: "steam-wishlist-to-sales"
 tool: true
 categories: ["publishing"]
@@ -29,6 +29,8 @@ faqs:
 
 On Steam, a typical game sells about 0.15 copies in its first week for every wishlist it has at launch (0.10 if priced above $10), so 10,000 wishlists usually means roughly 1,000 to 1,500 first-week sales. This free Steam wishlist calculator estimates your first-week and first-month sales from the number of wishlists you have at launch. It uses GameDiscoverCo's published benchmarks for recent Steam releases and shows weak, typical and strong launches side by side, because the honest answer to "how many copies will I sell?" is a range.
 
+{{< wishlist-calc >}}
+
 ## What the benchmarks say
 
 The standard measure is the ratio of first-week sales to launch wishlists. GameDiscoverCo, which tracks Steam launches closely, published its latest figures in October 2025:
@@ -49,8 +51,6 @@ Older rules of thumb, some quoting 0.2 sales per wishlist or more, came from sma
 - **Month one** is about 1.25 times week one, in line with the 22% and 27% medians above.
 - **Year one** is 2.46 times week-one revenue, the median in GameDiscoverCo's July 2026 study of about 5,000 Steam games launched between July 2023 and July 2025. Units grow faster (2.59 times week one) than revenue, because most later sales happen at a discount.
 - **Net revenue** is after Valve's standard 30% share and an 8% allowance for refunds. It does not account for sales tax or VAT, regional pricing or a publisher's share, all of which reduce what you receive.
-
-{{< wishlist-calc >}}
 
 ## What different wishlist counts mean
 
