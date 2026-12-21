@@ -14,7 +14,6 @@
     {"name": "Shop Keeper Fest", "type": "themed", "start": "2027-01-25", "end": "2027-02-01"},
     {"name": "Sheep Fest", "type": "themed", "start": "2027-02-04", "end": "2027-02-08"},
     {"name": "Couch Co-Op Fest", "type": "themed", "start": "2027-02-08", "end": "2027-02-15"},
-    {"name": "Steam Next Fest: February 2027", "type": "nextfest", "key": "2027-02", "start": "2027-02-22", "end": "2027-03-01"},
     {"name": "Rhythm Fest", "type": "themed", "start": "2027-03-08", "end": "2027-03-15"},
     {"name": "Steam Spring Sale 2027", "type": "seasonal", "start": "2027-03-18", "end": "2027-03-25"},
     {"name": "Dinos vs. Robots Fest", "type": "themed", "start": "2027-03-29", "end": "2027-04-05"},
@@ -34,14 +33,6 @@
       {"date": "2026-09-28", "label": "All required items submitted for review"},
       {"date": "2026-10-01", "label": "Deadline to opt out of trailer permissions"},
       {"date": "2026-10-08", "label": "Press Preview begins (10am PDT)"}
-    ],
-    "2027-02": [
-      {"date": "2027-01-10", "label": "Registration deadline (11:59pm PST)"},
-      {"date": "2027-01-18", "label": "Valve pulls trailers for the official Next Fest trailer"},
-      {"date": "2027-01-25", "label": "Demo build + store page submitted for review to be live when Press Preview opens"},
-      {"date": "2027-02-08", "label": "All required items submitted for review"},
-      {"date": "2027-02-11", "label": "Deadline to opt out of trailer permissions"},
-      {"date": "2027-02-11", "label": "Press Preview begins (10am PST)"}
     ],
     "2027-06": [
       {"date": "2027-04-25", "label": "Registration deadline (11:59pm PDT)"},

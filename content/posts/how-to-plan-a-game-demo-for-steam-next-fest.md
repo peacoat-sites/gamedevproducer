@@ -15,7 +15,7 @@ slug: "how-to-plan-a-game-demo-for-steam-next-fest"
 affiliate_disclosure: true
 faqs:
   - q: "When is the next Steam Next Fest?"
-    a: "Steam Next Fest runs three times a year. The upcoming editions are October 19 to 26, 2026, February 22 to March 1, 2027, and June 14 to 21, 2027. Registration closes well before each event: January 10, 2027 for February and April 25, 2027 for June."
+    a: "Steam Next Fest normally runs three times a year, but Valve cancelled the February 2027 edition on November 30, 2026. The next one is June 14 to 21, 2027, and registration closes April 25, 2027."
   - q: "How long should a Steam Next Fest demo be?"
     a: "Long enough to deliver your game's core hook, and short enough that most players finish it in one sitting. For many indie games that means a focused 20 to 40 minutes. A short demo players finish is worth more than a long one they abandon, because the ending is where you ask for the wishlist."
   - q: "Who can take part in Steam Next Fest?"
@@ -34,18 +34,18 @@ The rest of the article covers the 2027 deadlines, a week-by-week timeline, demo
 
 ## The dates that decide your plan
 
-Steam Next Fest runs three times a year, in February, June and October. Valve publishes each edition's deadlines on Steamworks, and they arrive earlier than most teams expect.
+Steam Next Fest normally runs in February, June and October. Valve cancelled the February 2027 edition on November 30, 2026, citing its demo review backlog, so June 2027 is the next one ([Shacknews](https://shacknews.com/article/151510/steam-next-fest-feb-2027-canceled)). Valve publishes each edition's deadlines on Steamworks, and they arrive earlier than most teams expect.
 
-| Deadline | February 2027 | June 2027 |
-|---|---|---|
-| Registration closes | Jan 10 (11:59pm PST) | Apr 25 (11:59pm PDT) |
-| Valve pulls trailers for the official Next Fest trailer | Jan 18 | May 3 |
-| Demo and store page submitted for review, to be live when Press Preview opens | Jan 25 | May 17 |
-| All required items submitted for review | Feb 8 | May 31 |
-| Press Preview begins | Feb 11 | Jun 3 |
-| Festival | Feb 22 to Mar 1 | Jun 14 to 21 |
+| Deadline | June 2027 |
+|---|---|
+| Registration closes | Apr 25 (11:59pm PDT) |
+| Valve pulls trailers for the official Next Fest trailer | May 3 |
+| Demo and store page submitted for review, to be live when Press Preview opens | May 17 |
+| All required items submitted for review | May 31 |
+| Press Preview begins | Jun 3 |
+| Festival | Jun 14 to 21 |
 
-The October 2026 edition runs October 19 to 26. Every edition and deadline, plus the seasonal sales around them, is on the [Steam sale and Next Fest calendar](/steam-sale-dates/).
+Every edition and deadline, plus the seasonal sales around them, is on the [Steam sale and Next Fest calendar](/steam-sale-dates/).
 
 To take part, your store page must be published and public, your demo must be playable when the fest starts, and your game must release after the fest ends. It cannot be a prologue or chapter one of an existing game, and each game can only take part in one Next Fest. Because you only get one, choose the edition that lands closest to your launch that you can genuinely be ready for.
 
@@ -108,7 +108,6 @@ Look at three things: downloads, how long people played and where they stopped, 
 ## Sources
 
 - [Steamworks: Steam Next Fest](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest)
-- [Steamworks: Next Fest February 2027](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027)
 - [Steamworks: Next Fest June 2027](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027)
 - [Steamworks: Review Process](https://partner.steamgames.com/doc/store/review_process)
 - [GameDiscoverCo newsletter](https://gamediscover.co/): ongoing analysis of Steam discovery and demo performance

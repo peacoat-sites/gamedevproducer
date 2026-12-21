@@ -2,11 +2,11 @@
 title: "Steam Next Fest and Sale Dates 2027: Developer Calendar"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-10-06
+lastmod: 2026-12-21
 slug: "steam-sale-dates"
 categories: ["publishing"]
 tool: true
-description: "Steam Next Fest February 2027 plus every seasonal sale and themed fest for 2026 and 2027, with registration deadlines and a discount eligibility checker."
+description: "Steam Next Fest June 2027 (February 2027 is cancelled) plus every seasonal sale and themed fest for 2026 and 2027, with registration deadlines and a discount eligibility checker."
 image: "/img/heroes/26580905.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
@@ -16,7 +16,7 @@ faqs:
   - q: "When is the next Steam sale?"
     a: "The Steam Autumn Sale 2026 runs October 1 to October 8, 2026, followed by the Winter Sale from December 17, 2026 to January 4, 2027. In 2027 the Spring Sale runs March 18 to 25 and the Summer Sale June 24 to July 8. Valve's events start and end at 10am Pacific."
   - q: "When is the next Steam Next Fest?"
-    a: "Steam Next Fest: October 2026 runs October 19 to 26, 2026. The next editions are February 22 to March 1, 2027 (registration closes January 10, 2027) and June 14 to 21, 2027 (registration closes April 25, 2027)."
+    a: "Steam Next Fest: October 2026 ran October 19 to 26, 2026. Valve cancelled the February 2027 edition on November 30, 2026, so the next one is June 14 to 21, 2027 (registration closes April 25, 2027)."
   - q: "Can I put my game in a Steam sale right after launch?"
     a: "Not for the first 30 days. Steam blocks discounts for 30 days after release, for both Early Access and full release, and seasonal sales do not override that. The one exception is an optional launch discount of up to 40 percent, running 7 to 14 days, which you must set up before release."
   - q: "How long do I have to wait between Steam discounts?"
@@ -38,12 +38,12 @@ Use the deadline tracker to see what is due next, and the checker to find out wh
 | Steam Autumn Sale 2026 | Oct 1 to Oct 8, 2026 | Opt in through Steamworks before the sale |
 | Steam Next Fest: October 2026 | Oct 19 to Oct 26, 2026 | Registration closed Aug 31, 2026 |
 | Steam Winter Sale 2026 | Dec 17, 2026 to Jan 4, 2027 | Release by Nov 16, 2026 to clear the 30-day release cooldown |
-| Steam Next Fest: February 2027 | Feb 22 to Mar 1, 2027 | Register by Jan 10, 2027 |
+| Steam Next Fest: February 2027 | Cancelled by Valve on Nov 30, 2026 | Registered games were removed; they can register for June |
 | Steam Spring Sale 2027 | Mar 18 to Mar 25, 2027 | Release by Feb 15, 2027 to be eligible |
 | Steam Next Fest: June 2027 | Jun 14 to Jun 21, 2027 | Register by Apr 25, 2027 |
 | Steam Summer Sale 2027 | Jun 24 to Jul 8, 2027 | Release by May 24, 2027 to be eligible |
 
-All of Valve's seasonal sales and Next Fests start and end at 10am Pacific.
+All of Valve's seasonal sales and Next Fests start and end at 10am Pacific. Valve cancelled the February 2027 Next Fest on November 30, 2026, citing its review backlog, and is targeting June 14 to 21, 2027 for the next edition ([Shacknews](https://shacknews.com/article/151510/steam-next-fest-feb-2027-canceled)). Dates checked December 21, 2026.
 
 ## How seasonal sales work for developers
 
@@ -59,7 +59,7 @@ Being in a sale is not the same as being featured in it. Plan your discount arou
 
 Next Fest is Valve's free demo showcase, run three times a year. For a game that qualifies, it is one of the biggest wishlist opportunities on the platform, and the work starts about two months before it.
 
-1. **Registration deadline (six to seven weeks out).** Miss it and you wait for the next edition. October 2026 closed on August 31; February 2027 closes January 10; June 2027 closes April 25.
+1. **Registration deadline (six to seven weeks out).** Miss it and you wait for the next edition. October 2026 closed on August 31; February 2027 was cancelled; June 2027 closes April 25.
 2. **Trailer pull (five to six weeks out).** Valve pulls trailers for the official Next Fest trailer, so your store-page trailer needs to be your best footage by then.
 3. **Press Preview submission (four to five weeks out).** Submit your demo build and store page for review by this date if you want the demo live when press and creators get early access.
 4. **All items submitted (two to three weeks out).** The final deadline for everything Valve needs to review.

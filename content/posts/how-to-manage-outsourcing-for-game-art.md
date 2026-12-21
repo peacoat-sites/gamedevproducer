@@ -1,5 +1,5 @@
 ---
-title: "Game Art Outsourcing: Cut Costs 25% Without Quality Loss"
+title: "Game Art Outsourcing: How to Manage Vendors Without Losing Quality"
 date: 2026-11-16T05:38:09.246751+00:00
 draft: false
 description: "Learn proven strategies to manage game art outsourcing effectively, reduce expenses, and maintain quality standards for your development team."

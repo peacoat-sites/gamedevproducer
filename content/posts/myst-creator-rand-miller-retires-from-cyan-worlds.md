@@ -70,10 +70,6 @@ Copy the sequencing. Promote the people already doing the job. Keep the team sma
 
 Don't copy the timeline. Cyan has had decades to build a franchise and an audience, and Myst's reputation can carry a Kickstarter that a first-time studio's name can't. You're not behind if you can't match it. You're just earlier.
 
-## Closing
-
-Miller steps aside on Jan. 1, 2027, and the studio he co-founded goes into its 40th year with leaders who've been steering since 2019, a new Myst game in progress, and a canceled project as a reminder of what the market wouldn't buy. That's a more useful survival story than a hit. Staying alive is mostly unglamorous: keep costs low, keep your audience close, and make the next decision with the information you actually have.
-
 ## What this means for producers
 
 Cyan's announcement points to a few planning habits that transfer to smaller studios.
@@ -83,6 +79,8 @@ Cyan's announcement points to a few planning habits that transfer to smaller stu
 - **Budget for thin years.** Cyan admits it was not profitable in lean stretches. Track which owned assets keep earning between projects, and flag any plan that depends on a single release.
 - **Protect the next project.** After a cancellation, document what the team learned and what can be shown publicly, so the dead project does not drain the next one.
 - **Treat audience as a funding line.** Direct audience support worked for Cyan's Kickstarter. Plan time to build that audience early, and pair it with other sources such as grants.
+
+Miller steps aside on Jan. 1, 2027, and the studio he co-founded goes into its 40th year with leaders who've been steering since 2019, a new Myst game in progress, and a canceled project as a reminder of what the market wouldn't buy. That's a more useful survival story than a hit. Staying alive is mostly unglamorous: keep costs low, keep your audience close, and make the next decision with the information you actually have.
 
 ## Sources
 
