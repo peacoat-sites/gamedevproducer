@@ -94,7 +94,7 @@ If you love being in the work, shipping builds, unblocking people daily, the EP 
 
 ## Sources
 
-- [Game Developers Conference (GDC Vault)](https://gdcvault.org): Production and postmortem talks from working developers.
+- [Game Developers Conference (GDC Vault)](https://www.gdcvault.com/): Production and postmortem talks from working developers.
 - [Perforce Plan (formerly Hansoft) documentation](https://www.perforce.com): Product docs for a planning tool built for game teams.
 - [Scrum Alliance](https://www.scrumalliance.org): Certified ScrumMaster information and agile reference material.
 - [Project Management Institute](https://www.pmi.org): PMP certification and project management standards.

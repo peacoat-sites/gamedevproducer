@@ -26,11 +26,11 @@ This isn't an abstract scheduling hiccup. According to [Ars Technica's reporting
 
 ## Why the event broke
 
-The numbers explain the cancellation better than any press statement. Next Fest launched in June 2023 with just under 900 demos. The October 2026 edition had 7,240. That's roughly an eightfold increase in about three and a half years, and every one of those demos needs review before it can participate.
+The numbers explain the cancellation better than any press statement. The June 2023 Next Fest had just under 900 demos. The October 2026 edition had 7,240. That's roughly an eightfold increase in about three and a half years, and every one of those demos needs review before it can participate.
 
 | Edition | Demos |
 | --- | --- |
-| June 2023 (launch) | Just under 900 |
+| June 2023 | Just under 900 |
 | October 2026 | 7,240 |
 
 Review capacity clearly didn't scale at the same rate. Whatever the cause of the crowding, whether more tools making it easier to ship a build, more studios chasing the same visibility, or AI-assisted production lowering the bar for a playable demo, the queue outran the process. Developers in the Ars piece also point to AI-driven crowding on Steam generally, which is the kind of pressure that doesn't go away when June arrives.

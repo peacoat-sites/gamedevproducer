@@ -124,12 +124,12 @@ Documented wins are negotiating power, so keep your own production records even 
 
 For grounding, two books earn their place on a producer's shelf: *[The Art of Game Design](https://www.amazon.com/s?k=the+art+of+game+design+jesse+schell+book&tag=contentportfo-20)* by Jesse Schell for design fundamentals that make you harder to underpay, and *[Blood, Sweat, and Pixels](https://www.amazon.com/s?k=blood+sweat+and+pixels+jason+schreier+book&tag=contentportfo-20)* by Jason Schreier for an honest look at what production really looks like under pressure.
 
+Producers are chronically underpaid relative to their actual impact on whether a game ships, ships well, and ships on time. The people around you often do not fully see that work, which means you have to be the one who names its value. Know your number, know how you got to it, and do not apologize for asking.
+
 ## Sources
 
 - [GDC 2025 Game Industry Salary Report](https://gdconf.com/article/us-game-development-salaries-in-2025-what-our-latest-industry-report-reveals/)
 - [Newzoo PC and Console Gaming Report (revenue and playtime)](https://gameworldobserver.com/2024/04/03/newzoo-pc-console-market-report-revenue-playtime-growth)
 - [Glassdoor: Game Producer salaries](https://www.glassdoor.com/Salaries/game-producer-salary-SRCH_KO0,13.htm)
-- [PayScale: Video Game Producer salary](https://www.payscale.com/research/US/Job=Video_Game_Producer/Salary)
+- PayScale: Video Game Producer salary
 - [Levels.fyi](https://www.levels.fyi) for self-reported total compensation
-
-Producers are chronically underpaid relative to their actual impact on whether a game ships, ships well, and ships on time. The people around you often do not fully see that work, which means you have to be the one who names its value. Know your number, know how you got to it, and do not apologize for asking.

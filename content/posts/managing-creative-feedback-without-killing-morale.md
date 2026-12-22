@@ -85,14 +85,6 @@ Every feedback session should end with a specific, agreed task. Not "rework the 
 
 ## The Public vs. Private Feedback Rule
 
-| Feedback Type | Best Format |
-|---|---|
-| High-level creative direction | Async, written, before live session |
-| Substantive critique on specific work | 1:1, before group review |
-| Positive callouts, shared learnings | Group session, great use of the format |
-| Directional pivots or scope changes | 1:1 first, then communicated to group |
-| Quick iterative notes | Async tool comments (Shotgrid, Frame.io, etc.) |
-
 To be blunt: most group critique sessions in game dev are run badly. They default to senior people talking and junior people nodding. That's not useful for quality and it's actively harmful to psychological safety, which [Google's re:Work research on team effectiveness](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness) lists first among five dynamics of effective teams.
 
 A workable model:

@@ -51,14 +51,6 @@ Use a dedicated tool. **EasyRetro** and **Parabol** both work well for remote te
 
 ## Choosing a Format That Fits Your Team's Current Needs
 
-| Format | Best For | Watch Out |
-|---|---|---|
-| Start / Stop / Continue | New teams, first 3-4 retros | Gets repetitive; low specificity |
-| 4Ls (Liked, Learned, Lacked, Longed For) | Mid-project reflection, mid-size teams | "Longed For" can turn into wishlist complaints |
-| Mad / Sad / Glad | Teams processing a rough sprint | Can get emotional; needs a skilled facilitator |
-| Timeline Retro | End of milestone or full project | Time-intensive; great for root cause analysis |
-| Sailboat / Speedboat | Quarterly or quarterly goals retro | Works beautifully for strategic reflection |
-
 The classic Start/Stop/Continue is fine for teams new to retros. But it gets stale fast, and "continue doing good stuff" is rarely actionable.
 
 Here are common formats and when they work:

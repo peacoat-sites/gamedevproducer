@@ -136,7 +136,7 @@ A good retro also records a few numbers: how many hours the core loop took to re
 
 - [Global Game Jam](https://globalgamejam.org): Official event site with current rules, FAQs and participation guidelines.
 - [Ludum Dare](https://ldjam.com): Official site with current rules for Compo and Jam categories and submission requirements.
-- [itch.io Creator Documentation](https://itch.io/docs/creators): Official guidance on uploading, butler and page setup for game jams.
+- [itch.io Creator Documentation](https://itch.io/docs/creators/getting-started): Official guidance on uploading, butler and page setup for game jams.
 - [Game Developers Conference Vault](https://gdcvault.com): Archive of production and postmortem talks, including many free sessions.
 - [Git LFS documentation](https://git-lfs.com): Official documentation for handling large binary files in Git.
 

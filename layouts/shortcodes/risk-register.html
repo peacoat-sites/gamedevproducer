@@ -13,7 +13,7 @@
   <div class="gp-btns"><button type="button" class="gp-pri" id="rr-add">Add blank risk</button><button type="button" id="rr-csv">Download CSV</button><button type="button" id="rr-print">Print</button><button type="button" id="rr-reset">Clear all</button></div>
   <details class="gp-imp" style="margin-top:12px"><summary style="cursor:pointer;font-weight:700;font-size:.88rem;color:var(--accent,#4338ca)">Paste from AI or a spreadsheet</summary>
     <p class="gp-note" style="margin:6px 0">One row per line, columns in this order: <strong>Risk, Area, Likelihood (1-5), Impact (1-5), Owner, Mitigation</strong>. CSV, tab-separated (copied from Sheets or Excel) and Markdown tables all work. A header row is skipped.</p>
-    <textarea id="rr-paste" style="min-height:110px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem"></textarea>
+    <textarea id="rr-paste" aria-label="Paste risks" style="min-height:110px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem"></textarea>
     <div class="gp-btns"><button type="button" class="gp-pri" id="rr-import">Add these rows</button><span id="rr-imsg" style="font-size:.84rem;align-self:center"></span></div>
   </details>
   <div class="gp-out">

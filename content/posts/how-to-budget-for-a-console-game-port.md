@@ -97,7 +97,7 @@ Who shouldn't port? Teams whose game is still changing weekly. Port a stable bui
 ## Sources
 
 - [Nintendo Developer Portal](https://developer.nintendo.com): program access and requirements for Switch development (NDA-gated).
-- [PlayStation Partners](https://partners.playstation.com): developer program information for PlayStation platforms.
+- [PlayStation Partners](https://partners.playstation.net/): developer program information for PlayStation platforms.
 - [Xbox Developer Program (ID@Xbox)](https://www.xbox.com/en-US/developers/id): program overview and application process for Xbox.
 - [Unity Documentation, Platform Development](https://docs.unity3d.com): build and platform guidance for Unity projects.
 - [Unreal Engine Documentation, Platform Development](https://dev.epicgames.com/documentation/en-us/unreal-engine): packaging and platform guidance for Unreal.

@@ -122,7 +122,7 @@ Studios that avoid chronic crunch aren't less ambitious. They're more discipline
 
 **They protect the schedule.** Scope changes require timeline changes. Always. Not sometimes. Always. This makes people respect the schedule because they know it's real.
 
-**They limit work in progress.** [Kanban approaches to game development](https://www.gameproducerhq.com/kanban-vs-scrum-for-game-development-which-to-use/) often work better than fixed sprints for this reason. You finish things before starting new things. This prevents the context switching that creates perceived crunch.
+**They limit work in progress.** Kanban approaches to game development often work better than fixed sprints for this reason. You finish things before starting new things. This prevents the context switching that creates perceived crunch.
 
 **They measure and track sustainability metrics.** Average hours per week. Time-off taken. Sick days. These numbers matter to the production plan. If they're moving wrong, the plan gets adjusted before people break.
 

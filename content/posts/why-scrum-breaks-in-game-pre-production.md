@@ -98,17 +98,6 @@ Here's a step-by-step approach that works:
 
 ## Signs Your Pre-Production Scrum Is Actively Hurting You
 
-
-| Scrum Element | Pre-Production Alternative |
-|---|---|
-| Sprint backlog of tasks | Risk register of open questions, ranked by impact |
-| Two-week sprints | Variable-length exploration cycles (1, 2, or 4 weeks) tied to specific decisions |
-| Velocity tracking | Decision throughput: how many key questions answered per month |
-| Sprint review demo | Playable prototype review with explicit "what did we learn" debrief |
-| Definition of Done | Explicit "question answered" criteria written before the experiment starts |
-| Daily standup | Shorter, question-focused check-ins: what's blocking a decision? |
-
-
 If you're unsure whether this applies to your current project, look for these signals:
 
 As a rough planning assumption, treat it as a warning sign when more than 20% of tickets sit in "In Progress" at any given time and have been there for more than five days. Your team is spending significant time in backlog grooming sessions but nobody's confidence in the schedule has improved. The same creative questions keep coming up in retrospectives without resolution. Your velocity graph is erratic enough that it provides no forecasting value. And the clearest warning sign of all: your creative director or lead designer has quietly stopped engaging with the process because they feel like the board doesn't reflect what they're actually doing.

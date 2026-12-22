@@ -266,6 +266,7 @@
     <div class="post-content">
       {{ .Content }}
     </div>
+    {{ if not (partial "is-legal.html" .) }}{{ partial "next-steps.html" . }}{{ end }}
     {{ partial "article-feedback.html" . }}
   
 {{- if .Params.faqs }}
