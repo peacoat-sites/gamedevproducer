@@ -1990,6 +1990,8 @@ def publish_site(site_name: str, count: int):
                 article = generate_article(keyword, site, persona, priority, voice_style=voice["style"], stats_mode=stats_mode)
             print(f"    Article: {len(article['content'])} chars")
             article["content"] = _fact_check(article["content"], niche)
+            if topical and topical.get("sources"):
+                article["content"] = _ensure_sources(article["content"], topical["sources"])
 
             try:
                 article["content"] = enrich.link_sources(article["content"], keyword, ANTHROPIC_API_KEY)
