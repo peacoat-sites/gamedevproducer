@@ -2,7 +2,7 @@
 title: "How to Make a Game Design Document Your Team Will Use"
 date: 2026-06-04T12:23:59.741108+00:00
 draft: false
-description: "Make a game design document with five core sections (pitch, mechanics, content, game feel, open questions) and keep it current as the game changes."
+description: "A game design document is a short shared reference for your team: a one-page pitch, mechanics, content inventory, game feel, and open questions."
 image: "/img/heroes/9572697.jpg"
 categories: ["production"]
 tags: ["design documents", "documentation"]
@@ -25,14 +25,32 @@ faqs:
     a: "At minimum, a one-page pitch, core mechanics, a content inventory, game feel and reference material, and a list of open questions. Add narrative, audio, or monetization sections only if your project needs them, and consider keeping those in separate documents owned by the people responsible for them."
   - q: "What is the difference between a GDD and a pitch document?"
     a: "A pitch document is built to convince a publisher or investor, so it leads with the hook, the audience, and the core experience. A GDD is a working tool for the team, so it adds enough mechanical detail that someone could build a prototype from it. The one-page pitch at the top of a GDD can double as the start of a pitch document."
+  - q: "Is a game design document the same as a spec?"
+    a: "No. A GDD's real job is to give the team a shared mental model of the game and a reference point for disagreements. It can take on other roles, but only if you choose one deliberately instead of trying to be a spec, a creative bible, and an onboarding manual at once."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 
 **To make a game design document, build a short, shared reference from five sections: a one-page pitch, core mechanics, a content inventory, game feel and references, and open questions.** The content inventory is the producer's main scoping tool, and open questions with decision deadlines show which calls still need closing. Length and format depend on the audience: a solo developer needs a decision journal, a team needs something programmers, artists and producers can all read, and a publisher pitch leans toward a pitch deck.
 
 The rest of the article covers what a GDD is for, each section in detail, length and wiki tooling, keeping the document current, a "what this game is not" section for scope control, and making it readable for non-designers.
+
+## What is a game design document?
+
+A game design document (GDD) is a shared reference that gets a whole team to the same mental model of the game, and gives them a place to go when they disagree about a design call. It is not meant to be a spec, a legal record, a creative bible, and an onboarding manual all at once. Pick the job it does.
+
+A GDD that actually gets used usually contains five parts:
+
+- **One-page pitch:** a logline, a target player description, a core experience statement, and a short paragraph on the primary mechanic.
+- **Core mechanics:** how the game works, specific enough that someone could build a prototype without asking questions.
+- **Content inventory:** levels, characters, items, and enemy types, mainly for scope conversations.
+- **Game feel and reference:** how the game should feel, backed by reference games and short video clips.
+- **Open questions:** undecided items, each with a decision deadline.
+
+The audience changes the shape of the document. For a solo developer it works as a decision journal. For a team it has to be readable by programmers, artists, and producers. For a publisher it leans toward a pitch deck with mechanical detail.
+
+Length matters less than clarity. A GDD should be as short as possible while still being unambiguous. A great one can run eight pages and a terrible one can run three hundred.
 
 ## What a GDD Is Actually For
 

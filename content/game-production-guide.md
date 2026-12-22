@@ -2,9 +2,9 @@
 title: "Game Production: What Producers Do to Ship a Successful Game"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 slug: "game-production-guide"
-description: "Game production is turning a creative vision into a shipped game. Producers own the how and when: phases, scope, schedule, risk, launch and live ops."
+description: "Game production turns a creative vision into a shipped game. See what producers own: phases, scope, schedule, risk, launch and live ops."
 image: "/img/heroes/219377.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
@@ -21,11 +21,29 @@ faqs:
     a: "Game production is the work of turning a creative vision into a shipped, and often still-running, game. It covers deciding what to build, in what order, with whom, by when and for how much, then keeping the plan honest as reality arrives. Producers coordinate the people, schedule, budget and risk so the team can ship."
   - q: "What is game production management?"
     a: "Game production management is the day-to-day practice of planning, tracking and steering a game project. It includes scoping, scheduling, budgeting, running sprints or flow-based boards, managing risk and quality, and leading the team. The goal is to make problems visible early and decisions cheap."
+  - q: "Why do game projects fail?"
+    a: "Postmortem research is consistent that most problems come from people and planning, not technology. Common causes include risks that were seen but never raised, silent scope growth, and skipped or blurred phase gates."
 ---
 
 **Game production is the work of turning a creative vision into a shipped, and often still-running, game, and the producer's job is to own the "how" and the "when".** A successful game needs a plan that makes the date, money, team and scope explicit, with honest buffer before every gate. Producers prove the game is fun and feasible before production money is spent, give each risk an owner early, and stop scope from growing silently. The details shift with studio size and platform.
 
 This guide follows the order of a project: the producer's role, phases, planning, weekly running, risk and quality, documentation, leading the team, shipping, live operations, funding, postmortems and the producer career, with calculators and templates at each stage.
+
+## What is game production and how does it work?
+
+Game production is the work of turning a creative vision into a shipped, and often still-running, game. Producers own the "how" and the "when", while design and creative leads own the "what".
+
+A project usually moves through these stages:
+
+1. **Prove the idea.** Show the game is fun and feasible before production money is spent.
+2. **Plan.** Make the date, the money, the team and the scope explicit, with honest buffer before every gate.
+3. **Build against milestones.** Produce content with clear exit criteria for each milestone, such as first playable, alpha, beta and gold.
+4. **Run the work week to week.** Use sprints where work is predictable and flow where it is not, so problems show up early.
+5. **Manage risk, scope and quality.** Give each risk an owner, stop scope from growing silently and set the bug bar before certification pressure sets it.
+6. **Ship.** Plan for platform certification, store review and launch timing, with time to fail and resubmit.
+7. **Operate.** A live game needs a reliable content cadence, rollback plans and metrics that guide what to build next.
+
+Most expensive failures come from skipping or blurring a gate. The details vary with studio size and platform, but the logic stays the same.
 
 ## 1. What producers actually do
 

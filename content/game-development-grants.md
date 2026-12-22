@@ -2,11 +2,11 @@
 title: "Video Game Grants and Tax Credits (2026): 22 Verified Programs for Game Developers"
 hide_title: true
 date: 2026-10-06
-lastmod: 2026-12-08
+lastmod: 2026-12-22T16:00:00Z
 slug: "game-development-grants"
 categories: ["budgeting"]
 tool: true
-description: "Find video game grants and tax credits by country: 22 verified programs with amounts, eligibility and deadlines, plus how grants differ from tax credits."
+description: "Video game grants come from national funds, provincial agencies and Epic Games. See 22 verified programs by country, plus tax credits and eligibility."
 image: "/img/heroes/4974916.jpg"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
@@ -27,6 +27,8 @@ faqs:
     a: "Video game grants come from national and regional funders, such as film and media institutes, provincial agencies and the European Union, and from engine makers like Epic Games. The directory above lets you filter by region, type and stage so you can see which programs fit your studio. Always confirm details on the funder's official program page before you apply."
   - q: "How do I get a game development grant?"
     a: "First find programs that match your country, company type and project stage. Then check that you meet the eligibility rules, prepare a costed budget and production schedule, and submit before the application window closes. Our step-by-step guide on how to apply for a game development grant covers each part of the application."
+  - q: "Do video game grants require a company in the country?"
+    a: "Usually yes. Almost every public program is tied to a country, province or state, and some also require local ownership and control as well as a local address. Epic MegaGrants is an exception, since it checks what you are building with rather than where you are based."
 ---
 
 Video game development grants exist in the US, Canada, the UK, the EU and beyond, from national funds and provincial agencies to engine makers like Epic Games, and the list below shows which ones you can apply for. Public money for games exists in more places than most developers realize, but it is scattered across national film institutes, provincial agencies, tax authorities and engine makers, each with its own rules. This directory pulls 22 of the most useful programs into one place, with what each one funds, how much, who can apply and when.
@@ -42,6 +44,32 @@ Every entry was checked against the official program page or the funder's own an
 **Tax credits and rebates** are rules-based. If your company and your spending qualify, you claim a percentage of what you spent, usually after the fact through your tax return or a rebate application. The UK's VGEC, Ireland's Section 481A credit, France's CIJV, the Canadian provincial credits, Australia's Digital Games Tax Offset and New Zealand's GDSR are in this group. They reward real spending in the country, so they do not help before you have money to spend, but they can be the largest source of public funding over a full production.
 
 Many studios stack the two. Most programs cap the share of a project that public money can cover: Ontario Creates funds up to 50% of Ontario costs, Creative Europe up to 60% of eligible costs, and the CNC caps its fund at 50%. Every program asks you to disclose other public funding.
+
+## What video game grants can developers apply for?
+
+Video game grants come from national and regional funders, from the EU and from engine makers. Most are tied to where your company is based, so the right program depends on your country, your stage and what you are building.
+
+**Competitive grants (apply and be assessed):**
+
+- **UK:** UK Games Fund
+- **Canada:** Canada Media Fund, including its Prototyping Program, and Ontario Creates
+- **EU:** Creative Europe MEDIA
+- **France:** the CNC's FAJV
+- **Germany:** federal games funding
+- **Global:** Epic MegaGrants, which is tied to what you build rather than where you are based
+
+**Tax credits and rebates (claim a share of qualifying spending):**
+
+- **UK:** VGEC
+- **Ireland:** Section 481A
+- **France:** CIJV
+- **Canada:** provincial credits
+- **Australia:** Digital Games Tax Offset
+- **New Zealand:** GDSR
+
+Grants can help at the prototype or development stage, while tax credits only pay on money already spent. Public money usually covers only part of a project. Ontario Creates funds up to 50% of Ontario costs, Creative Europe up to 60% of eligible costs and the CNC up to 50%. Every program asks you to disclose other public funding.
+
+Use the filters above to narrow the 22 programs by region, type and stage, then confirm dates on the funder's own page.
 
 ## How to read eligibility
 

@@ -2,7 +2,7 @@
 title: "Game Development Roadmap: How to Build One (With Template)"
 date: 2026-06-12T11:58:23.150495+00:00
 draft: false
-description: "How to build a game development roadmap that holds up, with a milestone template: gates, the vertical slice, scope decisions, certification windows, and live-service content plans."
+description: "A game development roadmap is a milestone plan from First Playable to Gold. Learn the steps, a template, scope trade-offs and certification timing."
 image: "/img/heroes/7964147.jpg"
 categories: ["project management"]
 tags: ["production planning", "milestones", "launch planning"]
@@ -27,15 +27,31 @@ faqs:
     a: "Start with three to five milestones, each with a concrete, demonstrable definition such as what a player can do and who signs it off. Attach dates to milestones rather than individual tasks, and map the critical path, team capacity, and fixed external dates like certification windows. Give a target window for ship date until the Vertical Slice proves the game works."
   - q: "What should a game roadmap include?"
     a: "At minimum: major milestones with written definitions, milestone dates, the critical path, a rough capacity map, and known external dependencies such as platform submission deadlines. Leave out individual task assignments, weekly granularity, and speculative features that have not been decided."
+  - q: "Does an indie game need every milestone in its roadmap?"
+    a: "Usually not. Smaller teams probably do not need every gate, but they do need a shared, written definition of each one they use. For a project under two years, four or five major milestones is enough."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-10
+lastmod: 2026-12-22T16:00:00Z
 ---
 A game development roadmap is a milestone-based plan that shows where the project is going and how you will know you have arrived: First Playable, Vertical Slice, Alpha, Beta, and Gold, each with a concrete definition, plus the scope decisions, certification windows, and post-launch content plans around them. Most roadmaps fail because they are either dishonestly optimistic or so vague they're useless.
 
 The roadmap problem in game dev is specific and weird. Unlike software products shipping to millions of users with clean analytics and fast feedback loops, games have long creative development cycles, enormous scope uncertainty, and a finish line that keeps moving because "fun" is a design target, not a checkbox. The tools that work great for SaaS sprints don't translate cleanly. Scrum purists will tell you to run two-week sprints and hold your standups and trust the process. What they won't tell you is that a sprint velocity means almost nothing when your lead designer is prototyping a combat system that might get cut in month four.
 
 So let's talk about what actually makes a game development roadmap useful.
+
+## How do you make a game development roadmap?
+
+Build a game development roadmap around a few concrete milestones, attach dates to those milestones instead of tasks, and label each date with how confident you are in it. The steps:
+
+1. **Define four or five milestones.** For a project under two years, use gates such as First Playable, Vertical Slice, Alpha, Beta, and Gold. Write what each one means for your project so it can be shown to a publisher, investor, or playtest group without explanation.
+2. **Put the biggest risks first.** Ask what three things are most likely to kill the project, and answer them before the Vertical Slice.
+3. **Add the planning basics.** Record the critical path, a rough capacity map of people and disciplines, and immovable external dependencies such as certification windows and demo dates.
+4. **Attach confidence and trade-offs to dates.** Give firm dates for the next quarter, ranges for the two after, and themes beyond that. Note which scope gives way if a date slips.
+5. **Hold off on a ship date.** Give a target window until the Vertical Slice shows the game works.
+6. **Schedule backward from certification.** Plan from the submission date, not the store date.
+7. **Review at least monthly.** Do it more often in pre-production.
+
+The template below turns these steps into a table you can copy.
 
 ## Start with milestones, not tasks
 
