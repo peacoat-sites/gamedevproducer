@@ -11,7 +11,7 @@ author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 categories: ["production"]
-image: "https://images.pexels.com/photos/4523021/pexels-photo-4523021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/7988742.jpg"
 faqs:
   - q: "How do I choose between two game engines?"
     a: "Start with the language your team already knows, then check whether the engine is built for 2D or 3D. After that, compare pricing and royalties against your expected revenue, and prototype your core mechanic in your top two choices before deciding."

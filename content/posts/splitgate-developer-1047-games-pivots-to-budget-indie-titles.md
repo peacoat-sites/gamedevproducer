@@ -3,7 +3,7 @@ title: "Splitgate Developer 1047 Games Pivots to Budget Indie Titles"
 date: 2026-12-21T18:03:49.561304+00:00
 draft: false
 description: "Splitgate developer 1047 Games shifts focus to budget indie titles, moving away from large-scale multiplayer games. Learn about their strategic pivot."
-image: ""
+image: "/img/heroes/7862673.jpg"
 categories: ["trending"]
 tags: ["indie business", "live service", "industry news"]
 author: "Stephen Brenish"

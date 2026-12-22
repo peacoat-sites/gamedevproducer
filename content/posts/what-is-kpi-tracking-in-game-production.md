@@ -3,7 +3,7 @@ title: "KPI Tracking in Game Production: Metrics That Matter"
 date: 2026-12-16T03:54:54.139302+00:00
 draft: false
 description: "Learn how game studios use KPI tracking to measure development progress, player engagement, and financial performance throughout production."
-image: ""
+image: "/img/heroes/7876664.jpg"
 categories: ["metrics"]
 tags: ["production planning", "milestones", "revenue models"]
 author: "Stephen Brenish"

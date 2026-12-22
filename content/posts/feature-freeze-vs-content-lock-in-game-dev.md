@@ -3,7 +3,7 @@ title: "Feature Freeze vs Content Lock: When to Lock Your Game"
 date: 2026-12-19T14:29:05.367935+00:00
 draft: false
 description: "Understand the key differences between feature freeze and content lock in game development, and when to use each approach for successful launches."
-image: ""
+image: "/img/heroes/7414008.jpg"
 categories: ["milestones"]
 tags: ["production planning", "milestones", "scope management"]
 author: "Stephen Brenish"

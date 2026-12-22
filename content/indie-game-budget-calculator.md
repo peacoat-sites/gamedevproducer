@@ -7,7 +7,7 @@ slug: "indie-game-budget-calculator"
 tool: true
 categories: ["budgeting"]
 description: "Estimate indie game development cost: enter scope, team and platforms to get labor, platform fees, tools, audio, marketing, contingency and a break-even count."
-image: "https://images.pexels.com/photos/7491011/pexels-photo-7491011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/6801682.jpg"
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 author_slug: "stephen-brenish"

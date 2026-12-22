@@ -3,7 +3,7 @@ title: "When to Cancel a Game Project: 5 Signs It's Time to Quit"
 date: 2026-12-20T14:44:30.777741+00:00
 draft: false
 description: "Learn the key warning signs that indicate you should cancel a game project, from budget constraints to scope creep and team challenges."
-image: ""
+image: "/img/heroes/6804071.jpg"
 categories: ["strategy"]
 tags: ["risk management", "scope management"]
 author: "Stephen Brenish"
