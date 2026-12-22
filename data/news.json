@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "count": 36,
   "items": [
+    {
+      "source": "GamesIndustry.biz",
+      "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "GamesIndustry.biz",
+      "title": "New satirical comedy based on Bungie's development of Halo in the works",
+      "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "In Italy, an investigation has been launched against Microsoft over cloud gaming limits",
+      "url": "https://gameworldobserver.com/2026/12/22/in-italy-an-investigation-has-been-launched-against-microsoft-over-cloud-gaming-limits",
+      "date": "2026-12-22"
+    },
     {
       "source": "GamesIndustry.biz",
       "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
@@ -123,12 +141,6 @@
       "date": "2026-12-17"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
-      "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-      "date": "2026-12-17"
-    },
-    {
       "source": "Game World Observer",
       "title": "In 2026, mobile games are being released much more frequently than before, but they are earning less, according to analytics",
       "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics",
@@ -156,12 +168,6 @@
       "source": "Game Developer",
       "title": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
       "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
-      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
       "date": "2026-12-16"
     },
     {
@@ -211,12 +217,6 @@
       "title": "Bonfire Studios will close almost immediately after the release of its debut game",
       "url": "https://gameworldobserver.com/2026/12/08/bonfire-studios-will-close-almost-immediately-after-the-release-of-its-debut-game",
       "date": "2026-12-08"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "CD PROJEKT RED is open to acquiring other companies but does not plan to sell itself",
-      "url": "https://gameworldobserver.com/2026/12/07/cd-projekt-red-is-open-to-acquiring-other-companies-but-does-not-plan-to-sell-itself",
-      "date": "2026-12-07"
     }
   ]
 }
