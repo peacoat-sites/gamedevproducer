@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "Is production work for you?",
+  "intro": "Answer a few quick questions about what you want from your work.",
+  "start": "q_credit",
+  "nodes": {
+   "q_credit": {
+    "q": "Do you need clear credit for what you built?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_credit"
+     },
+     {
+      "label": "No",
+      "next": "q_creative"
+     }
+    ]
+   },
+   "q_creative": {
+    "q": "Do you want creative control over the game?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_design"
+     },
+     {
+      "label": "No",
+      "next": "q_conflict"
+     }
+    ]
+   },
+   "q_conflict": {
+    "q": "Do you hate conflict?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_conflict"
+     },
+     {
+      "label": "No",
+      "next": "out_fit"
+     }
+    ]
+   },
+   "out_credit": {
+    "tone": "warn",
+    "tag": "Credit comes second",
+    "title": "Production may frustrate you",
+    "text": "When production goes well, the team gets the praise. When it goes badly, you're the one explaining it.",
+    "cost": ""
+   },
+   "out_design": {
+    "tone": "warn",
+    "tag": "Consider design",
+    "title": "Consider design instead",
+    "text": "If you want creative control, go into design.",
+    "cost": ""
+   },
+   "out_conflict": {
+    "tone": "warn",
+    "tag": "Expect quiet friction",
+    "title": "Expect repeated disagreement",
+    "text": "Much of the job is quiet, repeated disagreement about time and scope. You'll struggle if you hate conflict.",
+    "cost": ""
+   },
+   "out_fit": {
+    "tone": "ok",
+    "tag": "Production may fit",
+    "title": "Production may suit you",
+    "text": "Production is mostly unblocking people, tracking risk, and communicating. Producers rarely make creative calls.",
+    "cost": ""
+   }
+  }
+ }
+}
