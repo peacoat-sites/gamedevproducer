@@ -49,6 +49,8 @@ In textbook terms, alpha means feature complete and content complete means all c
 
 Pre-Alpha is the phase most articles skip, but it's where the game actually gets built. There's no single industry standard for when Pre-Alpha starts, but practically it covers everything from concept lock through first playable.
 
+![A golden disc on top of stepped blocks](/img/heroes/z2-what-is-a-game-milestone-alpha-beta-gold.jpg)
+
 During Pre-Alpha you're doing foundational work: engine selection, core loop prototyping, pipeline setup, art style validation, and early tech spikes. Your team is small. Content is sparse. The builds you're shipping internally aren't representative of the final product and shouldn't be shown to anyone outside the core team.
 
 The milestone that ends Pre-Alpha is usually called "First Playable" or "Proof of Concept." This is a narrow, polished slice, as a rough planning assumption 10-15 minutes of gameplay, that proves the core mechanic works and the visual style is achievable. Publishers often fund or greenlight based on this deliverable. Don't treat it as a rough prototype. Treat it like a pitch. It's making a promise about what the full game will be.

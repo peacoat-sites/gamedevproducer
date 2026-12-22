@@ -55,6 +55,8 @@ My rule is that every date comes with a confidence level and a named scope trade
 
 The Vertical Slice milestone deserves extra attention here because it's where most roadmaps silently fail.
 
+![A winding road map with milestone flags crossing small game worlds](/img/heroes/z2-how-to-build-a-game-development-roadmap.jpg)
+
 The Vertical Slice is supposed to be a representative slice of your finished game: one level, one encounter, one complete loop, built to near-shipping quality. The point is to prove the concept before you commit to full production. What often happens is that the Vertical Slice becomes a showcase artifact built by your best people under crunch, completely disconnected from the production pipeline the rest of the team will use. Then Full Production starts and everything slows to a crawl because nobody built the actual systems during the VS, they built the *impression* of the systems.
 
 Producers approach this very differently. Some skip a formal VS entirely in favor of aggressive prototyping phases where the team is explicitly allowed to throw things away. Others treat the VS as a systems test, not a visual quality test. The specific approach matters less than the intent: use the pre-production phase to answer your highest-risk questions, not to build something impressive.

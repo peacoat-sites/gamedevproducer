@@ -64,6 +64,8 @@ Jira is the most powerful option on this list and the most likely to make your t
 
 Configured well, it's the strongest choice for teams above 15 people. Custom issue types for features, tasks, bugs, and asset reviews. Custom workflows that match your pipeline stages. Dashboards that give producers a live view of milestone readiness. The Jira + Confluence combination is genuinely hard to beat for mid-to-large studios that need documentation and task tracking under one roof.
 
+![A large planning board covered in colored cards](/img/heroes/z2-best-project-management-tools-for-game-studios.jpg)
+
 Cost: [free for up to 10 users](https://www.atlassian.com/software/jira/guides/more/jira-editions), then paid per user. Worth it at scale. Probably overkill below 10 people.
 
 **Hacknplan**

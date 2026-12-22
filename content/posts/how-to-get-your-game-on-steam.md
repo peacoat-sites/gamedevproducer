@@ -65,6 +65,8 @@ You do not need a registered company to publish, since individuals and sole prop
 
 Before anything else, you need a Steam account in good standing, then you apply for a Steamworks developer account at partner.steamgames.com. The application asks for business or individual details and payment information, because Valve needs to pay you eventually and needs to satisfy their own tax obligations. You'll go through a tax interview (W-9 for US individuals and entities, W-8 forms for international developers), and you'll need to provide banking details for direct deposit.
 
+![A storefront kiosk with a game box on display](/img/heroes/z2-how-to-get-your-game-on-steam.jpg)
+
 This setup step takes longer than people expect, especially for international developers dealing with W-8BEN or W-8BEN-E forms. Don't treat it as a 20-minute formality. Some developers have waited a week or more for their banking details to be verified. Start this before you think you need to.
 
 One common misconception: you do not need a registered LLC or corporation to publish on Steam. Sole proprietors and individuals can submit. That said, publishing under a business entity has real tax and liability advantages, and you should talk to an accountant who works with games if you're unsure which structure makes sense.

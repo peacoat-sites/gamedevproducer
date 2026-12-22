@@ -46,6 +46,8 @@ Seniority bands matter more than years. A junior is typically 0-2 years in role.
 
 Gameplay and engine programmers sit at the top of nearly every band. As a rule of thumb, a senior gameplay programmer at $180k is not an outlier. Why? Engine knowledge is rare. Most programmers never really learn one engine deeply; they cycle through jobs. If you can architect multiplayer systems, optimize rendering, or debug a shipping engine, studios will compete for you.
 
+![Four desks with different tools: a tablet, two computers and a clipboard with a magnifying glass](/img/heroes/z2-gamedev-salary-by-role-2026.jpg)
+
 The "High" market demand tag next to programmers isn't casual. Studios are actively struggling to hire senior engineers. If you're mid-level and capable, you have bargaining power right now. Mid-career programmers should test the market every 18-24 months. The window to jump a band closes if you stay put.
 
 ## Technical Artists Are Underrated

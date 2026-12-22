@@ -52,6 +52,8 @@ Perforce has exclusive checkout. Artist A locks character_hero_v001.fbx. Artist 
 
 It's worth being fair here, because the "AAA uses Perforce therefore Perforce is better" logic is sloppy.
 
+![Two vaults side by side with different doors](/img/heroes/z2-perforce-vs-git-for-game-version-control.jpg)
+
 Git is genuinely better for branching workflows. Branching in Perforce exists, but historically it's been heavier and slower to work with compared to Git's lightweight branching model. If your team is doing a lot of feature branches, hotfixes across branches, or code-heavy work (systems programmers, engine teams), Git's branching and merging is noticeably more fluid.
 
 Git is also free and self-hostable via GitLab, Gitea, or just GitHub for small repos. Perforce's Helix Core has a free tier: 5 users, 20 workspaces. Beyond that, you're paying for licenses. Commercial pricing is quote-based rather than a simple public price list, so get a quote before you budget. Per-seat licensing adds up quickly for a 20-person indie.

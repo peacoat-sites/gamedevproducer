@@ -47,6 +47,8 @@ Pull "game producer salary" from three sources and you get three very different 
 
 That is a spread of more than two to one for the same job title, and self-reported total compensation at large studios runs higher still. It is not measurement noise. It is the single most important thing to understand about producer pay: the word "Producer" means almost nothing on its own. What you earn is set by three things the averages bury: the size of the studio, the level of the role, and whether the game makes money once or makes money every day it stays live.
 
+![A person with a clipboard climbing stairs beside stacks of coins](/img/heroes/z2-game-producer-salary-ranges-by-studio-size-and-role.jpg)
+
 The last one is the one people miss.
 
 {{< take >}}

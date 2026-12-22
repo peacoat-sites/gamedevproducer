@@ -57,6 +57,8 @@ Pricing is the easy part of the decision, though. The harder part is fit.
 
 The most common solo-developer mistake is choosing an engine based on the games you like to play rather than the game you can realistically build alone.
 
+![A single developer at a small desk surrounded by four floating toy blocks shaped like different tools](/img/heroes/z2-best-game-engine-for-a-solo-developer.jpg)
+
 **2D games** (platformers, puzzle games, top-down action, narrative games): Godot or GameMaker are usually the best fit. Godot's scene system and GDScript are well suited to one person building a medium-complexity 2D game, and GameMaker is built around 2D from the ground up. Unity's 2D tools are capable, but it remains a 3D engine that supports 2D.
 
 **3D games with strong visuals and light systems** (atmospheric horror, exploration, walking sims): Unreal Engine 5 can be a strong fit. Features like Nanite and Lumen let one person reach visuals that used to need a team, and the Fab marketplace helps with assets. The cost is complexity: expect to spend real time learning the engine rather than building your game.

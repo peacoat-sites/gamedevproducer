@@ -3,7 +3,8 @@ title: "Myst Creator Rand Miller Retires From Cyan Worlds"
 date: 2026-12-18T15:11:43.617532+00:00
 draft: false
 description: "Legendary game designer Rand Miller retires from Cyan Worlds after decades creating immersive worlds. Learn about his legacy in adventure gaming history."
-image: "/img/heroes/9072322.jpg"
+image: "/img/heroes/z-myst-creator-rand-miller-retires-from-cyan-worlds.jpg"
+image_alt: "A mysterious small island with a stone tower, a dock and an open book on a pedestal, surrounded by calm water"
 categories: ["trending"]
 tags: ["career path", "industry news"]
 author: "Stephen Brenish"

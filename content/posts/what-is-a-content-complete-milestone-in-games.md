@@ -62,6 +62,8 @@ In textbook terms, alpha means feature complete and content complete means all c
 
 Here's the mistake that catches a lot of new producers: treating Content Complete and Feature Complete as the same thing. They are not, and conflating them will wreck your schedule.
 
+![A tiny game world with a castle, trees and a path sealed inside a glass dome with a closed padlock on its base](/img/heroes/z2-what-is-a-content-complete-milestone-in-games.jpg)
+
 Feature Complete means all the *systems* are in: combat mechanics, save system, economy logic, AI behaviors. The code plumbing. Content Complete means all the *stuff* that runs on those systems is in: the specific enemies, the specific shops, the specific missions.
 
 A game can be Feature Complete but have 30% of its content missing. Happens all the time on open-world projects where systemic work finishes months before world-fill catches up. It can also flip: teams that are Content Complete (all the levels are in the build) but not Feature Complete (the crafting system isn't done yet). Both are broken situations, just different kinds of broken.

@@ -7,7 +7,8 @@ slug: "steam-wishlist-to-sales"
 tool: true
 categories: ["publishing"]
 description: "Steam wishlist calculator that turns your wishlist count into first-week, first-month and first-year sales, using GameDiscoverCo's published benchmarks."
-image: "/img/heroes/669614.jpg"
+image: "/img/heroes/z-steam-wishlist-calculator.jpg"
+image_alt: "A large heart icon block feeding a conveyor belt that turns hearts into coins"
 author: "Stephen Brenish"
 author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevProducer, with 14+ years shipping and running live games at scale, previously as a Senior Program Manager at Blizzard Entertainment. Certified ScrumMaster."
 author_slug: "stephen-brenish"

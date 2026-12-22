@@ -47,6 +47,8 @@ The late-stage surprise is usually not one big bug. It's the platform edge cases
 
 Read the technical requirements documentation now, not six weeks before submission. All three major holders publish their requirements documents through their developer portals. Sony has the Technical Requirements Checklist (TRC). Microsoft has the [Xbox Requirements (XR)](https://docs.xbox.com/publishing/certification/console-cert-tested-requirements). Nintendo has their Guidelines documentation.
 
+![A game disc passing through a security gate with a green check mark light](/img/heroes/z2-console-game-certification-process-for-producers.jpg)
+
 These documents are dense, sometimes hundreds of items long, but they're your actual test plan. The ones that bite studios most often are:
 
 - **Save and load behavior**: Your game must handle corrupt or missing save data gracefully, without crashing or hanging.

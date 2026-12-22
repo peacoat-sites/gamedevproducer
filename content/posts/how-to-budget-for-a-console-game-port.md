@@ -3,7 +3,8 @@ title: "How to Budget for a Console Game Port: Costs and Timeline"
 date: 2026-12-17T15:17:30.402683+00:00
 draft: false
 description: "Learn how to budget for porting your game to consoles, including development costs, platform fees, and resource allocation strategies."
-image: "/img/heroes/8782572.jpg"
+image: "/img/heroes/z-how-to-budget-for-a-console-game-port.jpg"
+image_alt: "A simple rounded gamepad connected by a cable to a television, with stacks of coins beside it"
 categories: ["budgeting"]
 tags: ["production planning", "console certification"]
 author: "Stephen Brenish"
