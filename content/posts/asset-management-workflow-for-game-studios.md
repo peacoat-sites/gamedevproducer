@@ -94,7 +94,7 @@ The honest answer is that most indie and mid-size studios don't need a full DAM.
 
 Every asset should have a production status attached to it, visible without opening the file. The standard states are roughly: Concept, Blocked, In Progress, Ready for Review, Approved, Integrated, Deprecated. You can simplify or expand that, but every asset needs to be in exactly one state at any time.
 
-This matters most at the intersection of art and engineering. If a character model is "approved" in the art pipeline but hasn't been reviewed for polycount and LOD compliance by a technical artist, it's not actually approved. Build your status gates to reflect your actual review chain. The asset isn't done when the artist thinks it's done.
+This matters most at the intersection of art and engineering. If a character model is "approved" in the [art pipeline](/posts/what-is-a-game-production-pipeline/) but hasn't been reviewed for polycount and LOD compliance by a technical artist, it's not actually approved. Build your status gates to reflect your actual review chain. The asset isn't done when the artist thinks it's done.
 
 Track this in whatever tool your team already opens daily. If that's Jira, track it in Jira. If your team actually uses a shared Notion database, fine. The tool matters less than the fact that the status is authoritative and updated, not aspirational.
 

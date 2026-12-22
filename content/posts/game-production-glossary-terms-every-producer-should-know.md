@@ -35,7 +35,7 @@ Below are the terms that cause the most damage when people use them loosely, gro
 
 ## Scope and planning terms
 
-**Vertical slice.** A small piece of the game built to final quality, showing the whole experience: art, audio, UI, core loop, performance. It's a proof that the production pipeline works, not a demo. Publishers fund against it, and teams often fake it with throwaway tricks, which defeats the point. If your slice can't be built again at scale, it's a trailer with controls.
+**Vertical slice.** A small piece of the game built to final quality, showing the whole experience: art, audio, UI, core loop, performance. It's a proof that the [production pipeline](/posts/what-is-a-game-production-pipeline/) works, not a demo. Publishers fund against it, and teams often fake it with throwaway tricks, which defeats the point. If your slice can't be built again at scale, it's a trailer with controls.
 
 **Prototype.** Answers one question ("is this mechanic fun?") with the cheapest possible code. Throw it away. The common failure is shipping the prototype's codebase because it "mostly works."
 

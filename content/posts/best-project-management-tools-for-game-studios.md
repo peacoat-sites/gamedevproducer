@@ -2,7 +2,7 @@
 title: "Project Management Tools for Game Studios: Jira, Notion, HacknPlan"
 date: 2026-06-01T15:37:29.227786+00:00
 draft: false
-description: "The best project management tools for game studios, including Jira, Notion and HacknPlan, plus how to manage contractors and a framework to choose."
+description: "The best project management tools for game studios, including Jira, Notion and HacknPlan, plus guest access and costs for managing contractors in each one."
 image: "/img/heroes/10376020.jpg"
 categories: ["project management"]
 tags: ["dev tools", "production planning"]
@@ -11,14 +11,16 @@ author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevP
 slug: "best-project-management-tools-for-game-studios"
 affiliate_disclosure: true
 faqs:
+ - q: "What is the best tool for managing contractors on a game project?"
+   a: "For a small studio, HacknPlan or Trello with one board per contractor is usually enough, and Notion works well for briefs. Studios already on Jira can add guests on the Standard plan. For large volumes of outsourced art, Autodesk Flow Production Tracking (formerly ShotGrid) has review tools built for vendors. Contracts and payments need a separate service."
  - q: "Does every game studio need dedicated project management software?"
-   a: "A two-person project with a six-month timeline can survive on a shared spreadsheet and a weekly call. Once you hit three or more people, meaningful scope, or any external deadline (publisher, platform, Early Access), you need something structured. The cost of a tool is almost never the issue. The cost of coordination failures at $5,000 lost dev time per week makes a paid per user subscription look embarrassing."
+   a: "A two-person project with a six-month timeline can survive on a shared spreadsheet and a weekly call. Once you hit three or more people, meaningful scope, or any external deadline (publisher, platform, Early Access), you need something structured. The cost of a tool is almost never the issue. Losing days to missed handoffs costs far more than a per-user subscription."
  - q: "Is Jira actually worth learning for game dev?"
    a: "Yes, with caveats. Jira's learning curve is real, and the default setup is actively bad for game teams. But if you spend 20 hours upfront configuring custom workflows, issue types, and dashboards for game production, the ongoing ROI is significant. For studios above 15 people, Jira configured well beats every other general-purpose option. If you're below that, the overhead might not be worth it."
  - q: "How do you handle tools for remote or hybrid game teams?"
    a: "The same tools apply, but the discipline around them has to be stricter. Remote teams can't rely on hallway conversations to resolve ambiguity. Everything needs to live in the tool. Async stand-ups (written status updates in a dedicated channel or tool) replace the physical standup. Loom or similar async video tools are genuinely useful for design reviews and feedback that would otherwise require a scheduled meeting."
  - q: "What's the biggest mistake studios make with PM tools?"
-   a: "Using too many simultaneously. I've seen teams with tasks split across Jira, Notion, a Google Sheet, and a Trello board, with different disciplines 'preferring' different ones. That's not a tooling problem anymore, it's a culture problem. Pick one authoritative tool for task tracking. Everything else supports it or gets cut."
+   a: "Using too many simultaneously. It's easy to end up with tasks split across Jira, Notion, a Google Sheet, and a Trello board, with different disciplines 'preferring' different ones. That's not a tooling problem anymore, it's a culture problem. Pick one authoritative tool for task tracking. Everything else supports it or gets cut."
  - q: "When should a studio consider switching tools?"
    a: "When your current tool creates more work than it eliminates. Specific signs: producers spend more than 30 minutes a day just maintaining the tool; team members regularly bypass it for 'real' work tracking; you can't answer basic questions like 'how many tasks are blocked right now?' or 'what's the risk to the next milestone?' in under five minutes. Migration is painful, but the pain is finite. Living in the wrong tool costs you every single day."
  - q: "What is the best project management tool for a small indie game studio?"
@@ -27,7 +29,7 @@ faqs:
    a: "Prioritize dependency tracking across art, code and audio, a way to track asset status through pipeline stages, and milestone management that matches publisher and platform deadlines. The tool should also match your team size so it doesn't add overhead you can't maintain. If your team won't actually use it, the features don't matter."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T15:00:00Z
 ---
 Most game studios don't fail because they lack talent. They fail because nobody can answer "what is actually happening right now?" at 9am on a Monday morning. When a studio tracks work in several tools at once and none of them is authoritative, rebuilding a sprint history means digging through Slack threads and whiteboard photos. That's not a planning problem. That's a tooling problem, and it's more common than anyone in this industry likes to admit.
 
@@ -88,7 +90,7 @@ Cost: free for small teams, with paid plans per user after that.
 
 Notion is not a project management tool. It's a flexible workspace that many small studios use as one, and that distinction matters. For a 3-person indie, Notion databases can absolutely track tasks, milestones, and design documentation in one place. It's cheap, fast to set up, and the documentation capabilities are excellent.
 
-The problem surfaces around 8 to 10 people. Notion has no real dependency tracking, limited notification systems, and no native Gantt or timeline view that's actually maintained in real time. Studios that grow inside Notion often hit a wall and have to migrate everything, which is painful.
+The problem surfaces as the team grows. Notion has a timeline view and basic task dependencies, but no built-in idea of milestones, asset stages or builds, so someone has to design and maintain all of that by hand. Studios that outgrow it have to migrate everything, which is painful.
 
 Use it for documentation and design wikis. Be careful about using it as your single source of truth for task tracking if you plan to grow.
 
@@ -104,7 +106,27 @@ Cost: paid per user; get a quote for your team size.
 
 ## Managing Contractors and Outsourced Work
 
-Many game studios rely on outside artists, animators, audio designers and engineers, so contractor workflows deserve their own consideration. Look for a tool that lets you control what outside people can see, so contractors only access the tasks and assets relevant to them. Look for clear approval stages and version tracking for delivered work, plus simple status views that work across time zones without requiring a meeting. Of the tools above, ShotGrid is the most capable for vendor and review management, while Jira can handle contractor workflows if you configure permissions and approval states deliberately. For small indie teams, HacknPlan's stages and milestone view are usually enough to keep a few contractors aligned without heavy setup.
+When you hire outside artists, animators, audio designers or engineers, two questions decide which tool works: what does a guest cost, and how much can they see? This is how the common tools compare, from their pricing pages in December 2026:
+
+| Tool | Outside people for free? | What they can see | Good fit for |
+|---|---|---|---|
+| [HacknPlan](https://hacknplan.com/pricing/) | Unlimited read-only guests on Studio (€7.50 per seat a month, billed yearly) | Role permissions on Studio | Small studios with a few contractors who mostly receive tasks |
+| [Notion](https://www.notion.com/pricing) | 10 guests on the free plan | Only the pages you invite them to | Briefs, style guides and simple task lists |
+| [Trello](https://trello.com/pricing) | Single-board guests on Standard ($5 per user a month, billed yearly) | The board they're on; guests on several boards are billed as members | One board per contractor or vendor |
+| [Jira](https://www.atlassian.com/software/jira/pricing) | Guests on Standard ($8.48 per user a month) | Set by permissions, which the free plan doesn't have | Studios already running Jira |
+| Autodesk Flow (ShotGrid) | Ask for a quote | Review tools made for outside vendors | Large volumes of outsourced art |
+
+**Paying contractors is a separate job.** Task trackers don't handle contracts, tax forms or payments in other countries. Services such as [Deel](https://www.deel.com/pricing/) do, from $49 per contractor a month. With one or two contractors, a signed contract, an invoice and a bank transfer are usually enough. Our guide to [contracts for indie developers](/posts/contract-basics-for-indie-game-developers/) covers the clauses to include.
+
+A setup that works for most small teams:
+
+1. **Give each contractor one place to look.** A single board or page with their tasks, the brief, the file specs and the naming rules.
+2. **Write "done" into every task.** Format, resolution, file location and who approves it.
+3. **Use three review states:** submitted, changes requested, approved. Pay against "approved".
+4. **Limit access to what they need,** and remove it the day the contract ends.
+5. **Name one reviewer.** Conflicting notes from three people are the quickest way to pay for the same asset twice.
+
+For art in particular, our guide to [managing outsourced game art](/posts/how-to-manage-outsourcing-for-game-art/) goes through briefs, milestones and feedback rounds.
 
 ## How to Actually Choose: A Decision Framework
 
@@ -155,6 +177,7 @@ The best PM tool for your studio is the one your team will actually use, that yo
 
 ## Sources
 
+- [Notion pricing](https://www.notion.com/pricing), [Trello pricing](https://trello.com/pricing) and [Deel pricing](https://www.deel.com/pricing/): Guest limits and contractor costs, checked December 2026.
 - [Shortcut pricing](https://www.shortcut.com/pricing): Free and paid plans.
 - [HacknPlan pricing](https://hacknplan.com/pricing/): Plans for the game-specific tracker.
 - [Jira pricing (Atlassian)](https://www.atlassian.com/software/jira/pricing): Current free-plan limits and paid tiers.

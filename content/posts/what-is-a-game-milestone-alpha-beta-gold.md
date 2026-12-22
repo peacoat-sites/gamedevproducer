@@ -11,6 +11,14 @@ author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevP
 slug: "what-is-a-game-milestone-alpha-beta-gold"
 affiliate_disclosure: true
 faqs:
+ - q: "What does alpha mean in games?"
+   a: "Inside a studio, alpha means every planned feature is in the game, but content and quality are not final. When a game offers players an alpha, it usually means an early, limited test with missing content, bugs and possible progress wipes."
+ - q: "What does beta mean in games?"
+   a: "Inside a studio, beta means all content is in and the team is fixing bugs, improving performance and preparing for certification. For players, a beta is a test before launch, either closed (by invitation) or open to everyone."
+ - q: "What does pre-alpha mean?"
+   a: "Pre-alpha covers everything before all features are in: concept, prototypes and the first playable build. The team is still proving that the core idea, the look and the technology work."
+ - q: "Is alpha before beta?"
+   a: "Yes. The order is pre-alpha, alpha, beta, gold candidate, gold. Alpha is feature complete and beta is content complete."
  - q: "What's the difference between Alpha and Beta in game development?"
    a: "Alpha means all planned features are implemented but the game isn't content complete and has significant bugs. Beta means the game is content complete, meaning you can play it start to finish, and the team is focused on bug closure, performance, and preparing for platform certification. The boundary between them is content completion, not quality."
  - q: "Do indie studios need to follow these milestone definitions?"
@@ -27,11 +35,25 @@ faqs:
    a: "Going gold means the game has passed certification and is approved for manufacturing (for physical copies) or store submission (for digital). It does not mean the game is bug-free, only that it meets the minimum quality bar for release on its target platforms. Many games have a day-one patch already queued by this point."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T15:00:00Z
 ---
 You're three months into production on a mid-sized mobile RPG when the publisher emails asking for your Alpha build delivery date. Your lead programmer looks at you. Your art director looks at you. You look at the calendar. Nobody in the room agrees on what "Alpha" actually means, and now you're negotiating a contractual deadline against a definition your team has never formally discussed. This happens constantly, and it costs studios real money.
 
 In short: Alpha means every feature is implemented but content and quality are not final. Beta means all content is complete and the game is in a sustained quality campaign. Gold means the game is certified and approved for release. Milestone terminology sounds like basic industry vocabulary, but it's one of the most consistently misunderstood areas in game development. The labels are old, they're borrowed from software development, and different publishers use them slightly differently. What you need is a working framework that keeps your team aligned and protects you during publisher conversations.
+
+## What do pre-alpha, alpha and beta mean in games?
+
+The same words mean one thing inside a studio and another on a store page. The order is always the same: pre-alpha, alpha, beta, gold.
+
+| Stage | Inside the studio | When players see the label |
+|---|---|---|
+| Pre-alpha | Concept through first playable. The team is proving the core loop, the look and the tech. | Early footage or a very early test. Expect missing features and placeholder art. |
+| Alpha | Every feature is in, but content and quality are not final. QA ramps up. | A small, often invite-only test. Things break, and progress may be wiped. |
+| Beta | All content is in. The team fixes bugs, tunes performance and prepares for certification. | A larger closed or open test, often to check servers and balance before launch. |
+| Gold candidate | A build the team believes can ship. | Players rarely see this label. |
+| Gold | Certified and approved for release. | "The game has gone gold": the launch build is done. |
+
+The two uses don't have to line up. A studio can run a public "beta" while the internal milestone is still alpha, or sell an "alpha" for years through early access. If you're the producer, name both in the plan: the internal milestone with its exit criteria, and the public test with its own goal, dates and feedback owner. On Steam, [Playtest](https://partner.steamgames.com/doc/features/playtest) lets players request access from your store page, so a public test doesn't need to wait for an internal beta.
 
 ## Why Milestone Definitions Matter More Than You Think
 
@@ -82,26 +104,9 @@ Publishers reviewing an Alpha build are checking whether you've built what you p
 
 ## Beta: Content Complete, Quality Campaign Begins
 
-| Phase | Definition | Primary Focus |
-|---|---|---|
-| Pre-Alpha | Concept through first playable | Core loop, art style, tech validation |
-| Alpha | All features implemented | System stability, QA ramp |
-| Beta | All content complete | Bug closure, performance, certification |
-| Gold Candidate | Believed ship-ready | Final cert submission, regression |
-| Gold / RTM | Certified, released | Release, post-launch monitoring |
-
 Beta is where the game becomes the game. The defining characteristic: **content complete.** Every level is in. Every enemy type is in. Every cutscene, every item, every quest. The end credits play. You can finish the game.
 
 What Beta is not: ship-ready. The Beta phase is a sustained quality campaign. Your QA team is running full regression passes. You're closing bugs, tuning difficulty curves, and stress-testing multiplayer if your game has it. Platform certification requirements (Sony's TRC, the [Xbox Requirements or XR](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide), and Nintendo's Lotcheck) become a daily concern.
-
-Larger productions often break the later stages into a more granular sequence:
-
-| Phase | Definition | Primary Focus |
-|---|---|---|
-| Feature Complete / Alpha | All features implemented | System stability, QA ramp |
-| Beta | All content complete | Bug closure, performance, certification prep |
-| Gold Candidate (RC) | Believed ship-ready | Final cert submission, regression |
-| Gold / RTM | Certified, released | Release, post-launch monitoring |
 
 Turnaround on first-party submissions varies by platform and submission type. Microsoft's [certification guide lists an SLA](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide) of 4 business days for digital base final submissions and 5 business days for disc submissions, and a failed submission costs you the time to fix, rebuild and resubmit. Build your schedule assuming at least two submission attempts; the [console certification checklist](/console-certification-checklist/) helps you pass the first one. First submissions on complex titles often fail on at least one requirement.
 
@@ -141,6 +146,7 @@ Milestone definitions won't make your game good on their own, but blurry definit
 
 ## Sources
 
+- [Steam Playtest (Steamworks documentation)](https://partner.steamgames.com/doc/features/playtest): How players request access to a test from the store page.
 - [Certification step-by-step guide - Game Publishing Guide (Microsoft Learn)](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide): Xbox certification SLAs (4 and 5 business days) and Xbox Requirements testing.
 - [Certification (Certify) - Game Publishing Guide (Microsoft Learn)](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-overview): Products must be certified before release; time varies by platform and submission type.
 - [Certify a game - Game Publishing Guide (Microsoft Learn)](https://learn.microsoft.com/en-us/gaming/game-publishing/tutorial-xbox-managed/how-to-certify-a-game): How Xbox certification submission works; review time varies by submission type.

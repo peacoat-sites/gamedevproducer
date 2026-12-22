@@ -11,6 +11,8 @@ author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevP
 slug: "what-is-a-game-production-pipeline"
 affiliate_disclosure: true
 faqs:
+  - q: "What are pipelines in games?"
+    a: "A pipeline is the set route a piece of work follows from idea to finished build. Studios run several at once: a production pipeline for the whole game, plus art, animation, audio, content and build pipelines. A rendering pipeline is different. It is how the engine draws each frame."
   - q: "How long does a game production pipeline take?"
     a: "It depends entirely on scope. A solo developer making a short narrative game might run a production pipeline of 6-12 months. A mid-size AA studio making a 15-hour action game might be looking at 3-4 years across pre-production and full production. The pipeline isn't a fixed-length thing; it's scaled to the project, and one of a producer's core jobs is figuring out how to size it correctly against your actual team capacity."
   - q: "What's the difference between a production pipeline and a development pipeline?"
@@ -27,11 +29,27 @@ faqs:
     a: "A game engine pipeline usually refers to the part of the production pipeline where assets and features get imported into the engine and checked there. For art, that means getting a finished model, texture, or rig into the engine and reviewing it with tech art. For audio, it means integrating sound through middleware such as Wwise or FMOD. It is one section of the overall production pipeline, not a separate process."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T15:00:00Z
 ---
 A game production pipeline is the end-to-end process a team uses to make a game, from first concept to the build that ships, covering the people, tools, workflows, and handoffs in between. Most people asking "what is a game production pipeline?" want an org chart: Pre-Production flows to Production flows to Post-Launch, nice and clean. What they actually need to know is messier and more useful: a pipeline is a set of agreements about how work flows through a team. When those agreements fall apart, games die.
 
 Broken pipelines are a common way for projects to stall.
+
+## What are pipelines in games?
+
+In game development, a pipeline is the fixed route a piece of work takes from idea to finished build. The word gets used for several different things, so ask which one people mean:
+
+| Pipeline | What moves through it | Typical route | Where it tends to jam |
+|---|---|---|---|
+| Production pipeline | The whole game | Concept, pre-production, production, alpha, beta, release | Decisions left open from the phase before |
+| Art pipeline | Models, textures and environments | Concept, model, texture, import, review | Late feedback that sends finished work back |
+| Animation pipeline | Character movement | Rig, block out, polish, hook up in engine | Rigs that change after animation starts |
+| Audio pipeline | Sound, music and voice | Spot list, record or source, implement, mix | Levels and scenes that lock too late |
+| Content pipeline | Source files turned into engine-ready data | Export, convert, validate, package | Broken naming rules and manual steps |
+| Build pipeline | Code and content turned into a playable build | Commit, compile, test, package, distribute | Failed builds nobody owns |
+| Rendering pipeline | Each frame, inside the engine | Geometry, lighting, effects, final image | Frame time; this one belongs to engineers |
+
+A producer looks after the production pipeline and the handoffs between the others. The rendering pipeline is a graphics term and has nothing to do with scheduling, though it often comes up in the same conversation.
 
 ## The honest definition
 

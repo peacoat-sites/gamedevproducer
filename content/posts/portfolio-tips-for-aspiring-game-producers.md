@@ -2,7 +2,7 @@
 title: "Build Your Game Producer Portfolio: 5 Essential Steps"
 date: 2026-06-19T12:30:47.831841+00:00
 draft: false
-description: "Build a standout game producer portfolio with expert tips on showcasing projects, skills, and leadership to land your dream role in the industry."
+description: "How to build a game producer portfolio in five steps: which projects to pick, what goes in each case study, which production documents to show, and how to put it online."
 image: "/img/heroes/33357096.jpg"
 categories: ["careers"]
 tags: ["resume and portfolio", "career path"]
@@ -13,6 +13,8 @@ author_bio: "Stephen Brenish is a Lead Game Producer and the founder of GameDevP
 slug: "portfolio-tips-for-aspiring-game-producers"
 affiliate_disclosure: true
 faqs:
+ - q: "What should a game producer portfolio include?"
+   a: "Two or three project case studies, one real production document for each (a schedule, risk list, sprint board or scope decision), one honest postmortem, a short introduction and your contact details. Keep it on one page or link that opens without a login."
  - q: "Do I need shipped commercial games to get a producer job?"
    a: "No, but you need to show you can manage production on something real. Strong student project case studies with actual production artifacts (schedules, retrospectives, milestone docs) are taken seriously at most studios, especially on the junior side."
  - q: "How long should my producer portfolio be?"
@@ -23,11 +25,27 @@ faqs:
    a: "Notion is genuinely good for this and costs nothing. It handles documents, embedded spreadsheets, links to build demos, and looks clean enough to share. If you want something more formal, a PDF sent via email still works fine. Don't overthink the tool."
  - q: "How do I show production skills if I've never been officially the producer on a project?"
    a: "Look at what you actually did. Did you run standups? Track tasks? Write a post-mortem? Coordinate with an audio contractor? Any of those is producer work. Retroactively document it clearly and own the contribution. A lot of people have been producing without the title. The portfolio is where you name it."
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T15:00:00Z
 ---
-Almost every aspiring game producer has the same question, and few phrase it right. They ask "what should I put in my portfolio?" when the real question is "what does a hiring producer actually need to see before they'll trust me with a team and a budget?" Those are very different questions, and answering the second one changes everything about how you build your portfolio.
+A game producer portfolio should prove one thing: that you can help a team ship. Two or three project case studies, one real production document for each, and an honest postmortem do that better than a gallery of screenshots. Put them behind a single link that opens without a login.
 
-Consider both sides of this. Candidates submit production portfolios cold to studios they badly want to work at, while the person reading is skimming a large stack of applications trying to find someone who actually understands what producing is. The portfolios that stand out are rarely the flashiest ones. They're the ones where a reader can see, in five minutes, that the person understands the job.
+## Build a game producer portfolio in 5 steps
+
+1. **Pick two or three projects you can explain in detail.** Mix them if you can: a game jam shows speed, a longer student or hobby project shows sustained planning, and paid or contract work shows you can meet someone else's deadline.
+2. **Write a one-page case study for each.** Cover the team size, the timeline, your role, the hardest production problem, what you did about it and how it ended.
+3. **Attach one production document per project.** A milestone schedule, a risk list, a sprint board export or a scope-cut decision all work. Add one line that says what it was for.
+4. **Write one honest postmortem.** Pick the project that went worst. Say what slipped, why, and what you would change.
+5. **Put it online and test it.** Open the link on your phone, logged out of everything. If a document asks for access, fix it before you apply.
+
+## Lead with what fits your background
+
+| Where you're coming from | Lead with | What a reader will wonder |
+|---|---|---|
+| Student | A team project with its schedule and a postmortem | Did you run the plan, or only build features? |
+| QA | How you triaged, reported and tracked bugs to a release | Can you plan work as well as check it? |
+| Design or art | A feature or asset pipeline you coordinated across disciplines | Can you manage work that isn't yours? |
+| Programming | A project where you handled scope, estimates and dependencies | Will you step back from the code? |
+| Project management outside games | A delivery case study plus a small game project | Do you understand how games get made? |
 
 ## What Producers Actually Do (and Why Your Portfolio Probably Misses It)
 
@@ -65,7 +83,7 @@ Evidence of communication. This one's weird to explain but easy to show. A scree
 
 One thing to cut: elaborate interactive portfolio websites unless you're genuinely good at web design. Three weeks spent building a custom portfolio site is three weeks not spent on the actual content. A clean PDF or a well-organized Notion page (Notion's free tier handles this fine) does the job. The format isn't the portfolio.
 
-## How to structure the portfolio
+## What an online game development portfolio needs
 
 Keep it simple: a PDF, a Notion page or a basic personal site all work. What does not work is making a hiring manager dig through folders to find anything.
 
@@ -80,11 +98,20 @@ Keep it simple: a PDF, a Notion page or a basic personal site all work. What doe
 
 Skip the list of adjectives like "collaborative" and "detail-oriented". Show the work instead.
 
+Before you send the link, check that:
+
+- it opens without a login or an access request
+- the first screen says who you are, which role you want and where your best project is
+- it reads well on a phone
+- every project says what *you* did, not only what the team made
+- you have permission to show each document, with names, budgets and unannounced work removed
+- there is a PDF copy for application forms that don't take links
+
 ## The Networking Layer You Can't Skip
 
-Your portfolio doesn't get evaluated in a vacuum. It lands in someone's inbox, or it gets pulled up because someone you met at a conference remembered your name and searched for you. The production track is smaller than people think, and, as a rough planning assumption, a meaningful share of mid-level and senior roles in studios are filled through referrals and never get posted publicly.
+Your portfolio doesn't get evaluated in a vacuum. It lands in someone's inbox, or it gets pulled up because someone you met at a conference remembered your name and searched for you. The production track is smaller than people think, and some roles are filled through referrals before they are ever posted.
 
-Start showing up where producers talk. The Game Developers Conference is obvious, but it's also expensive. The hallway conversations at smaller regional video game events or local IGDA chapter meetups are often more accessible and more useful. Discord communities matter too, specifically ones organized around game dev: the Game Dev League server is active, and the Indie Game Developers server has a production-specific channel worth lurking in.
+Start showing up where producers talk. The Game Developers Conference is obvious, but it's also expensive. The hallway conversations at smaller regional video game events or local IGDA chapter meetups are often more accessible and more useful. Discord communities matter too, such as the [Game Dev League](https://discord.com/invite/0TYNJfCU4DcqiMuD) server.
 
 What to do right now: find three producers working at studios you respect, look at their LinkedIn or personal sites, and do the work of reading what they've written or said publicly. Then, if you have a genuine reason to reach out (not "can you review my portfolio please"), do it. A specific question about a project they shipped is a reasonable cold message. "Can you mentor me?" to a stranger is not.
 
