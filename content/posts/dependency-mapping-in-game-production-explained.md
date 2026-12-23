@@ -88,7 +88,7 @@ If you want to see how your milestone schedule hangs together as a whole, the [S
 
 Internal dependencies within one discipline are usually caught by the team lead. It's the cross-discipline edges that create silent blockers. Your audio director doesn't know the animation team's export pipeline broke. Your systems programmer doesn't know the design spec changed in a Confluence page nobody pinged them about.
 
-A few things [that actually](/posts/game-studio-post-mortem-process-that-actually-works/) help:
+A few things that actually help:
 
 - Require explicit "dependency notification" in your definition of done. When task A closes, the owner pings the downstream task owner.
 - Review cross-discipline blockers in your weekly producer sync, not just in team standups.

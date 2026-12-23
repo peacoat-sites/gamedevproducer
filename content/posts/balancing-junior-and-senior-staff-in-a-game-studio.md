@@ -59,7 +59,7 @@ If you're staffing a new project from scratch, weight senior-heavy at the start 
 
 ## Mentorship isn't optional infrastructure
 
-Studios that treat mentorship as something seniors do "if they have time" are going to cycle through juniors every 18-24 months as those people leave for studios [that actually](/posts/game-studio-post-mortem-process-that-actually-works/) develop them. That churn is expensive. Replacing a junior engineer or artist costs somewhere between 50-100% of their annual salary once you factor in recruiting, onboarding, and ramp time.
+Studios that treat mentorship as something seniors do "if they have time" are going to cycle through juniors every 18-24 months as those people leave for studios that actually develop them. That churn is expensive. Replacing a junior engineer or artist costs somewhere between 50-100% of their annual salary once you factor in recruiting, onboarding, and ramp time.
 
 Structured mentorship doesn't require a formal program with quarterly binders. At a minimum, every junior should have a named senior who owns their growth, a cadence of regular 1:1s, and explicit criteria for what promotion looks like. That last one is what most studios skip. Juniors don't leave because they're unhappy. They leave because they can't see what they're working toward.
 

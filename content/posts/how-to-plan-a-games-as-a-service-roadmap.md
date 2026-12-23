@@ -30,7 +30,7 @@ Most GaaS roadmap advice focuses on cadence. Post updates every six weeks, keep 
 
 This mistake happens at scale. Picture a 12-month content calendar that looks great in a slide deck. New skins every two weeks, a seasonal event every quarter, a major update every six months. The cadence is perfect. The problem is that none of it connects. Players finish the seasonal event with no reason to come back for the next one. The roadmap is a schedule disguised as a strategy.
 
-Here's what [actually works](/posts/agile-game-development-what-actually-works-in-practice/), and why the conventional advice keeps getting this wrong.
+Here's what actually works, and why the conventional advice keeps getting this wrong.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">A GaaS roadmap must map content to player lifecycle stages, not just calendar dates.</li><li style="margin:5px 0">Plan in three horizons: 0-3 months (committed), 3-9 months (directional), 9-18 months (strategic intent only).</li><li style="margin:5px 0">Every roadmap beat needs a measurable player outcome, not just a delivery milestone.</li><li style="margin:5px 0">Your first six months post-launch are the highest-leverage retention window you'll ever get, don't fill them with cosmetics.</li><li style="margin:5px 0">Reforecast quarterly; treat any roadmap past month 6 as a hypothesis, not a promise.</li></ul></div>
@@ -58,7 +58,7 @@ The reason studios collapse this into one undifferentiated roadmap is usually or
 
 ## Mapping Content to the Player Lifecycle
 
-This is the section most roadmap guides skip, and it's the one [that actually](/posts/game-studio-post-mortem-process-that-actually-works/) determines whether your game grows.
+This is the section most roadmap guides skip, and it's the one that actually determines whether your game grows.
 
 Players move through recognizable phases: acquisition, activation (that first 1-7 days experience), early retention (days 7-30), mid-game depth (30-90 days), and late-game identity (90+ days, where players become part of a community, not just a user base). Each phase has different churn risks and different content responses.
 
