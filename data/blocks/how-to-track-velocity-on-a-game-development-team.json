@@ -1,0 +1,72 @@
+{
+ "steps": {
+  "title": "Track sprint velocity",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Record committed items at sprint start",
+   "Count only items meeting done",
+   "Log committed, completed and added",
+   "Compute rolling average and range",
+   "Plan from the low end"
+  ],
+  "watch": {
+   "1": "Partial credit inflates velocity, then punishes you at the end of the project when the unfinished 80% turns out to be the expensive half."
+  }
+ },
+ "decide": {
+  "title": "Find the cause of a velocity drop",
+  "intro": "Use this when velocity has fallen and you need to decide what to do.",
+  "start": "dropped",
+  "nodes": {
+   "dropped": {
+    "q": "Has velocity been low for three sprints in a row?",
+    "hint": "A single low sprint is often noise from crunch, a holiday or an upgrade.",
+    "options": [
+     {
+      "label": "Yes, trending down",
+      "next": "preprod_check"
+     },
+     {
+      "label": "No, just one bad sprint",
+      "next": "one_off"
+     }
+    ]
+   },
+   "one_off": {
+    "tone": "ok",
+    "tag": "Likely noise",
+    "title": "Keep tracking",
+    "text": "A single low sprint is noise. Crunch recovery, a milestone build, a holiday week or an engine upgrade will all do it.",
+    "cost": ""
+   },
+   "preprod_check": {
+    "q": "Is the core loop settled yet?",
+    "hint": "Velocity needs stable, mostly known work to mean something.",
+    "options": [
+     {
+      "label": "No, still discovering the game",
+      "next": "preprod"
+     },
+     {
+      "label": "Yes, production is underway",
+      "next": "fix_cause"
+     }
+    ]
+   },
+   "preprod": {
+    "tone": "ok",
+    "tag": "Use experiments",
+    "title": "Stop judging velocity now",
+    "text": "Velocity is meaningless while the team is still discovering what the game is. Before then, use time-boxed experiments and milestone goals.",
+    "cost": ""
+   },
+   "fix_cause": {
+    "tone": "warn",
+    "tag": "Fix the cause",
+    "title": "Find and fix the real cause",
+    "text": "Check team size, tech debt, unclear requirements, too many in-flight items and build times. Reducing work in progress and shortening feedback loops does more than any pressure will.",
+    "cost": ""
+   }
+  }
+ }
+}
