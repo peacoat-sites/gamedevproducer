@@ -1,0 +1,85 @@
+{
+ "ranges": {
+  "title": "Milestones sit closer to launch as the season nears its end",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Where is your season at risk?",
+  "intro": "Answer a few checks to find the guidance that fits your team.",
+  "start": "team_size",
+  "nodes": {
+   "team_size": {
+    "q": "How big is your team?",
+    "hint": "Count the people who build content.",
+    "options": [
+     {
+      "label": "Under about 15",
+      "next": "small_team"
+     },
+     {
+      "label": "15 or more",
+      "next": "late_check"
+     }
+    ]
+   },
+   "late_check": {
+    "q": "Is the current season running late?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "late_cut"
+     },
+     {
+      "label": "No",
+      "next": "capacity_check"
+     }
+    ]
+   },
+   "capacity_check": {
+    "q": "Is committed load above the 75-85% range?",
+    "hint": "Committed load is the estimated scope divided by usable capacity.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "overload"
+     },
+     {
+      "label": "No",
+      "next": "reserve"
+     }
+    ]
+   },
+   "small_team": {
+    "tone": "ok",
+    "tag": "Stretch the cadence",
+    "title": "Stretch the cadence",
+    "text": "Ten to twelve weeks between seasons with honest scope beats a six-week treadmill that burns everyone out.",
+    "cost": ""
+   },
+   "late_cut": {
+    "tone": "warn",
+    "tag": "Cut from the bottom",
+    "title": "Cut from the bottom tier",
+    "text": "Cut from the can-slip tier first, then the should-ship tier. Move the date only if must-ship content can't make it, and tell players early.",
+    "cost": ""
+   },
+   "overload": {
+    "tone": "warn",
+    "tag": "Reduce committed load",
+    "title": "Cut scope to fit",
+    "text": "Committed load above the range is a wish, not a plan. Cut scope until committed load sits at 75-85%.",
+    "cost": ""
+   },
+   "reserve": {
+    "tone": "ok",
+    "tag": "Keep a reserve",
+    "title": "Keep capacity in reserve",
+    "text": "Hold 15-25% of each season's capacity unplanned for hotfixes and live issues.",
+    "cost": ""
+   }
+  }
+ }
+}
