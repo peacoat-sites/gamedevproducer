@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "count": 36,
   "items": [
+    {
+      "source": "GamesIndustry.biz",
+      "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "The owners of Naughty Dog made peace with Naughty Cat — they were disputing over a trademark",
+      "url": "https://gameworldobserver.com/2026/12/24/the-owners-of-naughty-dog-made-peace-with-naughty-cat-they-were-disputing-over-a-trademark",
+      "date": "2026-12-24"
+    },
     {
       "source": "GamesIndustry.biz",
       "title": "Happy holidays from GamesIndustry.biz",
@@ -12,6 +24,12 @@
       "source": "GamesIndustry.biz",
       "title": "Do game subscription platforms owe developers more? | Opinion",
       "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Game World Observer",
+      "title": "The Gaming Industry in 2026 by the Numbers — An Overview by GamesIndustry",
+      "url": "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry",
       "date": "2026-12-23"
     },
     {
@@ -147,12 +165,6 @@
       "date": "2026-12-17"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "GTA 6 stole the most players from Minecraft",
-      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-      "date": "2026-12-17"
-    },
-    {
       "source": "Game World Observer",
       "title": "In 2026, mobile games are being released much more frequently than before, but they are earning less, according to analytics",
       "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics",
@@ -205,18 +217,6 @@
       "title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry",
       "url": "https://gameworldobserver.com/2026/12/10/xsolla-is-preparing-a-new-report-on-azerbaijans-game-industry",
       "date": "2026-12-10"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "In 2026, the global video game market will earn more than expected, according to analytics",
-      "url": "https://gameworldobserver.com/2026/12/09/in-2026-the-global-video-game-market-will-earn-more-than-expected-according-to-analytics",
-      "date": "2026-12-09"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "Bonfire Studios will close almost immediately after the release of its debut game",
-      "url": "https://gameworldobserver.com/2026/12/08/bonfire-studios-will-close-almost-immediately-after-the-release-of-its-debut-game",
-      "date": "2026-12-08"
     }
   ]
 }
