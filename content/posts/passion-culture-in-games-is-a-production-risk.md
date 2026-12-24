@@ -2,7 +2,7 @@
 title: "When Passion Becomes a Studio's Biggest Liability"
 date: 2026-05-28T09:58:34.382035+00:00
 draft: false
-description: "Passion culture in games can become a significant production risk. Learn how unrealistic expectations and overwork threaten project timelines and team wellbeing"
+description: "Passion culture in games can become a significant production risk. Unrealistic expectations and overwork threaten both project timelines and team wellbeing."
 image: "/img/heroes/7915303.jpg"
 categories: ["team psychology"]
 tags: ["burnout prevention", "team management"]

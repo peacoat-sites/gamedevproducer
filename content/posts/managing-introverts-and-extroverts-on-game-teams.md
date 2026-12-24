@@ -2,7 +2,7 @@
 title: "Building Better Game Teams: A Guide to Managing Introverts and Extroverts"
 date: 2026-05-26T07:08:08.735118+00:00
 draft: false
-description: "Learn how to manage introverts and extroverts on game teams effectively. Discover strategies to balance communication styles and boost collaboration and product"
+description: "Learn how to manage introverts and extroverts on game teams effectively."
 image: "/img/heroes/9071464.jpg"
 categories: ["team psychology"]
 tags: ["team management"]

@@ -2,7 +2,7 @@
 title: "Why Scrum Fails in Game Pre-Production"
 date: 2026-05-29T15:17:14.397761+00:00
 draft: false
-description: "Discover why Scrum often fails during game pre-production and learn which agile approaches better support the creative, exploratory nature of early game develop"
+description: "Discover why Scrum often fails during game pre-production and learn which agile approaches better support creative, exploratory early development."
 image: "/img/heroes/7437491.jpg"
 categories: ["pm frameworks"]
 tags: ["agile methods", "production planning"]

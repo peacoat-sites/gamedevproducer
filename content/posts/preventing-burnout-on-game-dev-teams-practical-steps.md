@@ -2,7 +2,7 @@
 title: "Preventing Burnout on Game Dev Teams: Practical Steps for Producers"
 date: 2026-05-28T18:49:43.845416+00:00
 draft: false
-description: "Learn practical strategies to prevent burnout on game dev teams, improve work-life balance, boost morale, and keep your crew motivated through crunch and beyond"
+description: "Practical ways for producers to prevent burnout on game dev teams, protect work-life balance, and keep morale up."
 image: "/img/heroes/7414226.jpg"
 categories: ["team psychology"]
 tags: ["burnout prevention", "team management"]

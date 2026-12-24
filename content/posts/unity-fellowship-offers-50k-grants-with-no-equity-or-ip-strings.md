@@ -2,7 +2,7 @@
 title: "Unity Fellowship Offers $50K Grants With No Equity or IP Strings"
 date: 2026-11-17T17:42:12.529300+00:00
 draft: false
-description: "Unity Fellowship Offers $50K Grants With No Equity or IP Strings Attached. Learn how founders can access funding without giving up ownership or intellectual pro"
+description: "Unity Fellowship Offers $50K Grants With No Equity or IP Strings Attached."
 image: "/img/heroes/39103020.jpg"
 categories: ["trending"]
 tags: ["funding and grants", "indie business"]

@@ -2,7 +2,7 @@
 title: "Tech PM Skills That Actually Transfer to Game Production"
 date: 2026-05-22T22:09:38.812601+00:00
 draft: false
-description: "Discover how tech PM skills like roadmapping, stakeholder management, and agile workflows translate seamlessly into game production roles and help you make the "
+description: "Discover how tech PM skills like roadmapping, stakeholder management, and agile workflows translate into game production roles and help you make the leap."
 image: "/img/heroes/7862518.jpg"
 categories: ["role identity"]
 tags: ["career path", "resume and portfolio", "agile methods"]

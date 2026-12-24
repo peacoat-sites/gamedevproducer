@@ -2,7 +2,7 @@
 title: "Agile Methods That Actually Work for Game Teams"
 date: 2026-05-29T07:07:23.445614+00:00
 draft: false
-description: "Agile game development methodologies explained. Learn proven practices, sprint strategies, and tools that actually work for game development teams in real proje"
+description: "Agile game development methodologies explained for teams. Learn proven practices, sprint strategies, and tools that actually work in real projects."
 image: "/img/heroes/8117407.jpg"
 categories: ["pm frameworks"]
 tags: ["agile methods", "production planning"]

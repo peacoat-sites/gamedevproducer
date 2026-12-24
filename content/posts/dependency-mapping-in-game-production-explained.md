@@ -2,7 +2,7 @@
 title: "Dependency Mapping in Game Production: 5 Essential Steps"
 date: 2026-11-22T21:54:40.039116+00:00
 draft: false
-description: "Learn how dependency mapping streamlines game development workflows. Discover the 5 key steps to manage team tasks, deadlines, and resource allocation effective"
+description: "Learn how dependency mapping streamlines game development workflows and discover the 5 key steps to manage team tasks, deadlines, and resource allocation."
 image: "/img/heroes/7181100.jpg"
 categories: ["project management"]
 tags: ["production planning", "risk management"]

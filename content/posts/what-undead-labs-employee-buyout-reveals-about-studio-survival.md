@@ -2,7 +2,7 @@
 title: "What Undead Labs' Employee Buyout Reveals About Studio Survival"
 date: 2026-11-22T21:52:14.584801+00:00
 draft: false
-description: "Undead Labs' employee buyout sheds light on how independent studios navigate financial challenges and ensure long-term survival in the competitive gaming indust"
+description: "Undead Labs' employee buyout sheds light on how independent studios navigate financial challenges and ensure long-term survival in the gaming industry."
 image: "/img/heroes/6125330.jpg"
 categories: ["trending"]
 tags: ["indie business", "industry news"]

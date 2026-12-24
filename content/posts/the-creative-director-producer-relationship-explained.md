@@ -2,7 +2,7 @@
 title: "How Creative Directors and Producers Actually Work Together"
 date: 2026-05-25T23:01:02.934254+00:00
 draft: false
-description: "The creative director producer relationship explained: understand collaboration dynamics, roles, responsibilities, and best practices for successful creative pa"
+description: "Understand how creative directors and producers collaborate, including their distinct roles, responsibilities, and best practices for successful partnerships."
 image: "/img/heroes/9809836.jpg"
 categories: ["role identity"]
 tags: ["team management", "career path"]
