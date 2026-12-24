@@ -18,7 +18,7 @@ faqs:
   - q: "Should the producer write code or make art?"
     a: "If you can, yes, in a support role like tools, data entry, or audio. If you can't, own the build, the store page and testing. A producer who only talks is the first role to feel unnecessary on a four-person team."
   - q: "How do I stop scope creep during a jam?"
-    a: "Write a must-have list at hour 2-4 and schedule a hard cut at the halfway mark. Make the cut a calendar event, not a debate. Anything not on the must-have list needs the producer"
+    a: "Write a must-have list at hour 2-4 and schedule a hard cut at the halfway mark. Make the cut a calendar event, not a debate."
 ---
 
 Your job in a game jam is not to make the best game. It's to keep a tiny team from drowning in scope, ship something playable before the clock runs out, and then notice what the weekend taught you about how people actually work together. Everything else is a bonus.

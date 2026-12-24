@@ -20,7 +20,7 @@ faqs:
  - q: "How do I handle scope creep in relation to milestones?"
    a: "Scope creep is a milestone problem disguised as a feature problem. The best defense is a change control process, even a simple one. Any new feature or change request that affects a milestone's definition goes through a quick written assessment: what does this add, what does it cost in time, and what do we cut or delay to accommodate it? The answer might be 'nothing, we have the budget.' But the question must always be asked and answered explicitly, not absorbed silently into the schedule."
  - q: "What online resources help with game dev production skills?"
-   a: "A few I regularly recommend: the Game Developers Conference (GDC) Vault has years of production talks available for free or cheap, and the project management content there is specifically game-industry-applicable. Coursera and LinkedIn Learning both have project management courses covering agile and scrum fundamentals that translate well to game dev. And if you want something structured, the Scrum.org Professional Scrum Master certification gives you a rigorous foundation in sprint-based planning that you can ada"
+   a: "A few I regularly recommend: the Game Developers Conference (GDC) Vault has years of production talks available for free or cheap, and the project management content there is specifically game-industry-applicable. Coursera and LinkedIn Learning both have project management courses covering agile and scrum fundamentals that translate well to game dev."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
 lastmod: 2026-12-21T19:00:00Z
