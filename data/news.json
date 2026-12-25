@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "count": 36,
   "items": [
+    {
+      "source": "Game World Observer",
+      "title": "The creators of the failed Thick As Thieves have released the game’s source code",
+      "url": "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Game Developer",
+      "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+      "date": "2026-12-24"
+    },
     {
       "source": "GamesIndustry.biz",
       "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
@@ -177,12 +189,6 @@
       "date": "2026-12-16"
     },
     {
-      "source": "Game Developer",
-      "title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
-      "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-      "date": "2026-12-16"
-    },
-    {
       "source": "Game World Observer",
       "title": "Official: Electronic Arts and Savvy Games Group Announce Merger",
       "url": "https://gameworldobserver.com/2026/12/16/official-electronic-arts-and-savvy-games-group-announce-merger",
@@ -210,12 +216,6 @@
       "source": "Game World Observer",
       "title": "Tencent will invest nearly half a billion euros more in Ubisoft",
       "url": "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft",
-      "date": "2026-12-10"
-    },
-    {
-      "source": "Game World Observer",
-      "title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry",
-      "url": "https://gameworldobserver.com/2026/12/10/xsolla-is-preparing-a-new-report-on-azerbaijans-game-industry",
       "date": "2026-12-10"
     }
   ]
