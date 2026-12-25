@@ -1,0 +1,64 @@
+{
+ "ranges": {
+  "title": "Simple icons cost far less than realistic characters and environment kits",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Which pricing model fits your project?",
+  "intro": "Answer two questions to see which pricing model suits your situation.",
+  "start": "asset_list",
+  "nodes": {
+   "asset_list": {
+    "q": "Is the asset list locked?",
+    "hint": "All assets are defined and counted.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "refs_approved"
+     },
+     {
+      "label": "No",
+      "next": "tm_outcome"
+     }
+    ]
+   },
+   "refs_approved": {
+    "q": "Are references approved and a style guide ready?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "fixed_outcome"
+     },
+     {
+      "label": "No",
+      "next": "pilot_outcome"
+     }
+    ]
+   },
+   "fixed_outcome": {
+    "tone": "ok",
+    "tag": "Fixed price",
+    "title": "Use fixed price",
+    "text": "Use fixed-price when the asset list is locked, references are approved and you have a style guide. Vague scope pushes the vendor to minimize effort.",
+    "cost": ""
+   },
+   "pilot_outcome": {
+    "tone": "warn",
+    "tag": "Pilot first",
+    "title": "Start with a small pilot",
+    "text": "A small paid pilot of one or two assets tests quality, communication and turnaround. Commit to the full package only after it works.",
+    "cost": "A few hundred dollars"
+   },
+   "tm_outcome": {
+    "tone": "warn",
+    "tag": "Time and materials",
+    "title": "Use time-and-materials",
+    "text": "Use time-and-materials when you're still finding the look or the work is exploratory. Cap hours so the vendor still has reason to be efficient.",
+    "cost": ""
+   }
+  }
+ }
+}
