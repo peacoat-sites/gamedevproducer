@@ -1,6 +1,6 @@
 {
  "ranges": {
-  "title": "Simple icons cost far less than realistic characters and environment kits",
+  "title": "A console-quality character can cost several times a basic one",
   "cols": [
    1
   ]
@@ -50,7 +50,7 @@
     "tag": "Pilot first",
     "title": "Start with a small pilot",
     "text": "A small paid pilot of one or two assets tests quality, communication and turnaround. Commit to the full package only after it works.",
-    "cost": "A few hundred dollars"
+    "cost": ""
    },
    "tm_outcome": {
     "tone": "warn",
