@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "Pick a response option",
+  "intro": "Answer these questions to find the option that fits your situation.",
+  "start": "date_fixed",
+  "nodes": {
+   "date_fixed": {
+    "q": "Is the milestone date fixed by an outside deadline?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, the date is fixed",
+      "next": "risk_check"
+     },
+     {
+      "label": "No, the date can move",
+      "next": "move_date"
+     }
+    ]
+   },
+   "risk_check": {
+    "q": "Does the request threaten stability or certification?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it does",
+      "next": "decline_evidence"
+     },
+     {
+      "label": "No, it doesn't",
+      "next": "goal_cheap"
+     }
+    ]
+   },
+   "goal_cheap": {
+    "q": "Is the underlying goal cheaper than the feature?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it is cheaper",
+      "next": "shrink_feature"
+     },
+     {
+      "label": "No, it is not",
+      "next": "swap_work"
+     }
+    ]
+   },
+   "move_date": {
+    "tone": "ok",
+    "tag": "Move the date",
+    "title": "Slide the milestone or feature",
+    "text": "Slide the milestone or the feature to a later one. This fits a request that isn't tied to a hard external date.",
+    "cost": ""
+   },
+   "decline_evidence": {
+    "tone": "warn",
+    "tag": "Decline with evidence",
+    "title": "Explain the risk and decline",
+    "text": "Explain the risk and recommend against it. Decline sparingly, and bring evidence, such as a risk to your certification window.",
+    "cost": ""
+   },
+   "shrink_feature": {
+    "tone": "ok",
+    "tag": "Shrink the feature",
+    "title": "Deliver a reduced version",
+    "text": "Deliver a reduced version that hits the stated goal. This fits when the underlying goal is cheaper than the feature.",
+    "cost": ""
+   },
+   "swap_work": {
+    "tone": "warn",
+    "tag": "Swap in equal work",
+    "title": "Remove equal-sized work",
+    "text": "Remove equal-sized work from the current milestone. This fits a valuable request when the date is fixed.",
+    "cost": ""
+   }
+  }
+ }
+}
