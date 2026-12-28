@@ -129,7 +129,7 @@ The 30 days before launch is where marketing either pays off or falls apart. If 
 
 A practical 30-day sprint:
 
-**Days 30-21:** Send review keys to press and creators who cover your genre specifically. Use **Keymailer** or **Woovit** to distribute keys at scale. Follow up once, not five times.
+**Days 30-21:** Send review keys to press and creators who cover your genre specifically. Use a service such as **Keymailer** to distribute keys at scale. Follow up once, not five times.
 
 **Days 20-11:** Post more frequently. Share development behind-the-scenes content, not just promotional stuff. Players respond to authenticity. The algorithm responds to engagement.
 

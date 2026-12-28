@@ -72,7 +72,7 @@ Journalists plan around embargoes, release windows, and event weeks. Pitching du
 
 A workable rhythm for a launch: announce or reveal, then a demo or preview beat, then release. Each is a separate legitimate reason to write. If you're lining those beats up against a calendar, the [Steam Sale & Next Fest Calendar](/steam-sale-dates/) shows the dates when attention is crowded and when it isn't.
 
-Send reviews builds early enough that someone can actually play them. For a game that takes ten hours to finish, a key arriving two days before launch tells the reviewer they weren't a priority.
+Send review builds early enough that someone can actually play them. For a game that takes ten hours to finish, a key arriving two days before launch tells the reviewer they weren't a priority.
 
 ## Follow-ups and what to do with silence
 
@@ -86,13 +86,13 @@ If someone says no, thank them briefly. If they cover you, thank them, share the
 
 ## Tools that help
 
-A spreadsheet or Airtable base is enough for tracking. A free email tool with mail merge (such as GMass or Mailchimp for newsletters) helps with personalization at small scale, though mass-merged mail with no real personalization reads as spam. For distributing keys, Keymailer and Steam's own key request tools are widely used, and Woovit is another option for creator outreach. Check each service's current terms and pricing directly, since those change.
+A spreadsheet or Airtable base is enough for tracking. A free email tool with mail merge (such as GMass or Mailchimp for newsletters) helps with personalization at small scale, though mass-merged mail with no real personalization reads as spam. For keys, you [request them from Valve through Steamworks](https://partner.steamgames.com/doc/features/keys), and a service such as Keymailer can handle sending them to press and creators. If this is your first game on Steam, plan ahead: Valve makes you wait three weeks after your AppID is created before you can request keys. Check Keymailer's current terms and pricing directly, since those change.
 
 If you're also tracking the press push against the wider launch plan, the [Schedule & Milestone Planner](/game-development-schedule-planner/) can place outreach beats next to your demo and release dates.
 
 ## Sources
 
-- [Steamworks Documentation](https://partner.steamgames.com/doc/store): Valve's guidance on store pages, keys, and Steam events for developers.
+- [Steamworks: Steam Keys](https://partner.steamgames.com/doc/features/keys): Valve's rules for requesting and giving out keys.
 - [Keymailer](https://www.keymailer.co): Platform for sending game keys to creators and press.
 - [presskit() project](https://dopresskit.com): Open-source press kit template for game developers.
 - [Game Developers Conference (GDC) Vault](https://www.gdcvault.com): Talks from developers and marketers on press and community outreach.

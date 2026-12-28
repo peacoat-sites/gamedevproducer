@@ -68,7 +68,7 @@ Later sales and discounts add to that value over time, but the gap is far too wi
 
 A creator with a modest audience who plays nothing but games like yours is often worth more than a bigger channel with a general audience, because their viewers are already your players. Before you send a key, look back through a few months of their videos. If they regularly cover your genre, pitch them personally and briefly, with a key ready. If your game would be a departure for them, skip it.
 
-Key distribution platforms such as Keymailer and Woovit help you reach creators and filter out the requests that come from key resellers, which are common once your game is visible.
+Key distribution platforms such as Keymailer help you reach creators and filter out the requests that come from key resellers, which are common once your game is visible.
 
 ## Devlogs and short-form video
 
