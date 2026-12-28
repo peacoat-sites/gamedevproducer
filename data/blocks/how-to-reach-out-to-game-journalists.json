@@ -1,0 +1,83 @@
+{
+ "steps": {
+  "title": "Write the pitch email",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Describe the game plainly",
+   "Reference one of their pieces",
+   "Share what's new",
+   "Add links and key offer",
+   "Sign off with reply address"
+  ],
+  "watch": {
+   "4": "Don't attach large files; use a link."
+  }
+ },
+ "decide": {
+  "title": "What to do after you send",
+  "intro": "Answer these about the writer's reply, then follow the path.",
+  "start": "replied",
+  "nodes": {
+   "replied": {
+    "q": "Has the writer replied?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No reply",
+      "next": "week_passed"
+     },
+     {
+      "label": "They said no",
+      "next": "declined"
+     },
+     {
+      "label": "They covered the game",
+      "next": "covered"
+     }
+    ]
+   },
+   "week_passed": {
+    "q": "Has about a week passed since your email?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, no follow-up sent yet",
+      "next": "followup"
+     },
+     {
+      "label": "Yes, I already followed up",
+      "next": "silent"
+     }
+    ]
+   },
+   "followup": {
+    "tone": "ok",
+    "tag": "Send one follow-up",
+    "title": "Send one short follow-up",
+    "text": "One follow-up, about a week later, two sentences, adding something new if you can (a patch, a new trailer). Then stop.",
+    "cost": ""
+   },
+   "silent": {
+    "tone": "warn",
+    "tag": "Review your pitch",
+    "title": "Check your list and hook",
+    "text": "Silence usually means no time or no fit, not a personal insult. Review whether your list fit the genre, whether the subject line was clear, and whether you gave a reason to cover the game now.",
+    "cost": ""
+   },
+   "declined": {
+    "tone": "ok",
+    "tag": "Thank them briefly",
+    "title": "Handle a no",
+    "text": "If someone says no, thank them briefly.",
+    "cost": ""
+   },
+   "covered": {
+    "tone": "ok",
+    "tag": "Share and move on",
+    "title": "They covered you",
+    "text": "If they cover you, thank them, share the piece, and don't argue with anything in it, including a mixed review.",
+    "cost": ""
+   }
+  }
+ }
+}
