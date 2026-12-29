@@ -17,7 +17,7 @@ faqs:
   - q: "What's the minimum toolset for a small remote game team?"
     a: "One chat app, one tracker, one shared doc space and one video tool. Add version control and a build pipeline as the project requires. More than that is usually overhead at under ten people."
   - q: "Slack or Discord for a game studio?"
-    a: "Discord is free-feeling and familiar to many developers, but Slack generally offers better integrations, searchability and admin controls for a company. Small or volunteer teams often do fine on Discord."
+    a: "Discord is free to start and familiar to many developers, but Slack generally offers better integrations, searchability and admin controls for a company. Small or volunteer teams often do fine on Discord."
   - q: "How many meetings should a distributed team have?"
     a: "As few as keep decisions moving. Many teams settle on async status, a weekly planning or review call, and ad hoc calls for specific problems. Let overlap hours set the ceiling."
   - q: "How do you keep decisions from getting lost in chat?"
@@ -68,7 +68,15 @@ Default to async for status. A written daily or twice-weekly update in a dedicat
 
 Protect a small overlap window, even if it's just two or three hours where most people are online. Publish it. New hires should know when they can expect fast answers.
 
-**Example:** Suppose a team has people at UTC-8, UTC+1 and UTC+8. Working 9 to 5 local, the UTC-8 and UTC+1 folks overlap from 8:00 to 9:00 Pacific, which is 17:00 to 18:00 in UTC+1, the very end of the European day. The UTC+8 person overlaps with Europe in the morning but barely at all with the West Coast. Count the overlap per pair before you promise "daily team calls," and you'll probably find one call per week that everyone can attend sensibly, with the rest done async. The arithmetic is simple, and it's worth doing before you set meeting cadence.
+**Example:** Suppose a team has people at UTC-8, UTC+1 and UTC+8. If everyone works 9 to 5 local time, the overlap looks like this:
+
+| Pair | Shared working hours |
+| --- | --- |
+| UTC-8 and UTC+1 | None. Europe finishes at 8:00 in UTC-8, an hour before that day starts |
+| UTC+1 and UTC+8 | One hour, 9:00 to 10:00 in Europe and 16:00 to 17:00 in UTC+8 |
+| UTC-8 and UTC+8 | None. One day ends just as the other begins |
+
+So the overlap window has to be made, not found. If the UTC-8 group starts at 8:00 and Europe stays until 18:00, they get one shared hour. No hour suits all three regions, so rotate who takes the bad slot, keep the all-hands call rare, and run the rest async. Do this count before you promise daily team calls.
 
 ## Choosing and trialing tools
 

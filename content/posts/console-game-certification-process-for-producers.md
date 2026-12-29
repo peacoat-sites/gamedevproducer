@@ -2,7 +2,7 @@
 title: "Getting Your Game Certified: Console Approval Roadmap"
 date: 2026-05-24T09:15:10.803142+00:00
 draft: false
-description: "How console game certification works: platform requirements (TRC, XR, Nintendo Guidelines), age ratings, the submission steps, and common failures to avoid."
+description: "How console certification works: TRC, XR and Nintendo Guidelines, age ratings, submission steps, how to prepare a Unity game, and the failures to avoid."
 image: "/img/heroes/4523032.jpg"
 categories: ["industry intel"]
 tags: ["console certification", "testing and qa"]
@@ -16,18 +16,18 @@ faqs:
  - q: "What happens if we fail certification?"
    a: "You'll receive a report listing the failures the platform holder found. You fix the issues, cut a new build, and resubmit. There's no penalty beyond time lost. That said, if you're on a tight retailer-mandated ship date for a physical release, repeat failures can have real business consequences."
  - q: "Can we ship a patch day-one to fix things that didn't make cert?"
-   a: "No. The build that passes cert is the build that ships. Any changes after certification require a patch, which also goes through a (usually faster) certification review. Day-one patches are common, but they don't replace certification."
+   a: "Yes, but the patch goes through its own certification review, which is usually faster. The launch build still has to pass on its own, so a day-one patch can't rescue a build that failed."
  - q: "Is certification different for patches and DLC?"
    a: "Yes, and usually faster. Patch and DLC submissions go through a lighter review process than a full game submission. Turnaround is usually quicker than for a full game submission. The requirements still apply, but the scope of testing is smaller."
  - q: "Do indie studios get treated differently in cert than large publishers?"
    a: "The requirements are the same regardless of studio size. What differs is access to platform support. Larger publishers often have a dedicated platform relations contact who can expedite questions or flag issues before submission. Indie studios working through the standard developer programs typically rely on documentation and developer forums. Joining programs like the ID@Xbox or PlayStation Indies initiative can improve your access to support resources."
  - q: "How do I prepare a Unity game for console certification?"
-   a: "Start by reading the platform holder's requirements documents (TRC, XR, or Nintendo's Guidelines) and checking your build against each applicable item. Unity-based games need the same things as any other: graceful save and load handling, clean network failure behavior, correct suspend and resume, and proper trophy or achievement logic. Use the console-specific build target from your platform SDK, then run a full internal compliance pass before you submit."
+   a: "Get approved by each platform holder, move the project to Unity Pro, and install the closed-platform modules you then get access to. Build for the console early, route accounts, achievements and saves through one layer such as Unity's Platform Toolkit, then test the build against the TRC, XR or Nintendo Guidelines on real hardware before you submit."
  - q: "Do I need a developer account to get my game certified?"
    a: "Yes. You need an approved developer account and access to the platform's partner portal before you can submit a build. Registration can take weeks, so start it well before you plan to submit."
 author_slug: "stephen-brenish"
 author_title: "Lead Game Producer"
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-29T21:00:00Z
 ---
 You've just hit your ship date. The build is stable, the team is exhausted, and someone in the room asks, "So how long does cert actually take?" The honest answer is: longer than you budgeted, almost certainly. Each submission takes time, turnaround varies by platform and by season, and a single failure means another round. If you didn't plan for that buffer, you're already in trouble. Console certification is the mandatory approval process where Sony, Microsoft, or Nintendo tests your game against their technical requirements before it can release on their platform. To get through it, you register as a developer, secure age ratings, build a submission-ready binary, test it against the platform's requirements, submit it through the partner portal, and fix any failures. This article is for producers who want to stop being surprised by that timeline.
 
@@ -73,6 +73,22 @@ This is the part producers actually need to manage. The exact steps vary by plat
 8. **Receive cert approval**: Once you pass, you'll get a cert approval and can schedule your release date.
 
 Plan for at least two submission attempts. Plenty of games don't pass on the first try. That's not a failure of your team; it's the reality of how many requirements exist. The [game development schedule planner](/game-development-schedule-planner/) builds that resubmission window into your dates automatically.
+
+## How to Prepare a Unity Game for Console Certification
+
+Unity doesn't certify anything for you, and the platform holder tests a Unity game against the same requirements as any other. What changes is the setup work, and most of it has a lead time a producer needs to own.
+
+| When | What to do | Who owns it |
+|---|---|---|
+| Before you commit to a console date | Apply to each platform holder. Unity's [console page](https://unity.com/solutions/console) sends you to Nintendo, Sony and Microsoft for approval first, and lists Unity Pro as required | Producer |
+| Right after approval | Install the closed-platform modules and packages, and get a build running on a dev kit, even an ugly one | Lead engineer |
+| Pre-alpha | Decide how the game handles accounts, achievements and save data on every platform | Lead engineer and producer |
+| Alpha onward | Turn each TRC, XR or Guidelines item that applies into a ticket, and test it on hardware | QA lead |
+| Before submission | Freeze the Unity version and run the full compliance pass on the submission build | Producer and QA lead |
+
+Accounts, achievements and saves deserve the early decision, because they touch rules on every console. Unity's [Platform Toolkit](https://docs.unity3d.com/Packages/com.unity.platformtoolkit@1.0/manual/index.html) puts all three behind a single API, which Unity says is meant to help you meet submission and certification requirements on several platforms at once. It [supports](https://docs.unity3d.com/Packages/com.unity.platformtoolkit@1.0/manual/install-platform-modules.html) PlayStation 5, Xbox Series X|S, Xbox One, Switch and Switch 2. You can also simulate different platform behaviors in the editor.
+
+Editor tests catch logic errors early. They don't replace a pass on real hardware, where suspend and resume, controller disconnects, memory limits and load times show up.
 
 ## Platform Comparison: What's Different Between Sony, Microsoft, and Nintendo
 
@@ -122,6 +138,8 @@ Certification isn't the enemy. It's a system you can learn, plan for, and build 
 - [Certification Tested XBOX Requirements for XBOX Games - XBOX Game Development Documentation](https://docs.xbox.com/publishing/certification/console-cert-tested-requirements): Official Xbox Requirements (XR) list used in console certification.
 - [Certification step-by-step guide - Game Publishing Guide](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide): Xbox XR testing stages and CFR failures that block release.
 - [Certify a game - XBOX Game Development Documentation](https://docs.xbox.com/publishing/game-publishing/tutorial-xbox-managed/how-to-certify-a-game): Xbox certification prerequisites, including an active Partner Center account.
+- [Unity, console development](https://unity.com/solutions/console): platform holder registration and the Unity Pro requirement.
+- [Unity Platform Toolkit manual](https://docs.unity3d.com/Packages/com.unity.platformtoolkit@1.0/manual/index.html): one API for accounts, achievements and save data.
 - [IARC](https://web.iarcservices.com/): IARC gives ratings for multiple territories and storefronts via one system.
 
 *Photo: [Polina Tankilevitch](https://www.pexels.com/@polina-tankilevitch) via Pexels*
