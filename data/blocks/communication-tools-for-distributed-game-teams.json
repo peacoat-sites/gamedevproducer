@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "Pick your chat tool",
+  "intro": "Answer a few questions to see which chat option this article points to.",
+  "start": "chat_pick",
+  "nodes": {
+   "chat_pick": {
+    "q": "Are you already paying for Microsoft 365?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "teams_path"
+     },
+     {
+      "label": "No",
+      "next": "integrations"
+     }
+    ]
+   },
+   "integrations": {
+    "q": "Do integrations and channel hygiene matter most to your team?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "slack_path"
+     },
+     {
+      "label": "No",
+      "next": "team_size"
+     }
+    ]
+   },
+   "team_size": {
+    "q": "Is your team small, indie or volunteer?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "discord_path"
+     },
+     {
+      "label": "No",
+      "next": "trial_path"
+     }
+    ]
+   },
+   "teams_path": {
+    "tone": "ok",
+    "tag": "Microsoft 365 shop",
+    "title": "Teams is the easy default",
+    "text": "Teams is the path of least resistance if you're already paying for Microsoft 365.",
+    "cost": ""
+   },
+   "slack_path": {
+    "tone": "ok",
+    "tag": "Integrations first",
+    "title": "Slack fits best",
+    "text": "Slack tends to win on integrations and channel hygiene.",
+    "cost": ""
+   },
+   "discord_path": {
+    "tone": "ok",
+    "tag": "Small indie team",
+    "title": "Discord can work",
+    "text": "Discord is still popular with smaller studios and indie teams that already live there.",
+    "cost": ""
+   },
+   "trial_path": {
+    "tone": "warn",
+    "tag": "Trial before adopting",
+    "title": "Run a sprint trial first",
+    "text": "Run a sprint-length trial with one team and decide in advance what success means. Pick the one that matches the rest of your company's stack.",
+    "cost": ""
+   }
+  }
+ }
+}
