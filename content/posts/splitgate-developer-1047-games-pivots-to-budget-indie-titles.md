@@ -35,9 +35,7 @@ Here's the shift, side by side, using what 1047 has said publicly.
 | | Previous approach | New approach |
 | --- | --- | --- |
 | Business model | Live-service multiplayer | Buy once, own forever |
-| Likely price | Not stated in the source | Most likely under $10 |
 | Team size | About 90 | About 25 |
-| Networking | Not stated in the source | Peer to peer |
 | Roadmap | Ongoing live-service | None |
 | Player base dependence | Large player base | None of the new games depend on one |
 
