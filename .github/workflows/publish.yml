@@ -3,7 +3,7 @@ name: Publish Articles
 # The publisher is shared by all sites: https://github.com/peacoat-sites/pipeline
 on:
   schedule:
-    - cron: '23 8 * * *'
+    - cron: '23 8 * * 2,5'
   workflow_dispatch:
     inputs:
       count:
