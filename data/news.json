@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "count": 36,
   "items": [
+    {
+      "source": "Game Developer",
+      "title": "Bryant Francis' top 10 games of 2026",
+      "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+      "date": "2026-12-31"
+    },
     {
       "source": "Game World Observer",
       "title": "Resident Evil Requiem and Crimson Desert ranked among the highest-grossing games on Steam in 2026",
@@ -210,12 +216,6 @@
       "source": "Game Developer",
       "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
       "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
-      "date": "2026-12-17"
-    },
-    {
-      "source": "Game Developer",
-      "title": "GameMaker restructures, lays off undisclosed number of staff",
-      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
       "date": "2026-12-17"
     }
   ]
