@@ -1,9 +1,9 @@
 ---
 title: "Game Dev Salaries 2026: What Each Role Really Pays"
 date: 2026-07-08T09:00:00+00:00
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2027-01-01T23:50:08Z
 draft: false
-description: "2026 game dev salary benchmarks by role and seniority. Programmer, artist, designer, producer, QA pay ranges with market demand insights for US job seekers."
+description: "Our own 2026 estimates of US game dev pay by role and level, next to published GDC and BLS salary figures for programmers, artists, designers and QA."
 image: "/img/heroes/901e04b3e0fb.jpg"
 categories: ["careers"]
 tags: ["salaries", "hiring"]
@@ -21,7 +21,7 @@ faqs:
   - q: "I'm a QA manual tester making $50k. How do I break into automation and hit $80k+?"
     a: "Start learning Python or C# now on your own time. Write test scripts in your current role if possible. Target automation QA roles explicitly in applications. The jump happens at the next job, not your current one. It typically takes 6-12 months of deliberate learning."
   - q: "Are these ranges realistic for remote or indie studio work?"
-    a: "Indie studios usually pay below these bands unless they are well funded. Remote roles are often regional, so your mileage varies. These figures represent mid-to-large studio pay. Use them as a ceiling for indie work, not a floor."
+    a: "Indie studios usually pay below these bands unless they are well funded. Remote roles are often regional, so your mileage varies. The ranges on this page are our own estimates and aim at mid-to-large studios. For indie work, treat them as a ceiling, not a floor."
   - q: "How often should I negotiate or look for a raise?"
     a: "Every 18-24 months if you're growing or every time a major project ships. Don't negotiate annually; it wastes both your time and your negotiating window. Save the conversation for a real inflection point: promotion, new role scope, or an external offer to consider."
   - q: "How much do game developers make in the US?"
@@ -36,9 +36,9 @@ Game dev compensation is catching up with adjacent tech fields, but unevenly. As
 
 ## How to Read These Ranges
 
-These figures are US-based and assume full-time employment at studios with reasonable funding (mid-to-large indie, AA, AAA). The ranges reflect regional variance too. San Francisco and Seattle will skew high. Austin, North Carolina, and most of the Midwest sit lower. When you get an offer, plug in your location, your exact role scope, and whether the studio is live-ops or traditional shipping.
+These estimates are for US jobs and assume full-time employment at studios with reasonable funding (mid-to-large indie, AA, AAA). Location changes pay too. San Francisco and Seattle will skew high. Austin, North Carolina, and most of the Midwest sit lower. When you get an offer, plug in your location, your exact role scope, and whether the studio is live-ops or traditional shipping.
 
-The bands above are directional estimates by level. For a survey benchmark, the [GDC 2025 Game Industry Salary Report](https://gdconf.com/article/us-game-development-salaries-in-2025-what-our-latest-industry-report-reveals/), based on more than 500 US-based respondents, put the average salary at about $142,000 (median $129,000). Survey averages blend every level, so they are not a direct comparison to the mid-level bands here.
+The bands above are our own estimates by level. They do not come from a survey or a pay database, so check them against published figures before you rely on them. For a survey benchmark, the [GDC 2025 Game Industry Salary Report](https://gdconf.com/article/us-game-development-salaries-in-2025-what-our-latest-industry-report-reveals/), based on more than 500 US-based respondents, put the average salary at about $142,000 (median $129,000). Survey averages blend every level, so they are not a direct comparison to the mid-level bands here.
 
 Seniority bands matter more than years. A junior is typically 0-2 years in role. Mid-level is 2-5 years with demonstrated ownership. Senior means you've shipped 2+ titles, mentor others, or own a major system. Long tenure alone does not move you out of mid-level pay if you never push for it. Conversely, a high-performing programmer with only a few years in role can negotiate senior bands after building the backbone of a successful launch.
 
@@ -72,7 +72,7 @@ QA is the outlier in pay but honest in structure. Manual QA is cheaper than it s
 
 First, identify your exact role and seniority bracket using the table as a reference, not gospel. Second, research your city. A mid-level programmer in Austin isn't the same as one in San Francisco. Third, talk to peers. Salary transparency is your friend. Finally, if you're junior or mid-level, use these ranges to set expectations before interviews, not during offer negotiation. Knowing the market keeps you calm when you hear a number.
 
-The data shifts year to year, but the principles are stable. High-demand roles with rare skills pay more. Portfolio beats resume. Experience compounds if you're intentional about it. Use this benchmark to know your worth, then act accordingly.
+Pay shifts from year to year. High-demand roles with rare skills pay more. Portfolio beats resume. Experience compounds if you're intentional about it. Use these estimates as a starting point, then check real job postings in your city, since some states require employers to list pay ranges.
 
 ## Sources
 

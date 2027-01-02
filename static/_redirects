@@ -59,8 +59,8 @@
 /lessons-from-20-years-of-gdc-post-mortems /posts/what-game-post-mortems-reveal-about-production-failures/ 301
 /posts/lessons-from-20-years-of-gdc-post-mortems /posts/what-game-post-mortems-reveal-about-production-failures/ 301
 # 2026-12-10: old URLs still requested (GA4 404 report)
-/jordan-lee/ / 301
-/jordan-lee / 301
+/jordan-lee/ /about/ 301
+/jordan-lee /about/ 301
 /mobile-certification-checklist/ /console-certification-checklist/ 301
 /mobile-certification-checklist /console-certification-checklist/ 301
 /posts/game-producer-salary/ /posts/game-producer-salary-ranges-by-studio-size-and-role/ 301
@@ -76,8 +76,8 @@
 /what-is-game-production-pipeline/ /posts/what-is-a-game-production-pipeline/ 301
 /what-is-game-production-pipeline /posts/what-is-a-game-production-pipeline/ 301
 # 2026-12-15: old URLs still requested (GA4 404 report)
-/tags/bundle/ / 301
-/tags/bundle / 301
+/tags/bundle/ /posts/the-itchio-hardship-bundle-turning-layoffs-into-mutual-aid/ 301
+/tags/bundle /posts/the-itchio-hardship-bundle-turning-layoffs-into-mutual-aid/ 301
 # 2026-12-16: old URLs still requested (GA4 404 report)
 /tags/indie/ / 301
 /tags/indie / 301
@@ -156,6 +156,12 @@
 # old URLs still requested (GA4, 2026-12-21)
 /tools-for-game-producers/ /tools/ 301
 /tools-for-game-producers /tools/ 301
+# 2027-01-01 closest live page for removed addresses
+/posts/dependency-mapping-in-game-development-schedules /posts/dependency-mapping-in-game-production-explained/ 301
+/posts/dependency-mapping-in-game-development-schedules/ /posts/dependency-mapping-in-game-production-explained/ 301
+/posts/what-the-xbox-reset-means-for-studios-trying-to-go-independent /posts/what-going-independent-actually-means-for-double-fine-and-compulsion-g/ 301
+/posts/what-the-xbox-reset-means-for-studios-trying-to-go-independent/ /posts/what-going-independent-actually-means-for-double-fine-and-compulsion-g/ 301
+
 # keep wildcard rules last: Cloudflare counts every rule after the first wildcard toward a 100-rule limit
 /authors/:slug/ /:slug/ 301
 /authors/:slug /:slug/ 301

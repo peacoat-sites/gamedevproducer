@@ -47,6 +47,8 @@ This acceptance criteria-driven approach comes from agile practice but fits game
 
 For indie teams, write milestone definitions in a shared doc (Notion and Confluence both work) and have every team member read them before work starts. Disagreements about what "done" means almost always surface during that review, not after weeks of misaligned work.
 
+{{< cta-row "/task-estimate-calculator/" "Estimate a task with buffer" >}}
+
 ## Use Historical Data, Even If You Don't Have Much
 
 | Estimation Multiplier (rough planning assumption) | When To Use | Applied To |

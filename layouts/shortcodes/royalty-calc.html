@@ -60,6 +60,7 @@
     </div>
 
     <!-- Results -->
+    <p id="roy-msg" role="status" style="display:none;margin:16px 0 0;padding:12px 14px;border:1px solid var(--accent);border-radius:10px;font-size:.92rem;font-weight:600;color:var(--text)"></p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px">
       <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
         <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">After Platform Fee</span>
@@ -113,13 +114,26 @@
     var platformPct=platformSel==='0'?parseFloat(document.getElementById('roy-platform-custom').value)||0:parseFloat(platformSel);
     var pub=parseFloat(document.getElementById('roy-pub').value)||0;
     var recoup=parseFloat(document.getElementById('roy-recoup').value)||0;
+    var totalPct=members.reduce(function(s,m){return s+m.pct;},0);
+    var bad=function(p){return p<0||p>100;};
+    var msg='',stop=true;
+    if(gross<0||recoup<0) msg='Revenue and recoupment cannot be negative.';
+    else if(bad(platformPct)||bad(pub)||members.some(function(m){return bad(m.pct);})) msg='Percentages must be between 0 and 100.';
+    else { stop=false; if(Math.abs(totalPct-100)>0.05) msg='Team shares add up to '+(Math.round(totalPct*100)/100)+'%, not 100%. Adjust them before you use these payouts.'; }
+    var box=document.getElementById('roy-msg');
+    box.textContent=msg; box.style.display=msg?'':'none';
+    if(stop){
+      ['roy-after-platform','roy-after-recoup','roy-after-pub'].forEach(function(id){document.getElementById(id).textContent='n/a';});
+      document.getElementById('roy-splits').style.display='none';
+      return;
+    }
     var afterPlatform=gross*(1-platformPct/100);
     var afterRecoup=Math.max(0,afterPlatform-recoup);
     var afterPub=afterRecoup*(1-pub/100);
     document.getElementById('roy-after-platform').textContent=fmt(afterPlatform);
     document.getElementById('roy-after-recoup').textContent=fmt(afterRecoup);
     document.getElementById('roy-after-pub').textContent=fmt(afterPub);
-    var totalPct=members.reduce(function(s,m){return s+m.pct;},0);
+    document.getElementById('roy-splits').style.display='none';
     if(totalPct>0){
       var tbl=document.getElementById('roy-splits-table');
       var html='<table style="width:100%;border-collapse:collapse;font-size:.9rem"><thead><tr style="background:var(--surface2)"><th style="padding:8px 12px;text-align:left;border:1px solid var(--border)">Member</th><th style="padding:8px 12px;text-align:right;border:1px solid var(--border)">Share</th><th style="padding:8px 12px;text-align:right;border:1px solid var(--border)">Amount</th></tr></thead><tbody>';

@@ -49,6 +49,8 @@ In game development, a pipeline is the fixed route a piece of work takes from id
 | Build pipeline | Code and content turned into a playable build | Commit, compile, test, package, distribute | Failed builds nobody owns |
 | Rendering pipeline | Each frame, inside the engine | Geometry, lighting, effects, final image | Frame time; this one belongs to engineers |
 
+{{< cta-row "/game-development-schedule-planner/" "Plan dates for each phase" >}}
+
 A producer looks after the production pipeline and the handoffs between the others. The rendering pipeline is a graphics term and has nothing to do with scheduling, though it often comes up in the same conversation.
 
 ## The honest definition

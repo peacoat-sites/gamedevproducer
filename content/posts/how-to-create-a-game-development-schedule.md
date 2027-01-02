@@ -49,6 +49,8 @@ Treating schedules as living documents that you expect to change shifts the whol
 I plan roughly 20 to 30% for known types of work, and more for new technology or a first-time platform. Where you put it matters more than the percentage. I put buffer in front of hard external gates like cert submission, content lock and launch, rather than spreading it across every task, where it gets quietly used up. The buffer should be visible, the producer should own it and the team should track how fast it's being used. If you're halfway through the project and most of it is gone, that's your early warning.
 {{< /take >}}
 
+{{< cta-row "/game-development-schedule-planner/" "Plan your schedule" >}}
+
 ## Start With the Big Shape Before You Touch a Spreadsheet
 
 Before you open Jira or Hansoft or whatever tool you're using, you need to rough out the shape of your project at a high level. This is sometimes called top-down scheduling, and it's the step most first-time producers skip because it feels too vague. That's exactly why you need it.
